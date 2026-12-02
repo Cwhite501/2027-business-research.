@@ -1,4 +1,4 @@
-# #18 — RePrice: a client-profitability and fixed-fee repricing engine for small accounting and bookkeeping firms, built from their timesheet and invoice history
+# #16 (overall rank 21 of 65, weighted score 53.0/100) — RePrice: a client-profitability and fixed-fee repricing engine for small accounting and bookkeeping firms, built from their timesheet and invoice history
 
 **Idea ID:** 18 | **Weighted score:** 53.0 / 100 after red team (competitive-research pass: 60) | **Verdict in one sentence:** Firms clearly want to raise and restructure fees, and the product is quick to build and easy to market through accounting communities, but Ignition — the category's pricing/proposal leader — already ships automatic bulk repricing and AI price benchmarks and has just added practice-management tools, many fixed-fee firms no longer track time, and the feature is trivially copyable, so this is a small lifestyle SaaS at best unless it finds a sharper wedge.
 

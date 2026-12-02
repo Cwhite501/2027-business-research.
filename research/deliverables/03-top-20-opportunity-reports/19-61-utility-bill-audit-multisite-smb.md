@@ -1,4 +1,4 @@
-# #17 — "MeterCheck": AI utility-bill audit and tariff optimisation for 5–100-location small chains, paid from savings
+# #19 (overall rank 29 of 65, weighted score 51.0/100) — "MeterCheck": AI utility-bill audit and tariff optimisation for 5–100-location small chains, paid from savings
 
 **Idea ID:** 61 | **Weighted score:** 51 / 100 after red-teaming (we'll finalise; the competitive pass gave 60) | **Verdict in one sentence:** Customers clearly pay for this (a decades-old contingency industry charges up to 50% of savings), but established cost-reduction networks deliberately set minimum spend thresholds that exclude small accounts. That suggests the economics of the "SMB tail" are thin, while per-utility tariff complexity and slow refunds make the MVP harder than it looks. Validate the error rate on real bills before writing any code.
 

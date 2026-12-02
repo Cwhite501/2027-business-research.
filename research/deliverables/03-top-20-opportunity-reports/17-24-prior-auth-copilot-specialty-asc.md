@@ -1,4 +1,4 @@
-# #16 — "AuthDesk": prior-authorization packet and appeal service for independent specialty practices and surgery centers
+# #17 (overall rank 22 of 65, weighted score 53.0/100) — "AuthDesk": prior-authorization packet and appeal service for independent specialty practices and surgery centers
 
 **Idea ID:** 24 | **Weighted score:** 53 / 100 after red-teaming (we'll finalise; the competitive pass gave 60.5) | **Verdict in one sentence:** The pain is extreme and well documented, but this is one of 2026's most heavily funded corners of healthcare AI. athenahealth already runs AI prior-auth voice agents and a nationwide electronic prior-auth link with Humana, and the January 2027 payer APIs will commoditise the "submit" step. A solo founder should enter only as a narrow, done-for-you documentation-and-appeal service in one specialty, ideally as an add-on to idea #22 rather than a standalone company.
 

@@ -1,4 +1,4 @@
-# #14 — KillOrScale: fixed-fee AI pilot audit + quarterly AI value board pack for mid-market CFOs and PE operating partners
+# #15 (overall rank 18 of 65, weighted score 53.5/100) — KillOrScale: fixed-fee AI pilot audit + quarterly AI value board pack for mid-market CFOs and PE operating partners
 
 **Idea ID:** 04 | **Weighted score:** 53.5 / 100 after red-team (competitive pass: 61.0 weighted) | **Verdict in one sentence:** The pain is board-level and well documented by every major consultancy, but the software half is already a funded category (Larridin $47M, Roiva with a free tier and $7,500/yr paid plans built for PE evidence packs), so the only viable entry is a productised audit service that resells or builds a thin tracker, and it is capped by founder hours.
 

@@ -38,3 +38,28 @@ for f in sorted(glob.glob(D+'*.md')):
     ov[iid]=dict(scores=sc,ratings=rt,reason=f'Red-teamed in top-20 profile {base}',profile=base)
     print(base,sc,rt,round(sum(a*b/10 for a,b in zip(sc,W)),1))
 json.dump(ov,open(P+'overrides.json','w'),indent=1)
+
+# ---- light red-team file (ranks 21-30)
+RT=H+'/../../02-competitive-research/redteam-ranks-21-30.md'
+if os.path.exists(RT):
+    t=open(RT).read()
+    for sec in re.split(r'\n(?=## Idea \d{2})',t)[1:]:
+        iid=re.match(r'## Idea (\d{2})',sec).group(1)
+        sc=[None]*10; rt=[None]*5
+        for ln in sec.split('\n'):
+            if not ln.startswith('|'): continue
+            cells=[c.strip().replace('*','') for c in ln.strip('|').split('|')]
+            low=cells[0].lower()
+            nums=[int(c) for c in cells[1:] if re.fullmatch(r'\d{1,2}',c)]
+            if not nums: continue
+            done=False
+            for i,k in enumerate(RK):
+                if rt[i] is None and ((k in ('1m','100m','1b') and re.search(r'\$'+k[:-1]+r'\s?'+k[-1]+r'\b',low,flags=re.I)) or (k not in ('1m','100m','1b') and k in low)):
+                    rt[i]=nums[-1]; done=True; break
+            if done: continue
+            for i,k in enumerate(KEYS):
+                if sc[i] is None and k in low: sc[i]=nums[-1]; break
+        if None in sc or None in rt: print('PARTIAL RT',iid,sc,rt); continue
+        ov[iid]=dict(scores=sc,ratings=rt,reason='Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)')
+        print('RT',iid,sc,rt,round(sum(a*b/10 for a,b in zip(sc,[15,15,15,10,10,10,10,5,5,5])),1))
+    json.dump(ov,open(P+'overrides.json','w'),indent=1)

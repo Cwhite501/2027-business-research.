@@ -1,4 +1,4 @@
-# #10 — CatchCheck: "catch the AI's mistakes" oversight-skills assessment for staffing agencies and HR teams
+# #08 (overall rank 8 of 65, weighted score 55.5/100) — CatchCheck: "catch the AI's mistakes" oversight-skills assessment for staffing agencies and HR teams
 
 **Idea ID:** 55 | **Weighted score:** 55.5 / 100 after red-team (competitive pass: 62.0 weighted) | **Verdict in one sentence:** The seeded-error test format is a real gap and cheap to test, but large assessment vendors (Workera at under $5 per participant, CodeSignal, TestGorilla) launched "AI fluency" products in 2026 and can add an error-spotting module easily, so this is a fast validation bet, not a durable company.
 

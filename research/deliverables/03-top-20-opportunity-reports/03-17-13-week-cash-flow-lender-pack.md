@@ -1,4 +1,4 @@
-# #04 — ThirteenWeek: a white-labelled 13-week cash-flow and lender-reporting pack for turnaround advisors (and, second, for lenders)
+# #03 (overall rank 3 of 65, weighted score 58.5/100) — ThirteenWeek: a white-labelled 13-week cash-flow and lender-reporting pack for turnaround advisors (and, second, for lenders)
 
 **Idea ID:** 17 | **Weighted score:** 58.5 / 100 after red team (competitive-research pass: 64 stated; 63.5 by formula) | **Verdict in one sentence:** A genuine gap with a fast MVP and a tight, reachable community, but the buyer pool is small (the main US/global association has ~10,000 members, many of them lawyers), advisors partly bill for the very spreadsheet work we automate, and accounting firms and cash-forecasting tools are moving in — so it is a credible $0.5–1M ARR niche business that needs a lender-side second product to go further.
 

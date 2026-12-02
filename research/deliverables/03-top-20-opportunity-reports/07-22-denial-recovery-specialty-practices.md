@@ -1,4 +1,4 @@
-# #07 — "Second Look" Denial Recovery: done-for-you recovery of aged and written-off insurance denials for independent specialty practices
+# #07 (overall rank 7 of 65, weighted score 56.5/100) — "Second Look" Denial Recovery: done-for-you recovery of aged and written-off insurance denials for independent specialty practices
 
 **Idea ID:** 22 | **Weighted score:** 56.5 / 100 after red-teaming (we'll finalise; the competitive pass gave 62.5) | **Verdict in one sentence:** Real, measurable pain with a proven way to charge (pay only on what we recover), but funded AI rivals and athenahealth are moving in, appeal deadlines shrink the "aged" pool, and percentage pricing needs a legal structure, so this works only as a narrow, tech-enabled *service* for one specialty and is unlikely to be more than a $1–5M ARR business.
 

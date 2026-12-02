@@ -1,44 +1,5 @@
 [
  {
-  "id": "50",
-  "name": "Large-load interconnection & tariff tracker",
-  "category": "Energy",
-  "customer": "Data-center/industrial developers, site selectors, utilities' large customers",
-  "price": "$500\u20131,500/user/mo or $10\u201340k/yr team",
-  "weeks": 6,
-  "cost": 8000,
-  "sam": "$50\u2013150M (small buyer count)",
-  "competitors": "GridStatus, Paces, Enverus, interconnection.fyi, law-firm trackers",
-  "crowding": "Underserved for a tariff, rules and process tracker",
-  "sources": "B/D10 Deloitte power outlook; B/D6; E/ADL-4 ADL future of electricity",
-  "verdict": "The best fit in this group: urgent, high-WTP, information-asymmetric, buildable solo, with a clear gap between free research PDFs and expensive data incumbents.",
-  "scores": [
-   8,
-   8,
-   8,
-   6,
-   7,
-   6,
-   8,
-   9,
-   5,
-   8
-  ],
-  "weighted": 74.0,
-  "agent_weighted": 74.0,
-  "ratings": [
-   6,
-   6,
-   3,
-   1,
-   6
-  ],
-  "fit": 6,
-  "note": "",
-  "file": "group-6-industrial-cyber-workforce.md",
-  "rank": 1
- },
- {
   "id": "21",
   "name": "30-day AI deployment sprint for PE portfolios",
   "category": "Private equity / services",
@@ -53,185 +14,30 @@
   "verdict": "The fastest route to $1M revenue (about 20\u201330 sprints) with strong timing. It is services, not SaaS: plan to productize the repeatable agents.",
   "scores": [
    7,
-   8,
    7,
-   4,
-   9,
-   5,
-   5,
-   9,
+   7,
    3,
+   8,
+   4,
+   5,
+   8,
+   2,
    9
   ],
-  "weighted": 66.5,
+  "weighted": 61.0,
   "agent_weighted": 66.5,
   "ratings": [
    6,
-   8,
-   3,
+   6,
+   2,
    1,
    6
   ],
   "fit": 5,
-  "note": "",
+  "note": "Red-teamed in top-20 profile 02-21-pe-portfolio-ai-sprint.md",
   "file": "group-2-pricing-trade-payments-pe.md",
-  "rank": 2
- },
- {
-  "id": "16",
-  "name": "Payee verification / bank-change fraud defense",
-  "category": "Fintech/security",
-  "customer": "SMB AP teams via bookkeepers; title/escrow; credit unions",
-  "price": "$99\u2013499/mo + per verification",
-  "weeks": 6,
-  "cost": 8000,
-  "sam": "$800M",
-  "competitors": "Trustpair, Eftsure, CertifID, Paymode-X, Plaid Identity Match, BILL/Ramp built-ins",
-  "crowding": "Competitive-but-open in SMB/bookkeeper-channel AP",
-  "sources": "B/D5 Deloitte APP fraud forecast; FBI IC3 BEC data",
-  "verdict": "Severe, insurable pain with a compliance tailwind. Most promising of the payments ideas if sold through bookkeeping firms rather than direct to title or credit unions.",
-  "scores": [
-   9,
-   7,
-   7,
-   5,
-   5,
-   4,
-   8,
-   7,
-   5,
-   6
-  ],
-  "weighted": 65.5,
-  "agent_weighted": 65.5,
-  "ratings": [
-   6,
-   6,
-   5,
-   2,
-   5
-  ],
-  "fit": 6,
-  "note": "",
-  "file": "group-2-pricing-trade-payments-pe.md",
-  "rank": 3
- },
- {
-  "id": "17",
-  "name": "13-week cash-flow & lender pack for turnaround advisors",
-  "category": "Finance ops",
-  "customer": "Turnaround advisors, ABL lenders, distressed mid-caps",
-  "price": "$500\u20133k/mo per advisor seat or per mandate",
-  "weeks": 4,
-  "cost": 5000,
-  "sam": "$100M",
-  "competitors": "Excel models, Agicap, Kyriba, Fathom, Float (adjacent)",
-  "crowding": "Underserved in the niche, but the niche is small",
-  "sources": "E/AM-1,AM-2 A&M Distress Alert; D/R4 Roland Berger restructuring",
-  "verdict": "Clear white space and a fast MVP, but a niche ceiling. Good as a wedge into ABL/private-credit monitoring.",
-  "scores": [
-   7,
-   6,
-   4,
-   7,
-   8,
-   6,
-   8,
-   6,
-   4,
-   8
-  ],
-  "weighted": 63.5,
-  "agent_weighted": 63.5,
-  "ratings": [
-   5,
-   6,
-   2,
-   1,
-   5
-  ],
-  "fit": 6,
-  "note": "",
-  "file": "group-2-pricing-trade-payments-pe.md",
-  "rank": 4
- },
- {
-  "id": "12",
-  "name": "Price-realization & margin-leakage tracker",
-  "category": "Pricing",
-  "customer": "$20\u2013500M B2B distributors",
-  "price": "$1.5\u20135k/mo or 10\u201320% gainshare",
-  "weeks": 4,
-  "cost": 5000,
-  "sam": "$500M",
-  "competitors": "PROS, Zilliant, Vendavo, Pricefx, INSIGHT2PROFIT, distributor-AI startups",
-  "crowding": "Competitive-but-open at the low end of the market",
-  "sources": "E/SK-1 Simon-Kucher Global Pricing Study 2025; A/M8 McKinsey B2B pricing",
-  "verdict": "Real, paid problem with a proven gainshare model, but sales-heavy. Viable as a productized audit that converts into SaaS, not as self-serve.",
-  "scores": [
-   7,
-   7,
-   7,
-   6,
-   5,
-   4,
-   7,
-   7,
-   5,
-   7
-  ],
-  "weighted": 63.0,
-  "agent_weighted": 63.0,
-  "ratings": [
-   6,
-   7,
-   4,
-   2,
-   6
-  ],
-  "fit": 6,
-  "note": "",
-  "file": "group-2-pricing-trade-payments-pe.md",
-  "rank": 5
- },
- {
-  "id": "51",
-  "name": "Cyber continuity plans + AI tabletop exercises via MSPs",
-  "category": "Cybersecurity",
-  "customer": "MSPs serving SMBs; cyber-insurance brokers",
-  "price": "$99\u2013299/mo MSP base + $15\u201340/client",
-  "weeks": 3,
-  "cost": 4000,
-  "sam": "$300M",
-  "competitors": "N-able free kit, Aegix, Cynomi, tabletop vendors",
-  "crowding": "Competitive-but-open (many tools, few MSP-multi-tenant, insurer-evidence-oriented, cheap per-client offerings)",
-  "sources": "B/P8 PwC Digital Trust Insights; C/A Accenture cyber resilience; C/K2 KPMG CEO Outlook 2026",
-  "verdict": "A fast, cheap MVP with a known channel. It is defensible only through MSP distribution and insurer-evidence integration; expect a price squeeze from free vendor kits.",
-  "scores": [
-   6,
-   5,
-   7,
-   5,
-   8,
-   6,
-   8,
-   7,
-   3,
-   8
-  ],
-  "weighted": 63.0,
-  "agent_weighted": 63.0,
-  "ratings": [
-   6,
-   6,
-   3,
-   1,
-   6
-  ],
-  "fit": 7,
-  "note": "",
-  "file": "group-6-industrial-cyber-workforce.md",
-  "rank": 6
+  "status": "Full red-team (top-20 profile)",
+  "rank": 1
  },
  {
   "id": "10",
@@ -250,183 +56,68 @@
    8,
    7,
    7,
-   5,
-   5,
+   4,
+   4,
    4,
    7,
    7,
    5,
    5
   ],
-  "weighted": 62.5,
+  "weighted": 60.5,
   "agent_weighted": 62.5,
   "ratings": [
    6,
    6,
-   5,
+   4,
    2,
-   6
+   5
   ],
   "fit": 6,
-  "note": "",
+  "note": "Red-teamed in top-20 profile 05-10-ap-exception-desk.md",
   "file": "group-1-ai-governance-finance-ops.md",
-  "rank": 7
+  "status": "Full red-team (top-20 profile)",
+  "rank": 2
  },
  {
-  "id": "22",
-  "name": "Denial-recovery service for specialty practices",
-  "category": "Healthcare admin",
-  "customer": "Independent specialty practices (one specialty)",
-  "price": "service fee per claim or monthly",
-  "weeks": 6,
-  "cost": 8000,
-  "sam": "$1B+",
-  "competitors": "Waystar, Experian Health, Infinitus, AKASA, billing companies, $49/mo denial SaaS",
-  "crowding": "Competitive-but-open",
-  "sources": "A/M5 McKinsey revenue cycle; A/N9 Bain/KLAS; E/LEK-4 L.E.K.",
-  "verdict": "The best of the healthcare set. Go narrow: one specialty, aged and written-off denials only, priced as a service fee. Expect it to look like a tech-enabled service for the first $1M.",
-  "scores": [
-   8,
-   7,
-   8,
-   4,
-   5,
-   5,
-   6,
-   7,
-   3,
-   6
-  ],
-  "weighted": 62.5,
-  "agent_weighted": 62.5,
-  "ratings": [
-   6,
-   6,
-   4,
-   2,
-   6
-  ],
-  "fit": 5,
-  "note": "",
-  "file": "group-3-healthcare-insurance-legal.md",
-  "rank": 8
- },
- {
-  "id": "37",
-  "name": "ADA Title II document accessibility remediation",
-  "category": "Gov/compliance",
-  "customer": "US state & local governments, school districts, public colleges",
-  "price": "$1.50\u20134/page + $500\u20133k/mo monitoring",
-  "weeks": 4,
-  "cost": 6000,
-  "sam": "$500M\u20131B over 2026\u20132028",
-  "competitors": "CommonLook, Equidox, Allyant, AbleDocs, PDFix, AI entrants on AWS Marketplace",
-  "crowding": "Competitive-but-open",
-  "sources": "F/ADA Title II item; Group-5 WA state contract data",
-  "verdict": "Best idea in this group. Real procurement money and an English-language market. Win with recurring public-meeting documents and human-verified PDF/UA, not a cheaper AI.",
-  "scores": [
-   7,
-   6,
-   7,
-   5,
-   7,
-   5,
-   6,
-   8,
-   3,
-   7
-  ],
-  "weighted": 62.0,
-  "agent_weighted": 62.0,
-  "ratings": [
-   6,
-   7,
-   3,
-   1,
-   7
-  ],
-  "fit": 7,
-  "note": "",
-  "file": "group-5-compliance-deadlines.md",
-  "rank": 9
- },
- {
-  "id": "63",
-  "name": "COI & lien-waiver compliance for small GCs (done-for-you)",
-  "category": "Construction",
-  "customer": "Small/mid general contractors via insurance brokers",
-  "price": "$150\u2013600/mo",
+  "id": "17",
+  "name": "13-week cash-flow & lender pack for turnaround advisors",
+  "category": "Finance ops",
+  "customer": "Turnaround advisors, ABL lenders, distressed mid-caps",
+  "price": "$500\u20133k/mo per advisor seat or per mandate",
   "weeks": 4,
   "cost": 5000,
-  "sam": "$300M",
-  "competitors": "myCOI, Billy, TrustLayer, Jones, CertCove, SubDoc",
-  "crowding": "Competitive-but-open at the \"done-for-you small GC\" tier; overcrowded for plain COI tracking",
-  "sources": "B/D6 Deloitte E&C outlook (labor & risk)",
-  "verdict": "Solid, boring, recurring. Winnable only as a done-for-you plus endorsement-intelligence offer through broker partners, not as another tracker.",
+  "sam": "$100M",
+  "competitors": "Excel models, Agicap, Kyriba, Fathom, Float (adjacent)",
+  "crowding": "Underserved in the niche, but the niche is small",
+  "sources": "E/AM-1,AM-2 A&M Distress Alert; D/R4 Roland Berger restructuring",
+  "verdict": "Clear white space and a fast MVP, but a niche ceiling. Good as a wedge into ABL/private-credit monitoring.",
   "scores": [
    7,
-   6,
-   6,
-   4,
-   8,
-   5,
-   8,
    5,
    4,
-   8
-  ],
-  "weighted": 62.0,
-  "agent_weighted": 62.0,
-  "ratings": [
-   5,
    6,
-   3,
-   1,
-   6
-  ],
-  "fit": 6,
-  "note": "",
-  "file": "group-4-commerce-realestate-verticals.md",
-  "rank": 10
- },
- {
-  "id": "55",
-  "name": "'Catch the AI's mistakes' oversight assessment",
-  "category": "HR/workforce",
-  "customer": "Staffing agencies & HR/L&D teams",
-  "price": "$5\u201325 per test or $200\u2013800/mo",
-  "weeks": 2,
-  "cost": 2000,
-  "sam": "$200M",
-  "competitors": "TestGorilla, HackerRank, Vervoe, iMocha (adjacent)",
-  "crowding": "Underserved for the specific seeded-error format, though demand is unproven and assessment incumbents could add it quickly",
-  "sources": "C/I8 IBM CHRO 2026; C/K4 KPMG Trust in AI",
-  "verdict": "The cheapest, fastest test in the group, with a real white space in format. WTP is the open question, so validate with agencies before building more than a demo.",
-  "scores": [
-   6,
-   4,
    7,
-   6,
-   9,
    5,
-   7,
    8,
+   6,
    3,
    8
   ],
-  "weighted": 62.0,
-  "agent_weighted": 62.0,
+  "weighted": 58.5,
+  "agent_weighted": 63.5,
   "ratings": [
    5,
-   5,
-   3,
+   4,
+   2,
    1,
    5
   ],
-  "fit": 7,
-  "note": "",
-  "file": "group-6-industrial-cyber-workforce.md",
-  "rank": 11
+  "fit": 6,
+  "note": "Red-teamed in top-20 profile 04-17-13-week-cash-flow-lender-pack.md",
+  "file": "group-2-pricing-trade-payments-pe.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 3
  },
  {
   "id": "56",
@@ -445,144 +136,188 @@
    8,
    8,
    7,
-   4,
+   3,
    4,
    2,
+   7,
    8,
-   8,
-   6,
-   4
+   5,
+   3
   ],
-  "weighted": 61.5,
+  "weighted": 58.5,
   "agent_weighted": 61.5,
   "ratings": [
    5,
-   6,
+   4,
    5,
    2,
    5
   ],
   "fit": 3,
-  "note": "",
+  "note": "Red-teamed in top-20 profile 12-56-lender-early-warning-monitor.md",
   "file": "group-4-commerce-realestate-verticals.md",
-  "rank": 12
+  "status": "Full red-team (top-20 profile)",
+  "rank": 4
  },
  {
-  "id": "31",
-  "name": "AI-assistant visibility (GEO) for Shopify merchants",
-  "category": "E-commerce",
-  "customer": "Shopify/DTC brands",
-  "price": "$49\u2013499/mo",
-  "weeks": 2,
-  "cost": 2000,
-  "sam": "$500M (crowded)",
-  "competitors": "Profound, Peec, Scrunch (Sitecore), 12+ Shopify apps, Shopify native",
-  "crowding": "Overcrowded",
-  "sources": "A/M7 McKinsey agentic commerce; C/C2 Capgemini consumer 2026; A/N10 Bain",
-  "verdict": "Hot market, wrong layer for a solo founder. It is only viable as a vertical, outcome-based service wedge, not as yet another GEO Shopify app.",
+  "id": "51",
+  "name": "Cyber continuity plans + AI tabletop exercises via MSPs",
+  "category": "Cybersecurity",
+  "customer": "MSPs serving SMBs; cyber-insurance brokers",
+  "price": "$99\u2013299/mo MSP base + $15\u201340/client",
+  "weeks": 3,
+  "cost": 4000,
+  "sam": "$300M",
+  "competitors": "N-able free kit, Aegix, Cynomi, tabletop vendors",
+  "crowding": "Competitive-but-open (many tools, few MSP-multi-tenant, insurer-evidence-oriented, cheap per-client offerings)",
+  "sources": "B/P8 PwC Digital Trust Insights; C/A Accenture cyber resilience; C/K2 KPMG CEO Outlook 2026",
+  "verdict": "A fast, cheap MVP with a known channel. It is defensible only through MSP distribution and insurer-evidence integration; expect a price squeeze from free vendor kits.",
   "scores": [
    6,
-   4,
-   8,
-   2,
-   9,
+   5,
    6,
+   3,
    8,
+   5,
    8,
+   7,
    2,
    8
   ],
-  "weighted": 61.0,
-  "agent_weighted": 61.0,
+  "weighted": 58.0,
+  "agent_weighted": 63.0,
   "ratings": [
-   4,
+   5,
    5,
    2,
    1,
-   7
+   6
   ],
-  "fit": 9,
-  "note": "",
-  "file": "group-4-commerce-realestate-verticals.md",
-  "rank": 13
+  "fit": 7,
+  "note": "Red-teamed in top-20 profile 09-51-cyber-continuity-ai-tabletop-msp.md",
+  "file": "group-6-industrial-cyber-workforce.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 5
  },
  {
-  "id": "04",
-  "name": "AI pilot kill-or-scale audit + value tracker",
-  "category": "AI governance",
-  "customer": "Mid-market CFOs & PE operating partners",
-  "price": "$8\u201325k audit + $1\u20133k/mo",
-  "weeks": 3,
-  "cost": 4000,
-  "sam": "$250M",
-  "competitors": "Larridin, Big-4/boutique consultancies, Credo AI (adjacent)",
-  "crowding": "Competitive-but-open for a services-led audit plus lightweight tracker",
-  "sources": "A/N6 Bain realization rate; C/I1 IBM CEO study; D/G3 Gartner 40% cancellations",
-  "verdict": "Viable as a productised consulting-to-SaaS wedge with fast cash. Not a venture-style SaaS on its own, and scaling to $1M depends on partners.",
+  "id": "12",
+  "name": "Price-realization & margin-leakage tracker",
+  "category": "Pricing",
+  "customer": "$20\u2013500M B2B distributors",
+  "price": "$1.5\u20135k/mo or 10\u201320% gainshare",
+  "weeks": 4,
+  "cost": 5000,
+  "sam": "$500M",
+  "competitors": "PROS, Zilliant, Vendavo, Pricefx, INSIGHT2PROFIT, distributor-AI startups",
+  "crowding": "Competitive-but-open at the low end of the market",
+  "sources": "E/SK-1 Simon-Kucher Global Pricing Study 2025; A/M8 McKinsey B2B pricing",
+  "verdict": "Real, paid problem with a proven gainshare model, but sales-heavy. Viable as a productized audit that converts into SaaS, not as self-serve.",
   "scores": [
    7,
+   7,
+   6,
+   5,
+   5,
+   3,
+   7,
+   6,
+   4,
+   6
+  ],
+  "weighted": 58.0,
+  "agent_weighted": 63.0,
+  "ratings": [
+   5,
+   5,
+   3,
+   1,
+   5
+  ],
+  "fit": 6,
+  "note": "Red-teamed in top-20 profile 06-12-distributor-margin-leakage-tracker.md",
+  "file": "group-2-pricing-trade-payments-pe.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 6
+ },
+ {
+  "id": "22",
+  "name": "Denial-recovery service for specialty practices",
+  "category": "Healthcare admin",
+  "customer": "Independent specialty practices (one specialty)",
+  "price": "service fee per claim or monthly",
+  "weeks": 6,
+  "cost": 8000,
+  "sam": "$1B+",
+  "competitors": "Waystar, Experian Health, Infinitus, AKASA, billing companies, $49/mo denial SaaS",
+  "crowding": "Competitive-but-open",
+  "sources": "A/M5 McKinsey revenue cycle; A/N9 Bain/KLAS; E/LEK-4 L.E.K.",
+  "verdict": "The best of the healthcare set. Go narrow: one specialty, aged and written-off denials only, priced as a service fee. Expect it to look like a tech-enabled service for the first $1M.",
+  "scores": [
+   8,
    6,
    6,
+   4,
    5,
+   5,
+   5,
+   6,
+   3,
+   6
+  ],
+  "weighted": 56.5,
+  "agent_weighted": 62.5,
+  "ratings": [
+   6,
+   6,
+   3,
+   1,
+   5
+  ],
+  "fit": 5,
+  "note": "Red-teamed in top-20 profile 07-22-denial-recovery-specialty-practices.md",
+  "file": "group-3-healthcare-insurance-legal.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 7
+ },
+ {
+  "id": "55",
+  "name": "'Catch the AI's mistakes' oversight assessment",
+  "category": "HR/workforce",
+  "customer": "Staffing agencies & HR/L&D teams",
+  "price": "$5\u201325 per test or $200\u2013800/mo",
+  "weeks": 2,
+  "cost": 2000,
+  "sam": "$200M",
+  "competitors": "TestGorilla, HackerRank, Vervoe, iMocha (adjacent)",
+  "crowding": "Underserved for the specific seeded-error format, though demand is unproven and assessment incumbents could add it quickly",
+  "sources": "C/I8 IBM CHRO 2026; C/K4 KPMG Trust in AI",
+  "verdict": "The cheapest, fastest test in the group, with a real white space in format. WTP is the open question, so validate with agencies before building more than a demo.",
+  "scores": [
+   5,
+   4,
+   6,
+   4,
    8,
    5,
-   5,
-   8,
+   7,
+   7,
    3,
    8
   ],
-  "weighted": 61.0,
-  "agent_weighted": 61.0,
+  "weighted": 55.5,
+  "agent_weighted": 62.0,
   "ratings": [
-   6,
-   7,
+   5,
+   4,
    3,
    1,
    5
   ],
   "fit": 7,
-  "note": "",
-  "file": "group-1-ai-governance-finance-ops.md",
-  "rank": 14
- },
- {
-  "id": "24",
-  "name": "Prior-authorization copilot for specialty practices",
-  "category": "Healthcare admin",
-  "customer": "Independent specialty practices/ASCs",
-  "price": "$300\u20131,000/provider/mo",
-  "weeks": 8,
-  "cost": 10000,
-  "sam": "$1B+",
-  "competitors": "Silna, ClarityCare, TriFetch, Cohere, Infinitus, Availity",
-  "crowding": "Competitive-but-open, crowding fast",
-  "sources": "F/CMS-0057-F & WISeR; E/LEK-4 L.E.K.",
-  "verdict": "Huge pain, but it is the hottest-funded corner of RCM AI. Enter only as a narrow specialty/WISeR appeal-packet service, ideally bundled with #22.",
-  "scores": [
-   9,
-   7,
-   8,
-   3,
-   4,
-   4,
-   6,
-   7,
-   3,
-   5
-  ],
-  "weighted": 60.5,
-  "agent_weighted": 60.5,
-  "ratings": [
-   5,
-   6,
-   4,
-   2,
-   6
-  ],
-  "fit": 4,
-  "note": "",
-  "file": "group-3-healthcare-insurance-legal.md",
-  "rank": 15
+  "note": "Red-teamed in top-20 profile 10-55-ai-oversight-skills-assessment.md",
+  "file": "group-6-industrial-cyber-workforce.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 8
  },
  {
   "id": "60",
@@ -598,225 +333,71 @@
   "sources": "F/EU STR Regulation; city STR laws (Group-4 research)",
   "verdict": "One of the better fits. Start with a single geography (one EU country or a cluster of US cities) and integrate with one PMS; SEO-led.",
   "scores": [
-   7,
-   5,
    6,
    5,
-   6,
+   5,
+   4,
+   5,
    6,
    7,
-   7,
+   6,
    5,
    7
   ],
-  "weighted": 60.5,
+  "weighted": 55.0,
   "agent_weighted": 60.5,
   "ratings": [
    5,
    5,
-   3,
+   2,
    1,
-   5
+   6
   ],
   "fit": 8,
-  "note": "",
+  "note": "Red-teamed in top-20 profile 15-60-str-permit-tax-compliance.md",
   "file": "group-4-commerce-realestate-verticals.md",
-  "rank": 16
+  "status": "Full red-team (top-20 profile)",
+  "rank": 9
  },
  {
-  "id": "03",
-  "name": "AI acceptable-use policy + training kit via MSPs",
-  "category": "AI governance",
-  "customer": "MSPs reselling to regulated SMBs",
-  "price": "$2\u20134/user/mo wholesale",
-  "weeks": 3,
-  "cost": 3000,
-  "sam": "$150M",
-  "competitors": "Breach Secure Now, KnowBe4, CyberHoot, MSP policy-template vendors",
-  "crowding": "Competitive-but-open",
-  "sources": "C/A4 Accenture; C/K4 KPMG Trust in AI 2025",
-  "verdict": "A fast, cheap, channel-led wedge. Low defensibility, but the best fit with the founder's skills. Validate with MSPs first.",
-  "scores": [
-   5,
-   5,
-   6,
-   5,
-   9,
-   6,
-   7,
-   7,
-   3,
-   8
-  ],
-  "weighted": 60.0,
-  "agent_weighted": 60.0,
-  "ratings": [
-   6,
-   6,
-   3,
-   1,
-   5
-  ],
-  "fit": 8,
-  "note": "",
-  "file": "group-1-ai-governance-finance-ops.md",
-  "rank": 17
- },
- {
-  "id": "18",
-  "name": "Fixed-fee pricing engine for professional-services firms",
-  "category": "Pricing",
-  "customer": "Accounting, MSP and agency firms (20\u2013500 staff)",
-  "price": "$300\u20132k/mo",
+  "id": "37",
+  "name": "ADA Title II document accessibility remediation",
+  "category": "Gov/compliance",
+  "customer": "US state & local governments, school districts, public colleges",
+  "price": "$1.50\u20134/page + $500\u20133k/mo monitoring",
   "weeks": 4,
-  "cost": 4000,
-  "sam": "$200M",
-  "competitors": "Ignition, Karbon, Practice Ignition, Ignition/Pricing calculators, PSA vendors",
+  "cost": 6000,
+  "sam": "$500M\u20131B over 2026\u20132028",
+  "competitors": "CommonLook, Equidox, Allyant, AbleDocs, PDFix, AI entrants on AWS Marketplace",
   "crowding": "Competitive-but-open",
-  "sources": "E/SK-5 Simon-Kucher Business Services AI Study 2026",
-  "verdict": "A credible small SaaS with good community channels, but feature-like and with thin defensibility. Pick one vertical (accounting firms) only.",
+  "sources": "F/ADA Title II item; Group-5 WA state contract data",
+  "verdict": "Best idea in this group. Real procurement money and an English-language market. Win with recurring public-meeting documents and human-verified PDF/UA, not a cheaper AI.",
   "scores": [
    6,
    5,
    6,
-   5,
-   7,
-   6,
-   8,
-   6,
-   3,
-   8
-  ],
-  "weighted": 60.0,
-  "agent_weighted": 60.0,
-  "ratings": [
-   5,
-   6,
-   2,
-   1,
-   5
-  ],
-  "fit": 7,
-  "note": "",
-  "file": "group-2-pricing-trade-payments-pe.md",
-  "rank": 18
- },
- {
-  "id": "61",
-  "name": "Utility-bill audit & tariff optimisation (contingency)",
-  "category": "Energy",
-  "customer": "Multi-site SMBs (restaurants, retail, clinics)",
-  "price": "30\u201350% of savings found",
-  "weeks": 4,
-  "cost": 5000,
-  "sam": "$300M",
-  "competitors": "Cass, Urjanet/Arcadia (data), local auditors, Schneider",
-  "crowding": "Competitive-but-open",
-  "sources": "B/D10 Deloitte power outlook; E/ADL-4 ADL electricity",
-  "verdict": "An unsexy, proven-payment model with an underserved SMB tail. Validate the error rate on real bills before building anything.",
-  "scores": [
-   6,
-   7,
-   6,
-   6,
-   7,
-   5,
-   5,
-   5,
    4,
-   8
-  ],
-  "weighted": 60.0,
-  "agent_weighted": 60.0,
-  "ratings": [
-   5,
-   6,
-   3,
-   1,
-   4
-  ],
-  "fit": 6,
-  "note": "",
-  "file": "group-4-commerce-realestate-verticals.md",
-  "rank": 19
- },
- {
-  "id": "08",
-  "name": "AI security questionnaire / trust-page autopilot",
-  "category": "AI governance",
-  "customer": "10\u2013200-person SaaS vendors",
-  "price": "$300\u20131,500/mo",
-  "weeks": 3,
-  "cost": 3000,
-  "sam": "$300M (crowded)",
-  "competitors": "SafeBase (free tier), Vanta, Drata, Conveyor, Loopio",
-  "crowding": "Overcrowded in general",
-  "sources": "D/F7 Forrester State of Business Buying 2026",
-  "verdict": "Easy to build, hard to win. Consider it only as a lead magnet or free tool, not the core business.",
-  "scores": [
    7,
-   6,
-   6,
-   2,
-   8,
    5,
-   8,
+   5,
    6,
-   2,
-   8
-  ],
-  "weighted": 59.5,
-  "agent_weighted": 59.5,
-  "ratings": [
    3,
-   4,
+   7
+  ],
+  "weighted": 54.5,
+  "agent_weighted": 62.0,
+  "ratings": [
+   5,
+   5,
    2,
    1,
    7
   ],
   "fit": 7,
-  "note": "",
-  "file": "group-1-ai-governance-finance-ops.md",
-  "rank": 20
- },
- {
-  "id": "13",
-  "name": "Tariff surcharge & landed-cost repricing engine",
-  "category": "Trade",
-  "customer": "$5\u2013200M importing distributors",
-  "price": "$300\u20132k/mo",
-  "weeks": 3,
-  "cost": 4000,
-  "sam": "$200M",
-  "competitors": "Flexport tools, Zonos, Descartes, landed-cost calculators",
-  "crowding": "Competitive-but-open",
-  "sources": "D/K1-K2 Kearney Reshoring Index; D/G14 Gartner supply chain",
-  "verdict": "Fast to build but a feature, not a company. Pivot toward the surcharge/refund pass-through ledger angle, which has fresh legal urgency.",
-  "scores": [
-   6,
-   5,
-   6,
-   6,
-   8,
-   5,
-   7,
-   5,
-   3,
-   8
-  ],
-  "weighted": 59.5,
-  "agent_weighted": 59.5,
-  "ratings": [
-   5,
-   5,
-   2,
-   1,
-   5
-  ],
-  "fit": 7,
-  "note": "",
-  "file": "group-2-pricing-trade-payments-pe.md",
-  "rank": 21
+  "note": "Red-teamed in top-20 profile 11-37-public-sector-document-accessibility-remediation.md",
+  "file": "group-5-compliance-deadlines.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 10
  },
  {
   "id": "64",
@@ -833,224 +414,190 @@
   "verdict": "The best founder fit in this group: self-serve SaaS, no PHI, a fast MVP. Must niche hard by case type to beat Visalaw, CaseBlink and Docketwise AI.",
   "scores": [
    7,
-   6,
    5,
-   3,
+   5,
+   2,
+   7,
+   5,
    7,
    6,
+   2,
+   8
+  ],
+  "weighted": 54.5,
+  "agent_weighted": 59.0,
+  "ratings": [
+   4,
+   5,
+   2,
+   1,
+   6
+  ],
+  "fit": 7,
+  "note": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)",
+  "file": "group-3-healthcare-insurance-legal.md",
+  "status": "Light red-team",
+  "rank": 11
+ },
+ {
+  "id": "31",
+  "name": "AI-assistant visibility (GEO) for Shopify merchants",
+  "category": "E-commerce",
+  "customer": "Shopify/DTC brands",
+  "price": "$49\u2013499/mo",
+  "weeks": 2,
+  "cost": 2000,
+  "sam": "$500M (crowded)",
+  "competitors": "Profound, Peec, Scrunch (Sitecore), 12+ Shopify apps, Shopify native",
+  "crowding": "Overcrowded",
+  "sources": "A/M7 McKinsey agentic commerce; C/C2 Capgemini consumer 2026; A/N10 Bain",
+  "verdict": "Hot market, wrong layer for a solo founder. It is only viable as a vertical, outcome-based service wedge, not as yet another GEO Shopify app.",
+  "scores": [
+   5,
+   4,
+   7,
+   2,
+   8,
+   6,
+   6,
+   7,
+   2,
+   8
+  ],
+  "weighted": 54.5,
+  "agent_weighted": 61.0,
+  "ratings": [
+   3,
+   4,
+   2,
+   1,
+   6
+  ],
+  "fit": 9,
+  "note": "Red-teamed in top-20 profile 13-31-agent-ready-catalog-geo.md",
+  "file": "group-4-commerce-realestate-verticals.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 12
+ },
+ {
+  "id": "63",
+  "name": "COI & lien-waiver compliance for small GCs (done-for-you)",
+  "category": "Construction",
+  "customer": "Small/mid general contractors via insurance brokers",
+  "price": "$150\u2013600/mo",
+  "weeks": 4,
+  "cost": 5000,
+  "sam": "$300M",
+  "competitors": "myCOI, Billy, TrustLayer, Jones, CertCove, SubDoc",
+  "crowding": "Competitive-but-open at the \"done-for-you small GC\" tier; overcrowded for plain COI tracking",
+  "sources": "B/D6 Deloitte E&C outlook (labor & risk)",
+  "verdict": "Solid, boring, recurring. Winnable only as a done-for-you plus endorsement-intelligence offer through broker partners, not as another tracker.",
+  "scores": [
+   6,
+   5,
+   5,
+   3,
    8,
    5,
+   7,
+   4,
    3,
    8
   ],
-  "weighted": 59.0,
-  "agent_weighted": 59.0,
+  "weighted": 54.5,
+  "agent_weighted": 62.0,
   "ratings": [
    5,
-   6,
+   5,
    2,
    1,
    6
   ],
-  "fit": 7,
-  "note": "",
-  "file": "group-3-healthcare-insurance-legal.md",
-  "rank": 22
+  "fit": 6,
+  "note": "Red-teamed in top-20 profile 08-63-coi-lien-waiver-compliance-small-gc.md",
+  "file": "group-4-commerce-realestate-verticals.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 13
  },
  {
-  "id": "48",
-  "name": "Submittal & RFI automation for MEP subs",
-  "category": "Construction",
-  "customer": "Electrical/mechanical subcontractors",
-  "price": "$500\u20132,000/mo",
+  "id": "16",
+  "name": "Payee verification / bank-change fraud defense",
+  "category": "Fintech/security",
+  "customer": "SMB AP teams via bookkeepers; title/escrow; credit unions",
+  "price": "$99\u2013499/mo + per verification",
   "weeks": 6,
   "cost": 8000,
-  "sam": "$300M (crowded)",
-  "competitors": "mbue, Procore AI, Parspec, Bobyard, Primepoint",
-  "crowding": "Overcrowded (it became crowded during 2026)",
-  "sources": "B/D6 Deloitte E&C outlook",
-  "verdict": "The timing is right, but the window closed fast; a well-funded competitor already targets exactly this buyer. Avoid unless you take a very narrow trade niche.",
+  "sam": "$800M",
+  "competitors": "Trustpair, Eftsure, CertifID, Paymode-X, Plaid Identity Match, BILL/Ramp built-ins",
+  "crowding": "Competitive-but-open in SMB/bookkeeper-channel AP",
+  "sources": "B/D5 Deloitte APP fraud forecast; FBI IC3 BEC data",
+  "verdict": "Severe, insurable pain with a compliance tailwind. Most promising of the payments ideas if sold through bookkeeping firms rather than direct to title or credit unions.",
   "scores": [
-   7,
-   7,
-   7,
-   2,
+   8,
    5,
-   4,
-   8,
-   8,
+   6,
    3,
+   4,
+   4,
+   7,
+   6,
+   4,
    5
   ],
-  "weighted": 58.5,
-  "agent_weighted": 58.5,
+  "weighted": 54.0,
+  "agent_weighted": 65.5,
   "ratings": [
-   3,
-   5,
+   4,
+   4,
    3,
    1,
-   7
+   6
   ],
-  "fit": 4,
-  "note": "",
-  "file": "group-6-industrial-cyber-workforce.md",
-  "rank": 23
+  "fit": 6,
+  "note": "Red-teamed in top-20 profile 03-16-payee-verification-bank-change-fraud.md",
+  "file": "group-2-pricing-trade-payments-pe.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 14
  },
  {
-  "id": "11",
-  "name": "SMB collections / AR agent",
-  "category": "Finance ops",
-  "customer": "B2B SMBs on QuickBooks/Xero",
-  "price": "$49\u2013299/mo",
+  "id": "08",
+  "name": "AI security questionnaire / trust-page autopilot",
+  "category": "AI governance",
+  "customer": "10\u2013200-person SaaS vendors",
+  "price": "$300\u20131,500/mo",
   "weeks": 3,
   "cost": 3000,
   "sam": "$300M (crowded)",
-  "competitors": "Upflow, Chaser, Tesorio, Kolleno, Intuit/Xero native",
-  "crowding": "Overcrowded",
-  "sources": "A/N3 Bain; A/M1 McKinsey",
-  "verdict": "Drop the horizontal version. It's a race to the bottom against Intuit/Xero and $19\u201389 tools.",
+  "competitors": "SafeBase (free tier), Vanta, Drata, Conveyor, Loopio",
+  "crowding": "Overcrowded in general",
+  "sources": "D/F7 Forrester State of Business Buying 2026",
+  "verdict": "Easy to build, hard to win. Consider it only as a lead magnet or free tool, not the core business.",
   "scores": [
-   7,
+   6,
+   4,
    5,
-   7,
    2,
    8,
    5,
-   7,
+   8,
    6,
    2,
-   7
+   8
   ],
-  "weighted": 58.0,
-  "agent_weighted": 58.0,
+  "weighted": 53.5,
+  "agent_weighted": 59.5,
   "ratings": [
    3,
-   5,
-   2,
+   3,
+   1,
    1,
    7
   ],
   "fit": 7,
-  "note": "",
+  "note": "Red-teamed in top-20 profile 20-08-ai-security-questionnaire-autopilot.md",
   "file": "group-1-ai-governance-finance-ops.md",
-  "rank": 24
- },
- {
-  "id": "07",
-  "name": "AI customer-service 'right-to-a-human' QA",
-  "category": "AI governance",
-  "customer": "Regulated B2C brands (utilities, telcos, insurers)",
-  "price": "$1\u201310k/mo per brand",
-  "weeks": 4,
-  "cost": 6000,
-  "sam": "$150M",
-  "competitors": "Cyara, Hammer (Siemens), Bluejay, Coval, mystery-shop firms",
-  "crowding": "Competitive-but-open",
-  "sources": "D/G4 Gartner cost-per-resolution; D/G5 Gartner customer service",
-  "verdict": "A timely, regulation-driven niche with a strong PR wedge. Buyers are large enterprises, so sales are slower. Worth a 2-week validation.",
-  "scores": [
-   6,
-   5,
-   6,
-   6,
-   7,
-   4,
-   6,
-   8,
-   4,
-   7
-  ],
-  "weighted": 58.0,
-  "agent_weighted": 58.0,
-  "ratings": [
-   5,
-   5,
-   3,
-   1,
-   5
-  ],
-  "fit": 5,
-  "note": "",
-  "file": "group-1-ai-governance-finance-ops.md",
-  "rank": 25
- },
- {
-  "id": "02",
-  "name": "Shadow-AI & agent inventory",
-  "category": "AI governance",
-  "customer": "Mid-market CISOs",
-  "price": "$2\u20138/user/mo",
-  "weeks": 5,
-  "cost": 6000,
-  "sam": "$500M (crowded)",
-  "competitors": "Reco, Nudge Security, JetStream, Okta, Zluri",
-  "crowding": "Overcrowded for mid-market CISOs",
-  "sources": "B/E5 EY AI governance; C/I7 IBM; D/G2 Gartner 2027 trends",
-  "verdict": "Drop as a standalone. Fold any SMB discovery-lite features into idea 03.",
-  "scores": [
-   7,
-   7,
-   8,
-   2,
-   4,
-   3,
-   8,
-   7,
-   3,
-   5
-  ],
-  "weighted": 57.5,
-  "agent_weighted": 57.5,
-  "ratings": [
-   3,
-   4,
-   3,
-   1,
-   7
-  ],
-  "fit": 5,
-  "note": "",
-  "file": "group-1-ai-governance-finance-ops.md",
-  "rank": 26
- },
- {
-  "id": "47",
-  "name": "Maintenance troubleshooting copilot",
-  "category": "Manufacturing",
-  "customer": "Small/mid plants",
-  "price": "$300\u20131,000/plant/mo",
-  "weeks": 5,
-  "cost": 6000,
-  "sam": "$400M (crowded)",
-  "competitors": "UpKeep Nova, Edmund, LineWise, Circuit, Augmented Industries",
-  "crowding": "Overcrowded (VC-funded specialists plus every CMMS adding AI)",
-  "sources": "B/D11 Deloitte manufacturing talent",
-  "verdict": "A real problem, but the market is crowded with funded AI-native startups and CMMS incumbents. Pursue it only as a narrow OEM-vertical wedge.",
-  "scores": [
-   7,
-   5,
-   7,
-   3,
-   7,
-   4,
-   7,
-   7,
-   3,
-   6
-  ],
-  "weighted": 57.5,
-  "agent_weighted": 57.5,
-  "ratings": [
-   3,
-   5,
-   3,
-   1,
-   7
-  ],
-  "fit": 5,
-  "note": "",
-  "file": "group-6-industrial-cyber-workforce.md",
-  "rank": 27
+  "status": "Full red-team (top-20 profile)",
+  "rank": 15
  },
  {
   "id": "28",
@@ -1069,27 +616,108 @@
    7,
    7,
    7,
+   1,
+   5,
+   3,
+   7,
+   5,
+   1,
+   6
+  ],
+  "weighted": 53.5,
+  "agent_weighted": 57.5,
+  "ratings": [
    2,
-   6,
+   3,
+   2,
+   1,
+   7
+  ],
+  "fit": 4,
+  "note": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)",
+  "file": "group-3-healthcare-insurance-legal.md",
+  "status": "Light red-team",
+  "rank": 16
+ },
+ {
+  "id": "47",
+  "name": "Maintenance troubleshooting copilot",
+  "category": "Manufacturing",
+  "customer": "Small/mid plants",
+  "price": "$300\u20131,000/plant/mo",
+  "weeks": 5,
+  "cost": 6000,
+  "sam": "$400M (crowded)",
+  "competitors": "UpKeep Nova, Edmund, LineWise, Circuit, Augmented Industries",
+  "crowding": "Overcrowded (VC-funded specialists plus every CMMS adding AI)",
+  "sources": "B/D11 Deloitte manufacturing talent",
+  "verdict": "A real problem, but the market is crowded with funded AI-native startups and CMMS incumbents. Pursue it only as a narrow OEM-vertical wedge.",
+  "scores": [
+   7,
    4,
    7,
-   6,
+   2,
+   7,
+   3,
+   7,
+   7,
    2,
    6
   ],
-  "weighted": 57.5,
+  "weighted": 53.5,
   "agent_weighted": 57.5,
   "ratings": [
    3,
    4,
+   2,
+   1,
+   7
+  ],
+  "fit": 5,
+  "note": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)",
+  "file": "group-6-industrial-cyber-workforce.md",
+  "status": "Light red-team",
+  "rank": 17
+ },
+ {
+  "id": "04",
+  "name": "AI pilot kill-or-scale audit + value tracker",
+  "category": "AI governance",
+  "customer": "Mid-market CFOs & PE operating partners",
+  "price": "$8\u201325k audit + $1\u20133k/mo",
+  "weeks": 3,
+  "cost": 4000,
+  "sam": "$250M",
+  "competitors": "Larridin, Big-4/boutique consultancies, Credo AI (adjacent)",
+  "crowding": "Competitive-but-open for a services-led audit plus lightweight tracker",
+  "sources": "A/N6 Bain realization rate; C/I1 IBM CEO study; D/G3 Gartner 40% cancellations",
+  "verdict": "Viable as a productised consulting-to-SaaS wedge with fast cash. Not a venture-style SaaS on its own, and scaling to $1M depends on partners.",
+  "scores": [
+   6,
+   5,
+   6,
    3,
+   7,
+   4,
+   5,
+   8,
+   3,
+   7
+  ],
+  "weighted": 53.5,
+  "agent_weighted": 61.0,
+  "ratings": [
+   5,
+   5,
+   2,
    1,
    6
   ],
-  "fit": 4,
-  "note": "",
-  "file": "group-3-healthcare-insurance-legal.md",
-  "rank": 28
+  "fit": 7,
+  "note": "Red-teamed in top-20 profile 14-04-ai-kill-or-scale-audit-value-tracker.md",
+  "file": "group-1-ai-governance-finance-ops.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 18
  },
  {
   "id": "49",
@@ -1106,29 +734,150 @@
   "verdict": "A solid cash-flowing productized service and a plausible wedge into the non-SAP mid-market. The path to $1M ARR depends on converting clean-ups into monitoring and partner channels.",
   "scores": [
    6,
-   6,
-   6,
    5,
+   6,
+   4,
    7,
    4,
-   6,
-   6,
-   4,
-   7
-  ],
-  "weighted": 57.5,
-  "agent_weighted": 57.5,
-  "ratings": [
    5,
    6,
+   3,
+   7
+  ],
+  "weighted": 53.5,
+  "agent_weighted": 57.5,
+  "ratings": [
+   4,
+   4,
    2,
    1,
    6
   ],
   "fit": 5,
-  "note": "",
+  "note": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)",
   "file": "group-6-industrial-cyber-workforce.md",
-  "rank": 29
+  "status": "Light red-team",
+  "rank": 19
+ },
+ {
+  "id": "48",
+  "name": "Submittal & RFI automation for MEP subs",
+  "category": "Construction",
+  "customer": "Electrical/mechanical subcontractors",
+  "price": "$500\u20132,000/mo",
+  "weeks": 6,
+  "cost": 8000,
+  "sam": "$300M (crowded)",
+  "competitors": "mbue, Procore AI, Parspec, Bobyard, Primepoint",
+  "crowding": "Overcrowded (it became crowded during 2026)",
+  "sources": "B/D6 Deloitte E&C outlook",
+  "verdict": "The timing is right, but the window closed fast; a well-funded competitor already targets exactly this buyer. Avoid unless you take a very narrow trade niche.",
+  "scores": [
+   7,
+   6,
+   7,
+   1,
+   4,
+   3,
+   8,
+   7,
+   2,
+   5
+  ],
+  "weighted": 53.0,
+  "agent_weighted": 58.5,
+  "ratings": [
+   2,
+   4,
+   2,
+   1,
+   7
+  ],
+  "fit": 4,
+  "note": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)",
+  "file": "group-6-industrial-cyber-workforce.md",
+  "status": "Light red-team",
+  "rank": 20
+ },
+ {
+  "id": "18",
+  "name": "Fixed-fee pricing engine for professional-services firms",
+  "category": "Pricing",
+  "customer": "Accounting, MSP and agency firms (20\u2013500 staff)",
+  "price": "$300\u20132k/mo",
+  "weeks": 4,
+  "cost": 4000,
+  "sam": "$200M",
+  "competitors": "Ignition, Karbon, Practice Ignition, Ignition/Pricing calculators, PSA vendors",
+  "crowding": "Competitive-but-open",
+  "sources": "E/SK-5 Simon-Kucher Business Services AI Study 2026",
+  "verdict": "A credible small SaaS with good community channels, but feature-like and with thin defensibility. Pick one vertical (accounting firms) only.",
+  "scores": [
+   5,
+   4,
+   5,
+   3,
+   7,
+   6,
+   8,
+   6,
+   2,
+   8
+  ],
+  "weighted": 53.0,
+  "agent_weighted": 60.0,
+  "ratings": [
+   4,
+   4,
+   1,
+   1,
+   6
+  ],
+  "fit": 7,
+  "note": "Red-teamed in top-20 profile 18-18-fixed-fee-repricing-engine.md",
+  "file": "group-2-pricing-trade-payments-pe.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 21
+ },
+ {
+  "id": "24",
+  "name": "Prior-authorization copilot for specialty practices",
+  "category": "Healthcare admin",
+  "customer": "Independent specialty practices/ASCs",
+  "price": "$300\u20131,000/provider/mo",
+  "weeks": 8,
+  "cost": 10000,
+  "sam": "$1B+",
+  "competitors": "Silna, ClarityCare, TriFetch, Cohere, Infinitus, Availity",
+  "crowding": "Competitive-but-open, crowding fast",
+  "sources": "F/CMS-0057-F & WISeR; E/LEK-4 L.E.K.",
+  "verdict": "Huge pain, but it is the hottest-funded corner of RCM AI. Enter only as a narrow specialty/WISeR appeal-packet service, ideally bundled with #22.",
+  "scores": [
+   9,
+   6,
+   7,
+   2,
+   3,
+   4,
+   5,
+   6,
+   2,
+   4
+  ],
+  "weighted": 53.0,
+  "agent_weighted": 60.5,
+  "ratings": [
+   4,
+   4,
+   3,
+   1,
+   6
+  ],
+  "fit": 4,
+  "note": "Red-teamed in top-20 profile 16-24-prior-auth-copilot-specialty-asc.md",
+  "file": "group-3-healthcare-insurance-legal.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 22
  },
  {
   "id": "05",
@@ -1145,29 +894,270 @@
   "verdict": "Interesting gap but hard for a solo founder: enterprise sales, regulated data and a services burden. Park it unless a design partner appears via network.",
   "scores": [
    7,
+   5,
    6,
-   6,
-   6,
+   4,
    5,
    3,
    6,
    7,
-   5,
+   4,
    5
   ],
-  "weighted": 57.0,
+  "weighted": 53.0,
   "agent_weighted": 57.0,
   "ratings": [
-   5,
-   5,
-   4,
-   2,
+   3,
+   3,
+   3,
+   1,
    4
   ],
   "fit": 4,
-  "note": "",
+  "note": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)",
   "file": "group-1-ai-governance-finance-ops.md",
-  "rank": 30
+  "status": "Light red-team",
+  "rank": 23
+ },
+ {
+  "id": "11",
+  "name": "SMB collections / AR agent",
+  "category": "Finance ops",
+  "customer": "B2B SMBs on QuickBooks/Xero",
+  "price": "$49\u2013299/mo",
+  "weeks": 3,
+  "cost": 3000,
+  "sam": "$300M (crowded)",
+  "competitors": "Upflow, Chaser, Tesorio, Kolleno, Intuit/Xero native",
+  "crowding": "Overcrowded",
+  "sources": "A/N3 Bain; A/M1 McKinsey",
+  "verdict": "Drop the horizontal version. It's a race to the bottom against Intuit/Xero and $19\u201389 tools.",
+  "scores": [
+   7,
+   4,
+   7,
+   1,
+   8,
+   4,
+   6,
+   5,
+   1,
+   7
+  ],
+  "weighted": 52.5,
+  "agent_weighted": 58.0,
+  "ratings": [
+   2,
+   4,
+   1,
+   1,
+   7
+  ],
+  "fit": 7,
+  "note": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)",
+  "file": "group-1-ai-governance-finance-ops.md",
+  "status": "Light red-team",
+  "rank": 24
+ },
+ {
+  "id": "03",
+  "name": "AI acceptable-use policy + training kit via MSPs",
+  "category": "AI governance",
+  "customer": "MSPs reselling to regulated SMBs",
+  "price": "$2\u20134/user/mo wholesale",
+  "weeks": 3,
+  "cost": 3000,
+  "sam": "$150M",
+  "competitors": "Breach Secure Now, KnowBe4, CyberHoot, MSP policy-template vendors",
+  "crowding": "Competitive-but-open",
+  "sources": "C/A4 Accenture; C/K4 KPMG Trust in AI 2025",
+  "verdict": "A fast, cheap, channel-led wedge. Low defensibility, but the best fit with the founder's skills. Validate with MSPs first.",
+  "scores": [
+   4,
+   4,
+   5,
+   3,
+   9,
+   6,
+   7,
+   6,
+   2,
+   8
+  ],
+  "weighted": 52.5,
+  "agent_weighted": 60.0,
+  "ratings": [
+   4,
+   5,
+   2,
+   1,
+   6
+  ],
+  "fit": 8,
+  "note": "Red-teamed in top-20 profile 19-03-ai-acceptable-use-kit-msp.md",
+  "file": "group-1-ai-governance-finance-ops.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 25
+ },
+ {
+  "id": "07",
+  "name": "AI customer-service 'right-to-a-human' QA",
+  "category": "AI governance",
+  "customer": "Regulated B2C brands (utilities, telcos, insurers)",
+  "price": "$1\u201310k/mo per brand",
+  "weeks": 4,
+  "cost": 6000,
+  "sam": "$150M",
+  "competitors": "Cyara, Hammer (Siemens), Bluejay, Coval, mystery-shop firms",
+  "crowding": "Competitive-but-open",
+  "sources": "D/G4 Gartner cost-per-resolution; D/G5 Gartner customer service",
+  "verdict": "A timely, regulation-driven niche with a strong PR wedge. Buyers are large enterprises, so sales are slower. Worth a 2-week validation.",
+  "scores": [
+   5,
+   4,
+   5,
+   6,
+   7,
+   4,
+   6,
+   7,
+   3,
+   7
+  ],
+  "weighted": 52.5,
+  "agent_weighted": 58.0,
+  "ratings": [
+   4,
+   3,
+   2,
+   1,
+   5
+  ],
+  "fit": 5,
+  "note": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)",
+  "file": "group-1-ai-governance-finance-ops.md",
+  "status": "Light red-team",
+  "rank": 26
+ },
+ {
+  "id": "13",
+  "name": "Tariff surcharge & landed-cost repricing engine",
+  "category": "Trade",
+  "customer": "$5\u2013200M importing distributors",
+  "price": "$300\u20132k/mo",
+  "weeks": 3,
+  "cost": 4000,
+  "sam": "$200M",
+  "competitors": "Flexport tools, Zonos, Descartes, landed-cost calculators",
+  "crowding": "Competitive-but-open",
+  "sources": "D/K1-K2 Kearney Reshoring Index; D/G14 Gartner supply chain",
+  "verdict": "Fast to build but a feature, not a company. Pivot toward the surcharge/refund pass-through ledger angle, which has fresh legal urgency.",
+  "scores": [
+   6,
+   4,
+   5,
+   5,
+   7,
+   4,
+   6,
+   5,
+   2,
+   8
+  ],
+  "weighted": 52.0,
+  "agent_weighted": 59.5,
+  "ratings": [
+   4,
+   4,
+   1,
+   1,
+   5
+  ],
+  "fit": 7,
+  "note": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)",
+  "file": "group-2-pricing-trade-payments-pe.md",
+  "status": "Light red-team",
+  "rank": 27
+ },
+ {
+  "id": "02",
+  "name": "Shadow-AI & agent inventory",
+  "category": "AI governance",
+  "customer": "Mid-market CISOs",
+  "price": "$2\u20138/user/mo",
+  "weeks": 5,
+  "cost": 6000,
+  "sam": "$500M (crowded)",
+  "competitors": "Reco, Nudge Security, JetStream, Okta, Zluri",
+  "crowding": "Overcrowded for mid-market CISOs",
+  "sources": "B/E5 EY AI governance; C/I7 IBM; D/G2 Gartner 2027 trends",
+  "verdict": "Drop as a standalone. Fold any SMB discovery-lite features into idea 03.",
+  "scores": [
+   7,
+   6,
+   7,
+   1,
+   4,
+   2,
+   8,
+   6,
+   2,
+   5
+  ],
+  "weighted": 51.5,
+  "agent_weighted": 57.5,
+  "ratings": [
+   2,
+   2,
+   2,
+   1,
+   7
+  ],
+  "fit": 5,
+  "note": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)",
+  "file": "group-1-ai-governance-finance-ops.md",
+  "status": "Light red-team",
+  "rank": 28
+ },
+ {
+  "id": "61",
+  "name": "Utility-bill audit & tariff optimisation (contingency)",
+  "category": "Energy",
+  "customer": "Multi-site SMBs (restaurants, retail, clinics)",
+  "price": "30\u201350% of savings found",
+  "weeks": 4,
+  "cost": 5000,
+  "sam": "$300M",
+  "competitors": "Cass, Urjanet/Arcadia (data), local auditors, Schneider",
+  "crowding": "Competitive-but-open",
+  "sources": "B/D10 Deloitte power outlook; E/ADL-4 ADL electricity",
+  "verdict": "An unsexy, proven-payment model with an underserved SMB tail. Validate the error rate on real bills before building anything.",
+  "scores": [
+   5,
+   6,
+   5,
+   5,
+   5,
+   4,
+   5,
+   5,
+   4,
+   7
+  ],
+  "weighted": 51.0,
+  "agent_weighted": 60.0,
+  "ratings": [
+   4,
+   4,
+   2,
+   1,
+   4
+  ],
+  "fit": 6,
+  "note": "Red-teamed in top-20 profile 17-61-utility-bill-audit-multisite-smb.md",
+  "file": "group-4-commerce-realestate-verticals.md",
+  "status": "Full red-team (top-20 profile)",
+  "rank": 29
  },
  {
   "id": "01",
@@ -1194,7 +1184,7 @@
    2,
    6
   ],
-  "weighted": 56.5,
+  "weighted": 50.7,
   "agent_weighted": 56.5,
   "ratings": [
    3,
@@ -1204,9 +1194,10 @@
    7
   ],
   "fit": 6,
-  "note": "",
+  "note": "Raw competitive-research score 56.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-1-ai-governance-finance-ops.md",
-  "rank": 31
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
+  "rank": 30
  },
  {
   "id": "14",
@@ -1233,7 +1224,7 @@
    2,
    7
   ],
-  "weighted": 56.5,
+  "weighted": 50.7,
   "agent_weighted": 56.5,
   "ratings": [
    3,
@@ -1243,9 +1234,10 @@
    6
   ],
   "fit": 5,
-  "note": "",
+  "note": "Raw competitive-research score 56.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-2-pricing-trade-payments-pe.md",
-  "rank": 32
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
+  "rank": 31
  },
  {
   "id": "65",
@@ -1272,7 +1264,7 @@
    2,
    8
   ],
-  "weighted": 56.0,
+  "weighted": 50.2,
   "agent_weighted": 56.0,
   "ratings": [
    2,
@@ -1282,9 +1274,10 @@
    7
   ],
   "fit": 7,
-  "note": "",
+  "note": "Raw competitive-research score 56.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-2-pricing-trade-payments-pe.md",
-  "rank": 33
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
+  "rank": 32
  },
  {
   "id": "53",
@@ -1311,7 +1304,7 @@
    3,
    7
   ],
-  "weighted": 56.0,
+  "weighted": 50.2,
   "agent_weighted": 56.0,
   "ratings": [
    3,
@@ -1321,9 +1314,10 @@
    6
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 56.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-4-commerce-realestate-verticals.md",
-  "rank": 34
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
+  "rank": 33
  },
  {
   "id": "33",
@@ -1350,7 +1344,7 @@
    3,
    8
   ],
-  "weighted": 55.0,
+  "weighted": 49.2,
   "agent_weighted": 55.0,
   "ratings": [
    3,
@@ -1360,9 +1354,10 @@
    6
   ],
   "fit": 6,
-  "note": "",
+  "note": "Raw competitive-research score 55.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-4-commerce-realestate-verticals.md",
-  "rank": 35
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
+  "rank": 34
  },
  {
   "id": "59",
@@ -1389,7 +1384,7 @@
    4,
    7
   ],
-  "weighted": 54.5,
+  "weighted": 48.7,
   "agent_weighted": 54.5,
   "ratings": [
    3,
@@ -1399,8 +1394,49 @@
    5
   ],
   "fit": 5,
-  "note": "",
+  "note": "Raw competitive-research score 54.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-6-industrial-cyber-workforce.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
+  "rank": 35
+ },
+ {
+  "id": "50",
+  "name": "Large-load interconnection & tariff tracker",
+  "category": "Energy",
+  "customer": "Data-center/industrial developers, site selectors, utilities' large customers",
+  "price": "$500\u20131,500/user/mo or $10\u201340k/yr team",
+  "weeks": 6,
+  "cost": 8000,
+  "sam": "$50\u2013150M (small buyer count)",
+  "competitors": "GridStatus, Paces, Enverus, interconnection.fyi, law-firm trackers",
+  "crowding": "Underserved for a tariff, rules and process tracker",
+  "sources": "B/D10 Deloitte power outlook; B/D6; E/ADL-4 ADL future of electricity",
+  "verdict": "The best fit in this group: urgent, high-WTP, information-asymmetric, buildable solo, with a clear gap between free research PDFs and expensive data incumbents.",
+  "scores": [
+   7,
+   3,
+   4,
+   2,
+   7,
+   4,
+   7,
+   6,
+   2,
+   7
+  ],
+  "weighted": 48.5,
+  "agent_weighted": 74.0,
+  "ratings": [
+   4,
+   4,
+   2,
+   1,
+   7
+  ],
+  "fit": 6,
+  "note": "Red-teamed in top-20 profile 01-50-large-load-power-path-tracker.md",
+  "file": "group-6-industrial-cyber-workforce.md",
+  "status": "Full red-team (top-20 profile)",
   "rank": 36
  },
  {
@@ -1428,7 +1464,7 @@
    3,
    7
   ],
-  "weighted": 54.0,
+  "weighted": 48.2,
   "agent_weighted": 54.0,
   "ratings": [
    3,
@@ -1438,8 +1474,9 @@
    7
   ],
   "fit": 8,
-  "note": "",
+  "note": "Raw competitive-research score 54.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-2-pricing-trade-payments-pe.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 37
  },
  {
@@ -1467,7 +1504,7 @@
    3,
    7
   ],
-  "weighted": 54.0,
+  "weighted": 48.2,
   "agent_weighted": 54.0,
   "ratings": [
    3,
@@ -1477,8 +1514,9 @@
    5
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 54.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-6-industrial-cyber-workforce.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 38
  },
  {
@@ -1506,7 +1544,7 @@
    3,
    4
   ],
-  "weighted": 53.5,
+  "weighted": 47.7,
   "agent_weighted": 53.5,
   "ratings": [
    2,
@@ -1516,8 +1554,9 @@
    7
   ],
   "fit": 3,
-  "note": "",
+  "note": "Raw competitive-research score 53.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-6-industrial-cyber-workforce.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 39
  },
  {
@@ -1545,7 +1584,7 @@
    2,
    7
   ],
-  "weighted": 53.5,
+  "weighted": 47.7,
   "agent_weighted": 53.5,
   "ratings": [
    3,
@@ -1555,8 +1594,9 @@
    6
   ],
   "fit": 5,
-  "note": "",
+  "note": "Raw competitive-research score 53.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-3-healthcare-insurance-legal.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 40
  },
  {
@@ -1584,7 +1624,7 @@
    3,
    7
   ],
-  "weighted": 53.5,
+  "weighted": 47.7,
   "agent_weighted": 53.5,
   "ratings": [
    3,
@@ -1594,8 +1634,9 @@
    6
   ],
   "fit": 5,
-  "note": "",
+  "note": "Raw competitive-research score 53.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 41
  },
  {
@@ -1623,7 +1664,7 @@
    4,
    5
   ],
-  "weighted": 53.5,
+  "weighted": 47.7,
   "agent_weighted": 53.5,
   "ratings": [
    3,
@@ -1633,8 +1674,9 @@
    6
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 53.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-6-industrial-cyber-workforce.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 42
  },
  {
@@ -1662,7 +1704,7 @@
    3,
    6
   ],
-  "weighted": 53.5,
+  "weighted": 47.7,
   "agent_weighted": 53.5,
   "ratings": [
    3,
@@ -1672,8 +1714,9 @@
    5
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 53.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-3-healthcare-insurance-legal.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 43
  },
  {
@@ -1701,7 +1744,7 @@
    4,
    8
   ],
-  "weighted": 53.5,
+  "weighted": 47.7,
   "agent_weighted": 53.5,
   "ratings": [
    3,
@@ -1711,8 +1754,9 @@
    5
   ],
   "fit": 8,
-  "note": "",
+  "note": "Raw competitive-research score 53.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-4-commerce-realestate-verticals.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 44
  },
  {
@@ -1740,7 +1784,7 @@
    4,
    5
   ],
-  "weighted": 53.5,
+  "weighted": 47.7,
   "agent_weighted": 53.5,
   "ratings": [
    3,
@@ -1750,8 +1794,9 @@
    4
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 53.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-3-healthcare-insurance-legal.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 45
  },
  {
@@ -1779,7 +1824,7 @@
    3,
    6
   ],
-  "weighted": 53.0,
+  "weighted": 47.2,
   "agent_weighted": 53.0,
   "ratings": [
    4,
@@ -1789,8 +1834,9 @@
    6
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 53.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 46
  },
  {
@@ -1818,7 +1864,7 @@
    3,
    4
   ],
-  "weighted": 52.5,
+  "weighted": 46.7,
   "agent_weighted": 52.5,
   "ratings": [
    2,
@@ -1828,8 +1874,9 @@
    8
   ],
   "fit": 5,
-  "note": "",
+  "note": "Raw competitive-research score 52.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-1-ai-governance-finance-ops.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 47
  },
  {
@@ -1857,7 +1904,7 @@
    4,
    6
   ],
-  "weighted": 52.5,
+  "weighted": 46.7,
   "agent_weighted": 52.5,
   "ratings": [
    3,
@@ -1867,8 +1914,9 @@
    4
   ],
   "fit": 3,
-  "note": "",
+  "note": "Raw competitive-research score 52.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-3-healthcare-insurance-legal.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 48
  },
  {
@@ -1896,7 +1944,7 @@
    5,
    7
   ],
-  "weighted": 52.5,
+  "weighted": 46.7,
   "agent_weighted": 52.5,
   "ratings": [
    3,
@@ -1906,8 +1954,9 @@
    4
   ],
   "fit": 3,
-  "note": "",
+  "note": "Raw competitive-research score 52.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-4-commerce-realestate-verticals.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 49
  },
  {
@@ -1935,7 +1984,7 @@
    3,
    5
   ],
-  "weighted": 52.0,
+  "weighted": 46.2,
   "agent_weighted": 52.0,
   "ratings": [
    3,
@@ -1945,8 +1994,9 @@
    7
   ],
   "fit": 2,
-  "note": "",
+  "note": "Raw competitive-research score 52.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 50
  },
  {
@@ -1974,7 +2024,7 @@
    3,
    7
   ],
-  "weighted": 52.0,
+  "weighted": 46.2,
   "agent_weighted": 52.0,
   "ratings": [
    3,
@@ -1984,8 +2034,9 @@
    6
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 52.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-2-pricing-trade-payments-pe.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 51
  },
  {
@@ -2013,7 +2064,7 @@
    5,
    5
   ],
-  "weighted": 52.0,
+  "weighted": 46.2,
   "agent_weighted": 52.0,
   "ratings": [
    3,
@@ -2023,8 +2074,9 @@
    4
   ],
   "fit": 3,
-  "note": "",
+  "note": "Raw competitive-research score 52.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-2-pricing-trade-payments-pe.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 52
  },
  {
@@ -2052,7 +2104,7 @@
    5,
    5
   ],
-  "weighted": 51.5,
+  "weighted": 45.7,
   "agent_weighted": 51.5,
   "ratings": [
    4,
@@ -2062,8 +2114,9 @@
    5
   ],
   "fit": 2,
-  "note": "",
+  "note": "Raw competitive-research score 51.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 53
  },
  {
@@ -2091,7 +2144,7 @@
    4,
    5
   ],
-  "weighted": 51.0,
+  "weighted": 45.2,
   "agent_weighted": 51.0,
   "ratings": [
    3,
@@ -2101,8 +2154,9 @@
    4
   ],
   "fit": 3,
-  "note": "",
+  "note": "Raw competitive-research score 51.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-3-healthcare-insurance-legal.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 54
  },
  {
@@ -2130,7 +2184,7 @@
    3,
    6
   ],
-  "weighted": 50.5,
+  "weighted": 44.7,
   "agent_weighted": 50.5,
   "ratings": [
    3,
@@ -2140,8 +2194,9 @@
    7
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 50.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 55
  },
  {
@@ -2169,7 +2224,7 @@
    4,
    6
   ],
-  "weighted": 50.5,
+  "weighted": 44.7,
   "agent_weighted": 50.5,
   "ratings": [
    2,
@@ -2179,8 +2234,9 @@
    6
   ],
   "fit": 5,
-  "note": "",
+  "note": "Raw competitive-research score 50.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-1-ai-governance-finance-ops.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 56
  },
  {
@@ -2208,7 +2264,7 @@
    3,
    6
   ],
-  "weighted": 49.5,
+  "weighted": 43.7,
   "agent_weighted": 49.5,
   "ratings": [
    2,
@@ -2218,8 +2274,9 @@
    5
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 49.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 57
  },
  {
@@ -2247,7 +2304,7 @@
    2,
    8
   ],
-  "weighted": 49.0,
+  "weighted": 43.2,
   "agent_weighted": 49.0,
   "ratings": [
    2,
@@ -2257,8 +2314,9 @@
    7
   ],
   "fit": 6,
-  "note": "",
+  "note": "Raw competitive-research score 49.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-4-commerce-realestate-verticals.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 58
  },
  {
@@ -2286,7 +2344,7 @@
    2,
    7
   ],
-  "weighted": 48.5,
+  "weighted": 42.7,
   "agent_weighted": 48.5,
   "ratings": [
    2,
@@ -2296,8 +2354,9 @@
    6
   ],
   "fit": 5,
-  "note": "",
+  "note": "Raw competitive-research score 48.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 59
  },
  {
@@ -2325,7 +2384,7 @@
    2,
    7
   ],
-  "weighted": 48.5,
+  "weighted": 42.7,
   "agent_weighted": 48.5,
   "ratings": [
    3,
@@ -2335,8 +2394,9 @@
    5
   ],
   "fit": 5,
-  "note": "",
+  "note": "Raw competitive-research score 48.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-3-healthcare-insurance-legal.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 60
  },
  {
@@ -2364,7 +2424,7 @@
    2,
    5
   ],
-  "weighted": 48.0,
+  "weighted": 42.2,
   "agent_weighted": 48.0,
   "ratings": [
    2,
@@ -2374,8 +2434,9 @@
    8
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 48.0; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 61
  },
  {
@@ -2403,7 +2464,7 @@
    3,
    6
   ],
-  "weighted": 47.5,
+  "weighted": 41.7,
   "agent_weighted": 47.5,
   "ratings": [
    2,
@@ -2413,8 +2474,9 @@
    7
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 47.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 62
  },
  {
@@ -2442,7 +2504,7 @@
    3,
    6
   ],
-  "weighted": 47.5,
+  "weighted": 41.7,
   "agent_weighted": 47.5,
   "ratings": [
    2,
@@ -2452,8 +2514,9 @@
    6
   ],
   "fit": 4,
-  "note": "",
+  "note": "Raw competitive-research score 47.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 63
  },
  {
@@ -2481,7 +2544,7 @@
    2,
    8
   ],
-  "weighted": 45.5,
+  "weighted": 39.7,
   "agent_weighted": 45.5,
   "ratings": [
    1,
@@ -2491,8 +2554,9 @@
    7
   ],
   "fit": 8,
-  "note": "",
+  "note": "Raw competitive-research score 45.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-4-commerce-realestate-verticals.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 64
  },
  {
@@ -2520,7 +2584,7 @@
    2,
    4
   ],
-  "weighted": 43.5,
+  "weighted": 37.7,
   "agent_weighted": 43.5,
   "ratings": [
    1,
@@ -2530,8 +2594,9 @@
    8
   ],
   "fit": 2,
-  "note": "",
+  "note": "Raw competitive-research score 43.5; calibrated by the median drop (5.8) seen when 30 other ideas were red-teamed.",
   "file": "group-5-compliance-deadlines.md",
+  "status": "Not red-teamed: median red-team haircut of -5.8 applied",
   "rank": 65
  }
 ]

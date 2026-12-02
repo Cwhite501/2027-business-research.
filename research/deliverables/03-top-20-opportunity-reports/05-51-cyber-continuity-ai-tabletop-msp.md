@@ -1,4 +1,4 @@
-# #09 — DrillKit: cyber continuity plan + AI-run tabletop exercises, white-labelled for MSPs and sold at cyber-insurance renewal
+# #05 (overall rank 5 of 65, weighted score 58.0/100) — DrillKit: cyber continuity plan + AI-run tabletop exercises, white-labelled for MSPs and sold at cyber-insurance renewal
 
 **Idea ID:** 51 | **Weighted score:** 58.0 / 100 after red-team (competitive pass: 63.0 weighted) | **Verdict in one sentence:** Insurer and compliance pressure is real, and the MSP channel suits the founder, but at least six white-label tabletop platforms already exist, so this works only as a cheaper, faster, small-MSP product, not as a category creator.
 

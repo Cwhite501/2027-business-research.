@@ -1,4 +1,4 @@
-# #02 — PortfolioSprint: a fixed-price 30-day AI deployment sprint sold to lower-mid-market PE funds and repeated across their portfolio companies
+# #01 (overall rank 1 of 65, weighted score 61.0/100) — PortfolioSprint: a fixed-price 30-day AI deployment sprint sold to lower-mid-market PE funds and repeated across their portfolio companies
 
 **Idea ID:** 21 | **Weighted score:** 61.0 / 100 after red team (competitive-research pass: 66) | **Verdict in one sentence:** The fastest credible route to $1M of *revenue* in this whole study, but it is a consulting business with a crowded, well-funded top end (the Anthropic/Blackstone/H&F services company is explicitly aimed at mid-sized firms) and near-identical boutique offers already on the market, so it should be run as a cash-generating services wedge that funds one or two reusable software agents, not as a SaaS company.
 

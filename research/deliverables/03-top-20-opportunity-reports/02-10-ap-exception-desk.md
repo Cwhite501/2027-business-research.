@@ -1,4 +1,4 @@
-# #05 — ExceptionDesk: an AI clerk that clears invoice mismatches from the AP inbox of mid-market distributors and manufacturers
+# #02 (overall rank 2 of 65, weighted score 60.5/100) — ExceptionDesk: an AI clerk that clears invoice mismatches from the AP inbox of mid-market distributors and manufacturers
 
 **Idea ID:** 10 | **Weighted score:** 60.5 / 100 (red-teamed; competitive-research pass was 62.5 on the same weights) | **Verdict in one sentence:** Real, frequent, budgeted pain with a credible ERP-reseller channel. The window is narrowing, though: ERPs are adding AI matching themselves and well-funded AP suites are shipping supplier agents. Pursue it only as a narrow "exception resolution" overlay for one ERP and one vertical, sold through that ERP's resellers, and kill it quickly if resellers won't co-sell.
 

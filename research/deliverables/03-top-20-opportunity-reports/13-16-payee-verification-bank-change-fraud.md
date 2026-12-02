@@ -1,4 +1,4 @@
-# #03 — PayeeGuard: "verify before you pay" bank-detail-change checks for small-business accounts-payable, sold through bookkeeping firms
+# #13 (overall rank 14 of 65, weighted score 54.0/100) — PayeeGuard: "verify before you pay" bank-detail-change checks for small-business accounts-payable, sold through bookkeeping firms
 
 **Idea ID:** 16 | **Weighted score:** 54.0 / 100 after red team (competitive-research pass: 63 as stated; 65.5 by formula) | **Verdict in one sentence:** The pain is real and expensive, but the red team found that the two AP platforms SMBs are moving to (Ramp and Bill) already bundle vendor bank-ownership verification and are marketing it against the 2026 Nacha rule, the reliable ownership data sits behind quote-only bank networks, and the compliance "deadline" has already passed — so this survives only as a narrow workflow-and-evidence tool for bookkeeping firms whose clients pay from QuickBooks/Xero/bank portals, not as a standalone fraud-data business.
 

@@ -1,4 +1,4 @@
-# #15 — PermitPilot: permit, registration-number and rules tracking for short-term-rental property managers
+# #09 (overall rank 9 of 65, weighted score 55.0/100) — PermitPilot: permit, registration-number and rules tracking for short-term-rental property managers
 
 **Idea ID:** 60 | **Weighted score:** 55.0 / 100 (red-teamed; competitive-research pass was 60.5 on the same weights) | **Verdict in one sentence:** The red team weakened this idea. The tax-filing half is now automated by a property-management system (Hospitable, all 50 US states since June 2026), by Avalara MyLodgeTax ($39/property/month) and by Hostax on Guesty's marketplace. The EU registration "deadline" has fragmented: Spain's national register was annulled in May 2026. What remains is a narrower, SEO-friendly **permit and registration-renewal tracker for multi-city US property managers**, which partners with tax tools rather than competing with them. It is modest, founder-friendly, and probably capped at a few million ARR.
 

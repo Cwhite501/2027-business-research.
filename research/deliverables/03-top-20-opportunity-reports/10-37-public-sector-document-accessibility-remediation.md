@@ -1,4 +1,4 @@
-# #11 — "AgendaReady": AI-plus-human accessibility remediation of PDFs and documents for US local governments and schools (ADA Title II)
+# #10 (overall rank 10 of 65, weighted score 54.5/100) — "AgendaReady": AI-plus-human accessibility remediation of PDFs and documents for US local governments and schools (ADA Title II)
 
 **Idea ID:** 37 | **Weighted score:** 54.5 / 100 after red-teaming (we'll finalise; the competitive pass gave 62) | **Verdict in one sentence:** A real, dated legal obligation with documented procurement money. But the per-page price is collapsing toward $0.50–$4, free open-source tools and agenda-platform bundles are arriving, and the 2028 small-government wave (most of the ~91,000 entities) faces live political and legal risk. Pursue it only as a recurring "accessible public-meeting packets" subscription for mid-size governments, not as per-page remediation.
 

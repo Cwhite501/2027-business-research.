@@ -1,4 +1,4 @@
-# #12 — PackWatch: AI that reads borrower reporting packs and flags covenant trouble early for small private-credit funds and regional banks
+# #04 (overall rank 4 of 65, weighted score 58.5/100) — PackWatch: AI that reads borrower reporting packs and flags covenant trouble early for small private-credit funds and regional banks
 
 **Idea ID:** 56 | **Weighted score:** 58.5 / 100 (red-teamed; competitive-research pass was 61.5 on the same weights) | **Verdict in one sentence:** The best-timed market in this group: private-credit stress is real and monitoring is still largely manual. But it is crowding fast (Carta, Chronograph, CovenantIQ, Alkymi, Hebbia, Moody's). Buyers are slow, security-heavy and regulated, so for this founder it only works as a tech-enabled "outsourced monitoring analyst" service sold to small funds, ideally with a credit-industry co-founder.
 

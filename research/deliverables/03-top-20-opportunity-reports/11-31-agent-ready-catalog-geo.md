@@ -1,4 +1,4 @@
-# #13 — AI Shelf: agent-ready catalogs and AI-assistant visibility (GEO) for Shopify/DTC brands
+# #11 (overall rank 12 of 65, weighted score 54.5/100) — AI Shelf: agent-ready catalogs and AI-assistant visibility (GEO) for Shopify/DTC brands
 
 **Idea ID:** 31 | **Weighted score:** 54.5 / 100 (red-teamed; competitive-research pass was 61.0 on the same weights) | **Verdict in one sentence:** **Avoid as a standalone venture.** The catalog half is now native to Shopify, the tracking half is venture-saturated, and the app tier is already churning. The only wedge with any defensibility is a done-for-you "AI shelf" service for one regulated-claims vertical, sold white-label through Shopify agencies. That is a good consulting sideline for this founder, not a scalable company.
 

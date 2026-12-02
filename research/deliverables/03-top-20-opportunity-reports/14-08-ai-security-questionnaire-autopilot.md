@@ -1,4 +1,4 @@
-# #20 — AI Trust Pack: AI-feature security questionnaire and trust-page autopilot for small SaaS vendors
+# #14 (overall rank 15 of 65, weighted score 53.5/100) — AI Trust Pack: AI-feature security questionnaire and trust-page autopilot for small SaaS vendors
 
 **Idea ID:** 08 | **Weighted score:** 53.5 / 100 (red-teamed; competitive-research pass was 59.5 on the same weights) | **Verdict in one sentence:** The pain is real (AI features double enterprise buying groups and add AI-risk questions to every review), but the product has been absorbed. Drata shipped agentic questionnaire response and AI trust-centre creation in March 2026. Vanta bundles AI questionnaire automation from its Plus tier. SafeBase offers a free trust centre. Low-cost compliance players such as Comp AI raised $34M in September 2026. **Do not build this as a business.** At most, build a free "AI addendum pack" generator as a lead magnet for another product.
 

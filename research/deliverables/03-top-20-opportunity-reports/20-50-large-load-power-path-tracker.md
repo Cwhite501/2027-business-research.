@@ -1,4 +1,4 @@
-# #01 — PowerPath: large-load utility interconnection requirements, queue and tariff tracker for data-center and industrial developers
+# #20 (overall rank 36 of 65, weighted score 48.5/100) — PowerPath: large-load utility interconnection requirements, queue and tariff tracker for data-center and industrial developers
 
 **Idea ID:** 50 | **Weighted score:** 48.5 / 100 after red-team (competitive-research pass: 74.0 weighted / 73 unweighted). We'll finalise. | **Verdict in one sentence:** The pain is real, but the core product (a utility-by-utility database of large-load tariffs) is already given away free by at least five organisations. What is left is a thin paid layer of alerts and diligence memos for a few hundred buyers, so this should drop out of the #1 slot.
 

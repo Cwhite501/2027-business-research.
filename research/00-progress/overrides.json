@@ -458,5 +458,225 @@
   ],
   "reason": "Red-teamed in top-20 profile 17-61-utility-bill-audit-multisite-smb.md",
   "profile": "17-61-utility-bill-audit-multisite-smb.md"
+ },
+ "13": {
+  "scores": [
+   6,
+   4,
+   5,
+   5,
+   7,
+   4,
+   6,
+   5,
+   2,
+   8
+  ],
+  "ratings": [
+   4,
+   4,
+   1,
+   1,
+   5
+  ],
+  "reason": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)"
+ },
+ "64": {
+  "scores": [
+   7,
+   5,
+   5,
+   2,
+   7,
+   5,
+   7,
+   6,
+   2,
+   8
+  ],
+  "ratings": [
+   4,
+   5,
+   2,
+   1,
+   6
+  ],
+  "reason": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)"
+ },
+ "48": {
+  "scores": [
+   7,
+   6,
+   7,
+   1,
+   4,
+   3,
+   8,
+   7,
+   2,
+   5
+  ],
+  "ratings": [
+   2,
+   4,
+   2,
+   1,
+   7
+  ],
+  "reason": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)"
+ },
+ "11": {
+  "scores": [
+   7,
+   4,
+   7,
+   1,
+   8,
+   4,
+   6,
+   5,
+   1,
+   7
+  ],
+  "ratings": [
+   2,
+   4,
+   1,
+   1,
+   7
+  ],
+  "reason": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)"
+ },
+ "07": {
+  "scores": [
+   5,
+   4,
+   5,
+   6,
+   7,
+   4,
+   6,
+   7,
+   3,
+   7
+  ],
+  "ratings": [
+   4,
+   3,
+   2,
+   1,
+   5
+  ],
+  "reason": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)"
+ },
+ "02": {
+  "scores": [
+   7,
+   6,
+   7,
+   1,
+   4,
+   2,
+   8,
+   6,
+   2,
+   5
+  ],
+  "ratings": [
+   2,
+   2,
+   2,
+   1,
+   7
+  ],
+  "reason": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)"
+ },
+ "47": {
+  "scores": [
+   7,
+   4,
+   7,
+   2,
+   7,
+   3,
+   7,
+   7,
+   2,
+   6
+  ],
+  "ratings": [
+   3,
+   4,
+   2,
+   1,
+   7
+  ],
+  "reason": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)"
+ },
+ "28": {
+  "scores": [
+   7,
+   7,
+   7,
+   1,
+   5,
+   3,
+   7,
+   5,
+   1,
+   6
+  ],
+  "ratings": [
+   2,
+   3,
+   2,
+   1,
+   7
+  ],
+  "reason": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)"
+ },
+ "49": {
+  "scores": [
+   6,
+   5,
+   6,
+   4,
+   7,
+   4,
+   5,
+   6,
+   3,
+   7
+  ],
+  "ratings": [
+   4,
+   4,
+   2,
+   1,
+   6
+  ],
+  "reason": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)"
+ },
+ "05": {
+  "scores": [
+   7,
+   5,
+   6,
+   4,
+   5,
+   3,
+   6,
+   7,
+   4,
+   5
+  ],
+  "ratings": [
+   3,
+   3,
+   3,
+   1,
+   4
+  ],
+  "reason": "Light red-team (research/02-competitive-research/redteam-ranks-21-30.md)"
  }
 }

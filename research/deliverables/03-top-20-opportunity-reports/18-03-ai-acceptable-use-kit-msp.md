@@ -1,4 +1,4 @@
-# #19 — PolicyPilot: AI acceptable-use policy + role micro-training + attestation kit, white-labelled through MSPs
+# #18 (overall rank 25 of 65, weighted score 52.5/100) — PolicyPilot: AI acceptable-use policy + role micro-training + attestation kit, white-labelled through MSPs
 
 **Idea ID:** 03 | **Weighted score:** 52.5 / 100 after red-team (competitive pass: 60.0 weighted) | **Verdict in one sentence:** It is the fastest and cheapest of all the ideas to build and it fits the founder's channel-marketing skills, but the product is close to commoditised (AISafeIQ wholesales almost exactly this at $1.99/user/month, DefendWise offers flat $399/month unlimited white-label training, and free policy templates abound) while two regulatory hooks weakened in 2026, so it only works as a low-price, high-volume MSP add-on or as a feature inside a broader MSP product.
 

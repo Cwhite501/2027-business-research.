@@ -1,4 +1,4 @@
-# #06 — MarginLeak: a fixed-price margin-leakage audit that converts into a monthly price-realisation monitor (with optional gainshare) for $20–500M B2B distributors
+# #06 (overall rank 6 of 65, weighted score 58.0/100) — MarginLeak: a fixed-price margin-leakage audit that converts into a monthly price-realisation monitor (with optional gainshare) for $20–500M B2B distributors
 
 **Idea ID:** 12 | **Weighted score:** 58.0 / 100 after red team (competitive-research pass: 62 stated; 63.0 by formula) | **Verdict in one sentence:** The money is real and measurable (firms realise well under half of planned price increases, and distributors' margins are being squeezed), and gainshare consultancies prove buyers will pay for recovered margin — but this is a high-touch, data-wrangling, relationship sale into an industry the founder doesn't know, at a moment when $60M+ of venture money is flowing into AI tools for distributors, so it works only as an audit-led, single-ERP, single-vertical "productised service that becomes software".
 
