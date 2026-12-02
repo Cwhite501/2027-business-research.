@@ -1,0 +1,327 @@
+{
+ "01": {
+  "crowding": "**Overcrowded.** At least 8 well-funded vendors plus Ramp/1Password bundling.",
+  "pricing": "$300\u20131,500/mo. That is hard to defend when it comes bundled free with Ramp.",
+  "verdict": "Drop. This is a feature that spend/SaaS-management incumbents are already giving away."
+ },
+ "02": {
+  "crowding": "**Overcrowded** for mid-market CISOs.",
+  "pricing": "",
+  "verdict": "Drop as a standalone. Fold any SMB discovery-lite features into idea 03."
+ },
+ "03": {
+  "crowding": "**Competitive-but-open.** BSN is the clear leader, but there is no dominant AI-specific white-label player, and the content is quick to build.",
+  "pricing": "Wholesale to MSPs at $2\u20134/user/mo, or $49\u2013149/client/mo with MSP markup. Plus an MSP platform fee of $99\u2013299/mo. $1M ARR needs roughly 300\u2013500 MSPs at about $250/mo average.",
+  "verdict": "A fast, cheap, channel-led wedge. Low defensibility, but the best fit with the founder's skills. Validate with MSPs first."
+ },
+ "04": {
+  "crowding": "**Competitive-but-open** for a services-led audit plus lightweight tracker. Overcrowded if pitched as enterprise SaaS.",
+  "pricing": "",
+  "verdict": "Viable as a productised consulting-to-SaaS wedge with fast cash. Not a venture-style SaaS on its own, and scaling to $1M depends on partners."
+ },
+ "05": {
+  "crowding": "**Unclear-demand / competitive-but-open.** The tooling is crowded, but the vertical, ops-facing \"QA desk\" is thin.",
+  "pricing": "",
+  "verdict": "Interesting gap but hard for a solo founder: enterprise sales, regulated data and a services burden. Park it unless a design partner appears via network."
+ },
+ "06": {
+  "crowding": "**Overcrowded.** The incumbents are Stripe, Adyen and Salesforce, and Paid has $33M for the exact \"outcome\" angle.",
+  "pricing": "",
+  "verdict": "Drop. Payment giants consolidated the category and a well-funded specialist owns the \"outcome\" narrative."
+ },
+ "07": {
+  "crowding": "**Competitive-but-open.** Voice-testing tools are crowded, but external compliance monitoring and benchmarking is open.",
+  "pricing": "",
+  "verdict": "A timely, regulation-driven niche with a strong PR wedge. Buyers are large enterprises, so sales are slower. Worth a 2-week validation."
+ },
+ "08": {
+  "crowding": "**Overcrowded** in general. A thin open niche exists for an \"AI addendum pack\" at the very low end, but SafeBase's free tier and $49 Trustpage cap prices.",
+  "pricing": "",
+  "verdict": "Easy to build, hard to win. Consider it only as a lead magnet or free tool, not the core business."
+ },
+ "09": {
+  "crowding": "**Unclear-demand.** The regulation is in flux and the SMB scope is limited.",
+  "pricing": "",
+  "verdict": "Drop for now. Regulatory tailwinds weakened in 2026 and the SMB ICP is largely out of scope. Watch for enforcement in 2027."
+ },
+ "10": {
+  "crowding": "**Competitive-but-open.** Suites are crowded, but the \"inbox overlay for legacy-ERP mid-market\" is thinner.",
+  "pricing": "",
+  "verdict": "The most \"real-pain, real-budget\" idea. Viable if narrowed to one ERP and one vertical and sold through VARs. Integration risk is the main concern."
+ },
+ "11": {
+  "crowding": "**Overcrowded.**",
+  "pricing": "",
+  "verdict": "Drop the horizontal version. It's a race to the bottom against Intuit/Xero and $19\u201389 tools."
+ },
+ "12": {
+  "crowding": "**Competitive-but-open** at the low end of the market. The enterprise end is crowded.",
+  "pricing": "",
+  "verdict": "Real, paid problem with a proven gainshare model, but sales-heavy. Viable as a productized audit that converts into SaaS, not as self-serve."
+ },
+ "13": {
+  "crowding": "**Competitive-but-open**. Many calculators exist, but few systems sit between customs and the price list.",
+  "pricing": "",
+  "verdict": "Fast to build but a feature, not a company. Pivot toward the surcharge/refund pass-through ledger angle, which has fresh legal urgency."
+ },
+ "14": {
+  "crowding": "**Overcrowded** for IEEPA refunds. **Competitive-but-open** for SMB drawback.",
+  "pricing": "",
+  "verdict": "The time-limited opportunity is real but already swarmed, mostly lawyer-gated, and one-time revenue. Skip IEEPA recovery. SMB drawback is a slower, durable niche, best done as a broker-partner software play."
+ },
+ "15": {
+  "crowding": "**Overcrowded**.",
+  "pricing": "",
+  "verdict": "Proven demand, but a red ocean with commodity pricing. Avoid unless a specific uncovered PSP/marketplace niche is validated."
+ },
+ "16": {
+  "crowding": "**Competitive-but-open** in SMB/bookkeeper-channel AP. Crowded in title/escrow.",
+  "pricing": "",
+  "verdict": "Severe, insurable pain with a compliance tailwind. Most promising of the payments ideas if sold through bookkeeping firms rather than direct to title or credit unions."
+ },
+ "17": {
+  "crowding": "**Underserved** in the niche, but the niche is small.",
+  "pricing": "",
+  "verdict": "Clear white space and a fast MVP, but a niche ceiling. Good as a wedge into ABL/private-credit monitoring."
+ },
+ "18": {
+  "crowding": "**Competitive-but-open**. Proposal tools are crowded; repricing from historical timesheets is thinner.",
+  "pricing": "",
+  "verdict": "A credible small SaaS with good community channels, but feature-like and with thin defensibility. Pick one vertical (accounting firms) only."
+ },
+ "19": {
+  "crowding": "**Unclear-demand** for standalone software. Buyers prefer advisor-bundled solutions.",
+  "pricing": "",
+  "verdict": "Poor founder-market fit and enterprise sales. Pass."
+ },
+ "20": {
+  "crowding": "**Competitive** and moving toward crowded.",
+  "pricing": "",
+  "verdict": "Pass as a standalone product. At most, a module within idea 21."
+ },
+ "21": {
+  "crowding": "**Competitive-but-open**. The top end is captured by Ode/OpenAI/the big consultancies; the low end is fragmented boutiques.",
+  "pricing": "",
+  "verdict": "The fastest route to $1M revenue (about 20\u201330 sprints) with strong timing. It is services, not SaaS: plan to productize the repeatable agents."
+ },
+ "65": {
+  "crowding": "**Overcrowded**. More than 15 tools, with price points down to $19/mo.",
+  "pricing": "",
+  "verdict": "Easy to build and impossible to stand out. Pass."
+ },
+ "22": {
+  "crowding": "**Competitive-but-open.** The enterprise tier is crowded. Contingency-priced, done-for-you service for small independent practices is fragmented and served mostly by billing services, not software.",
+  "pricing": "",
+  "verdict": "The best of the healthcare set. Go narrow: one specialty, aged and written-off denials only, priced as a service fee. Expect it to look like a tech-enabled service for the first $1M."
+ },
+ "23": {
+  "crowding": "**Overcrowded in dental.** **Competitive-but-open in PT and outpatient imaging.**",
+  "pricing": "",
+  "verdict": "A feature, not a company, in dental. Viable only as a PT/imaging wedge that grows into denial prevention (pairs with #22)."
+ },
+ "24": {
+  "crowding": "**Competitive-but-open, crowding fast.** Six or more funded players are explicitly in specialty clinics by 2026.",
+  "pricing": "",
+  "verdict": "Huge pain, but it is the hottest-funded corner of RCM AI. Enter only as a narrow specialty/WISeR appeal-packet service, ideally bundled with #22."
+ },
+ "25": {
+  "crowding": "**Unclear-demand / Competitive.** The buyer exists, but data access and contract restrictions gate it. Peer-outlier E/M analytics is a well-known, old method (OIG found a 42% E/M error rate in 2010 [S]).",
+  "pricing": "",
+  "verdict": "Pass. Data access and broker-gated sales make it slow and lumpy, and incumbents own payment integrity."
+ },
+ "26": {
+  "crowding": "**Competitive-but-open** for analytics. Orchestration is owned by Tennr-class players.",
+  "pricing": "",
+  "verdict": "Plausible consulting-to-SaaS play, but the buyer pool is small and integration-heavy. Better as a later add-on than an MVP."
+ },
+ "27": {
+  "crowding": "**Competitive-but-open, low WTP.** Deadline-driven, and free alternatives cap price.",
+  "pricing": "",
+  "verdict": "A good-timing, low-ceiling compliance app. Only viable as a feeder into a broader independent-pharmacy ops suite."
+ },
+ "28": {
+  "crowding": "**Overcrowded.** There are 10+ funded vendors, and both dominant agency/MGA core vendors (Applied, Vertafore) are shipping native agents.",
+  "pricing": "",
+  "verdict": "Real budget, but the window closed in 2026 when Applied and Vertafore shipped native intake. Avoid unless you have a line-of-business moat."
+ },
+ "29": {
+  "crowding": "**Competitive** for FNOL. **Competitive-but-open** for the narrow \"document-chasing for WC/liability TPAs\" niche.",
+  "pricing": "",
+  "verdict": "Skip FNOL. The document-chasing niche is a credible but unexciting B2B wedge with a long sales cycle."
+ },
+ "30": {
+  "crowding": "**Competitive-but-open.** Identification via AI is cheap. **Pursuit** (demands, arbitration, litigation) is the moat, and it is legal work.",
+  "pricing": "",
+  "verdict": "Interesting as a services-led contingency business, but the cash-flow lag and legal pursuit make it a poor first venture for this founder profile."
+ },
+ "64": {
+  "crowding": "**Competitive-but-open.** Many entrants, but the market is fragmented, the tools are early, and per-case-type depth is lacking.",
+  "pricing": "",
+  "verdict": "The best founder fit in this group: self-serve SaaS, no PHI, a fast MVP. Must niche hard by case type to beat Visalaw, CaseBlink and Docketwise AI."
+ },
+ "31": {
+  "crowding": "**Overcrowded.** The tracking layer is VC-saturated and the catalog layer is being absorbed natively by Shopify.",
+  "pricing": "",
+  "verdict": "Hot market, wrong layer for a solo founder. It is only viable as a vertical, outcome-based service wedge, not as yet another GEO Shopify app."
+ },
+ "32": {
+  "crowding": "**Unclear-demand.** The space is open, but compliance for SMBs is a \"vitamin until sued\" purchase.",
+  "pricing": "",
+  "verdict": "Real legal risk but weak pull and no deadline. Better as a lead-magnet audit for an e-commerce compliance agency than as a standalone SaaS."
+ },
+ "33": {
+  "crowding": "**Competitive-but-open** at SME level. The top end is covered by law firms and Big 4; the bottom is free scanners.",
+  "pricing": "",
+  "verdict": "Timing was the thesis, and it half-collapsed with the GCD withdrawal. ECGT alone supports a modest audit-led niche, not a $1M ARR rocket."
+ },
+ "34": {
+  "crowding": "**Unclear-demand.** Churn tooling is competitive; price simulation is uncrowded but may be a once-a-year decision.",
+  "pricing": "",
+  "verdict": "Interesting niche, poor founder fit, and probably project-shaped rather than recurring."
+ },
+ "53": {
+  "crowding": "**Overcrowded** for software; **competitive-but-open** for a managed-service desk aimed at boutiques.",
+  "pricing": "",
+  "verdict": "Proven willingness to pay but a saturated software market. Only a service-led boutique desk works, and the founder lacks a finance network."
+ },
+ "56": {
+  "crowding": "**Competitive-but-open.** Demand is real, but buyers are slow and security-heavy.",
+  "pricing": "",
+  "verdict": "The best market of the group but the worst founder fit. A venture-scale idea for a credit-domain team, not a $10k solo MVP."
+ },
+ "57": {
+  "crowding": "**Overcrowded,** with fast price compression.",
+  "pricing": "",
+  "verdict": "Commodity. LLMs collapsed the price, so avoid unless it is bundled into a lender-specific monitoring workflow (see #56)."
+ },
+ "60": {
+  "crowding": "**Competitive-but-open.** US tax filing is incumbent-held (Avalara); the EU registration/permit layer is fragmented and new.",
+  "pricing": "",
+  "verdict": "One of the better fits. Start with a single geography (one EU country or a cluster of US cities) and integrate with one PMS; SEO-led."
+ },
+ "61": {
+  "crowding": "**Competitive-but-open.** The market is fragmented and old-school, with no dominant SMB software player found.",
+  "pricing": "",
+  "verdict": "An unsexy, proven-payment model with an underserved SMB tail. Validate the error rate on real bills before building anything."
+ },
+ "62": {
+  "crowding": "**Overcrowded** and the refund pool is **shrinking**.",
+  "pricing": "",
+  "verdict": "Kill. The carriers removed the core refund source and a dozen vendors fight over the rest."
+ },
+ "63": {
+  "crowding": "**Competitive-but-open** at the \"done-for-you small GC\" tier; overcrowded for plain COI tracking.",
+  "pricing": "",
+  "verdict": "Solid, boring, recurring. Winnable only as a done-for-you plus endorsement-intelligence offer through broker partners, not as another tracker."
+ },
+ "35": {
+  "crowding": "**Overcrowded.**",
+  "pricing": "- \u20ac0\u2013\u20ac5 per month, effectively a free market.",
+  "verdict": "Do not build. This market went to 159 approved platforms and free tiers before the SME wave arrived."
+ },
+ "36": {
+  "crowding": "**Overcrowded.**",
+  "pricing": "- \u00a30\u2013\u00a38 per month.",
+  "verdict": "Good timing, but the market is commoditised. Only consider it as a done-for-you service for accountants, not as an app."
+ },
+ "37": {
+  "crowding": "**Competitive-but-open.** Volume is very large, but price is collapsing toward $1.50\u2013$4 per page.",
+  "pricing": "- $1.50\u2013$3 per page at volume.",
+  "verdict": "Best idea in this group. Real procurement money and an English-language market. Win with recurring public-meeting documents and human-verified PDF/UA, not a cheaper AI."
+ },
+ "38": {
+  "crowding": "**Competitive-but-open.** Hosting is already commoditised (\u20ac7\u2013\u20ac49 per month). A data-collection service is open.",
+  "pricing": "- \u20ac99\u2013\u20ac299 per month SaaS, plus \u20ac500\u2013\u20ac2,000 onboarding service.",
+  "verdict": "A narrow, time-boxed window. Only worth doing as a data-collection service for non-EU OEMs and importers, not as yet another passport host."
+ },
+ "39": {
+  "crowding": "**Competitive-but-open, trending crowded.**",
+  "pricing": "- \u20ac49\u2013\u20ac149 per month.",
+  "verdict": "Real but shrinking pain, with funded players already present. Only viable as a niche vertical (specialty coffee) at a low price point."
+ },
+ "40": {
+  "crowding": "**Unclear-demand.**",
+  "pricing": "- $0\u2013$29 per month for suppliers.",
+  "verdict": "Regulation actively *capped* this demand in 2026. Skip unless the founder lands a large-buyer anchor customer."
+ },
+ "41": {
+  "crowding": "**Overcrowded (EU). Competitive-but-open (UK).**",
+  "pricing": "- \u00a349\u2013\u00a3199 per month for UK importers.",
+  "verdict": "The EU market is saturated with 39 vendors. A UK-CBAM-first pivot is the only interesting slice, and it is small."
+ },
+ "42": {
+  "crowding": "**Overcrowded for an English-speaking founder.**",
+  "pricing": "- \u20ac200\u2013\u20ac800 per month.",
+  "verdict": "The pain and willingness to pay are real, but the market belongs to German-native vendors. Not a fit for this founder."
+ },
+ "43": {
+  "crowding": "**Competitive-but-open**, but with timing risk.",
+  "pricing": "- \u20ac1,500\u2013\u20ac5,000 per year, or a one-off \u20ac2k\u2013\u20ac8k report.",
+  "verdict": "A medium opportunity hostage to national timing. Revisit in Q2 2027."
+ },
+ "44": {
+  "crowding": "**Unclear-demand.**",
+  "pricing": "- $49\u2013$199 per month.",
+  "verdict": "Too early and too politically fragile. Park until 2027 and watch for retailer mandates."
+ },
+ "45": {
+  "crowding": "**Unclear-demand.** Buyers prefer law firms.",
+  "pricing": "- \u00a33k\u2013\u00a315k per year.",
+  "verdict": "Low urgency without enforcement. Only as a white-label for a law firm."
+ },
+ "46": {
+  "crowding": "**Competitive-but-open**, but expertise-gated.",
+  "pricing": "- $99\u2013$199 per SDS, or $1.5k\u2013$5k per year.",
+  "verdict": "A real paid market with a defensible expertise moat, but the founder lacks the expertise and urgency is deferred to 2028."
+ },
+ "47": {
+  "crowding": "**Overcrowded** (VC-funded specialists plus every CMMS adding AI).",
+  "pricing": "$300\u2013$1,000/plant/mo, or $20\u201340/tech/mo. Anchors are UpKeep Nova at $29/mo and CMMS seats at $16\u201379.",
+  "verdict": "A real problem, but the market is crowded with funded AI-native startups and CMMS incumbents. Pursue it only as a narrow OEM-vertical wedge."
+ },
+ "48": {
+  "crowding": "**Overcrowded** (it became crowded during 2026).",
+  "pricing": "$500\u2013$2,000/mo per company, or $150\u2013$500 per submittal package as a service.",
+  "verdict": "The timing is right, but the window closed fast; a well-funded competitor already targets exactly this buyer. Avoid unless you take a very narrow trade niche."
+ },
+ "49": {
+  "crowding": "**Competitive-but-open** in the non-SAP mid-market.",
+  "pricing": "$5k\u2013$25k one-time clean-up plus $500\u2013$1,500/mo monitoring.",
+  "verdict": "A solid cash-flowing productized service and a plausible wedge into the non-SAP mid-market. The path to $1M ARR depends on converting clean-ups into monitoring and partner channels."
+ },
+ "50": {
+  "crowding": "**Underserved** for a tariff, rules and process tracker. **Competitive** for capacity maps.",
+  "pricing": "$500\u2013$1,500/user/mo or $10k\u2013$40k/yr team licenses, plus a free newsletter tier. Custom \"utility diligence memos\" at $2k\u2013$5k each are a services bridge.",
+  "verdict": "The best fit in this group: urgent, high-WTP, information-asymmetric, buildable solo, with a clear gap between free research PDFs and expensive data incumbents."
+ },
+ "51": {
+  "crowding": "**Competitive-but-open** (many tools, few MSP-multi-tenant, insurer-evidence-oriented, cheap per-client offerings).",
+  "pricing": "MSP partner at $99\u2013$299/mo base plus $15\u2013$40/client/mo, or $300\u2013$750 per facilitated exercise. Aegix at $749/mo and the free N-able kit bracket the market.",
+  "verdict": "A fast, cheap MVP with a known channel. It is defensible only through MSP distribution and insurer-evidence integration; expect a price squeeze from free vendor kits."
+ },
+ "52": {
+  "crowding": "**Competitive-but-open** at the low end. Demand at the low end is **unclear** (timing risk).",
+  "pricing": "$2k\u2013$10k one-off readiness assessment, or $300\u2013$1,000/mo continuous scanning.",
+  "verdict": "Real but early and enterprise-led; the low end is being given away free. Revisit in 2028, or sell as a consultancy add-on."
+ },
+ "54": {
+  "crowding": "**Overcrowded** for credit unions. **Unclear-demand** for small utilities.",
+  "pricing": "$1k\u2013$5k/mo per institution, or per-account recovered fees.",
+  "verdict": "Validated demand, but the CU market is saturated with funded, integrated vendors in 2026 and the regulatory premise is partly mistaken. Skip."
+ },
+ "55": {
+  "crowding": "**Underserved** for the specific seeded-error format, though demand is unproven and assessment incumbents could add it quickly.",
+  "pricing": "$5\u2013$25 per assessment, or $200\u2013$800/mo agency plans. The anchors are $1\u2013$50/candidate tests and $800/mo Codility.",
+  "verdict": "The cheapest, fastest test in the group, with a real white space in format. WTP is the open question, so validate with agencies before building more than a demo."
+ },
+ "58": {
+  "crowding": "**Competitive-but-open**, with structurally weak SaaS demand (episodic, consultant-led).",
+  "pricing": "$2k\u2013$5k/mo per active TSA program or $10k\u2013$30k per deal; white-label for consultancies.",
+  "verdict": "A real niche pain sold mainly through consultants. Better as a tool to sell to integration boutiques than as standalone SaaS, and hard to reach $1M ARR."
+ },
+ "59": {
+  "crowding": "**Competitive-but-open**, but the narrowly defined \"site selector\" buyer base is small. Broadened to corporates, it collides with Incentify and Upsite.",
+  "pricing": "$200\u2013$800/user/mo for consultants, $5k\u2013$15k per project report for corporates.",
+  "verdict": "A thin buyer base and existing funded players. It is better folded into Idea 50 (power + incentives for large-load sites) than built standalone."
+ }
+}
