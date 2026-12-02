@@ -12,10 +12,17 @@ for f in sorted(glob.glob(D+'*.md')):
     if not m: print('no sec10',base); continue
     sec=m.group(1); sc=[None]*10; rt=[None]*5
     for ln in sec.split('\n'):
-        if not ln.startswith('|'): continue
-        cells=[c.strip().replace('*','') for c in ln.strip('|').split('|')]
-        low=cells[0].lower()
-        nums=[int(c) for c in cells[1:] if re.fullmatch(r'\d{1,2}',c)]
+        if ln.startswith('|'):
+            cells=[c.strip().replace('*','') for c in ln.strip('|').split('|')]
+            low=cells[0].lower()
+            nums=[int(c) for c in cells[1:] if re.fullmatch(r'\d{1,2}',c)]
+            lead=[int(re.match(r'(\d{1,2})\b',c).group(1)) for c in cells[1:] if re.match(r'\d{1,2}\b',c)]
+            if not nums and lead and any(k in low for k in ('potential','attractiveness','confidence')): nums=lead[:1]
+        elif ln.lstrip().startswith('-') and ':' in ln:
+            a,b=ln.split(':',1); low=a.lower()
+            mm=re.match(r'\s*\**\s*(\d{1,2})\b',b.replace('*',' '))
+            nums=[int(mm.group(1))] if mm else []
+        else: continue
         if not nums: continue
         if 'weighted' in low or 'total' in low: continue
         hit=False
@@ -25,7 +32,7 @@ for f in sorted(glob.glob(D+'*.md')):
         if hit: continue
         for i,k in enumerate(KEYS):
             if sc[i] is None and k in low:
-                sc[i]=nums[1] if len(nums)>=2 else nums[0]; break
+                sc[i]=nums[-1]; break
     if None in sc or None in rt: print('PARTIAL',base,sc,rt); continue
     W=[15,15,15,10,10,10,10,5,5,5]
     ov[iid]=dict(scores=sc,ratings=rt,reason=f'Red-teamed in top-20 profile {base}',profile=base)

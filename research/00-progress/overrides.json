@@ -1,15 +1,84 @@
 {
+ "50": {
+  "scores": [
+   7,
+   3,
+   4,
+   2,
+   7,
+   4,
+   7,
+   6,
+   2,
+   7
+  ],
+  "ratings": [
+   4,
+   4,
+   2,
+   1,
+   7
+  ],
+  "reason": "Red-teamed in top-20 profile 01-50-large-load-power-path-tracker.md",
+  "profile": "01-50-large-load-power-path-tracker.md"
+ },
+ "21": {
+  "scores": [
+   7,
+   7,
+   7,
+   3,
+   8,
+   4,
+   5,
+   8,
+   2,
+   9
+  ],
+  "ratings": [
+   6,
+   6,
+   2,
+   1,
+   6
+  ],
+  "reason": "Red-teamed in top-20 profile 02-21-pe-portfolio-ai-sprint.md",
+  "profile": "02-21-pe-portfolio-ai-sprint.md"
+ },
+ "16": {
+  "scores": [
+   8,
+   5,
+   6,
+   3,
+   4,
+   4,
+   7,
+   6,
+   4,
+   5
+  ],
+  "ratings": [
+   4,
+   4,
+   3,
+   1,
+   6
+  ],
+  "reason": "Red-teamed in top-20 profile 03-16-payee-verification-bank-change-fraud.md",
+  "profile": "03-16-payee-verification-bank-change-fraud.md"
+ },
  "17": {
   "scores": [
    7,
-   6,
+   5,
    4,
+   6,
    7,
+   5,
    8,
    6,
-   8,
-   6,
-   4,
+   3,
    8
   ],
   "ratings": [
@@ -49,14 +118,14 @@
   "scores": [
    7,
    7,
-   7,
    6,
    5,
-   4,
-   7,
-   7,
    5,
-   7
+   3,
+   7,
+   6,
+   4,
+   6
   ],
   "ratings": [
    5,
@@ -90,6 +159,75 @@
   ],
   "reason": "Red-teamed in top-20 profile 07-22-denial-recovery-specialty-practices.md",
   "profile": "07-22-denial-recovery-specialty-practices.md"
+ },
+ "63": {
+  "scores": [
+   6,
+   5,
+   5,
+   3,
+   8,
+   5,
+   7,
+   4,
+   3,
+   8
+  ],
+  "ratings": [
+   5,
+   5,
+   2,
+   1,
+   6
+  ],
+  "reason": "Red-teamed in top-20 profile 08-63-coi-lien-waiver-compliance-small-gc.md",
+  "profile": "08-63-coi-lien-waiver-compliance-small-gc.md"
+ },
+ "51": {
+  "scores": [
+   6,
+   5,
+   6,
+   3,
+   8,
+   5,
+   8,
+   7,
+   2,
+   8
+  ],
+  "ratings": [
+   5,
+   5,
+   2,
+   1,
+   6
+  ],
+  "reason": "Red-teamed in top-20 profile 09-51-cyber-continuity-ai-tabletop-msp.md",
+  "profile": "09-51-cyber-continuity-ai-tabletop-msp.md"
+ },
+ "55": {
+  "scores": [
+   5,
+   4,
+   6,
+   4,
+   8,
+   5,
+   7,
+   7,
+   3,
+   8
+  ],
+  "ratings": [
+   5,
+   4,
+   3,
+   1,
+   5
+  ],
+  "reason": "Red-teamed in top-20 profile 10-55-ai-oversight-skills-assessment.md",
+  "profile": "10-55-ai-oversight-skills-assessment.md"
  },
  "37": {
   "scores": [
@@ -160,6 +298,29 @@
   "reason": "Red-teamed in top-20 profile 13-31-agent-ready-catalog-geo.md",
   "profile": "13-31-agent-ready-catalog-geo.md"
  },
+ "04": {
+  "scores": [
+   6,
+   5,
+   6,
+   3,
+   7,
+   4,
+   5,
+   8,
+   3,
+   7
+  ],
+  "ratings": [
+   5,
+   5,
+   2,
+   1,
+   6
+  ],
+  "reason": "Red-teamed in top-20 profile 14-04-ai-kill-or-scale-audit-value-tracker.md",
+  "profile": "14-04-ai-kill-or-scale-audit-value-tracker.md"
+ },
  "60": {
   "scores": [
    6,
@@ -208,15 +369,15 @@
  },
  "18": {
   "scores": [
-   6,
    5,
-   6,
+   4,
    5,
+   3,
    7,
    6,
    8,
    6,
-   3,
+   2,
    8
   ],
   "ratings": [
@@ -228,6 +389,29 @@
   ],
   "reason": "Red-teamed in top-20 profile 18-18-fixed-fee-repricing-engine.md",
   "profile": "18-18-fixed-fee-repricing-engine.md"
+ },
+ "03": {
+  "scores": [
+   4,
+   4,
+   5,
+   3,
+   9,
+   6,
+   7,
+   6,
+   2,
+   8
+  ],
+  "ratings": [
+   4,
+   5,
+   2,
+   1,
+   6
+  ],
+  "reason": "Red-teamed in top-20 profile 19-03-ai-acceptable-use-kit-msp.md",
+  "profile": "19-03-ai-acceptable-use-kit-msp.md"
  },
  "08": {
   "scores": [
