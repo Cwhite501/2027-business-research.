@@ -6,13 +6,37 @@ Founder profile assumed: solo; experienced in e-commerce, digital marketing and 
 ## Method and evidence limits (read first)
 
 - I used all 25 web searches allowed. WebFetch could **not** reach `apps.shopify.com`, `old.reddit.com` or several vendor sites from this session (DNS/network block). So:
-  - Shopify App Store ratings, review counts and review text were **not** read directly. Shopify app names below come from search-result listings only.
+  - Shopify App Store listings were **later fetched with curl (2026-12-02)** for 11 apps (marked **[F]**); see the addendum below. Review *text* was not read. Reddit still blocks automated access.
   - Reddit complaint threads were **not** read. The "customer complaints" sections rely on search-snippet evidence such as vendor comparison pages, law-firm alerts and trade press, and are explicitly thin. **Before committing to any idea, a manual Reddit and App Store review pass is still required.**
 - Tags used below:
   - **[S]**: verified in this session's search results (URL given).
   - **[BK]**: from background knowledge (pre-mid-2026), not re-verified here. Treat these as leads to check, not facts.
   - Where pricing was not found, it says "not public / not found".
 - Some figures come from vendor-authored roundups, for example Billy writing about COI tools or LateShipment writing about parcel audit. These are flagged where used.
+
+## Addendum: Shopify App Store and vendor pages fetched via curl [F]
+
+GEO / AI-visibility apps (idea 31):
+
+| App | Status | Rating (reviews) | Launched | Pricing |
+|---|---|---|---|---|
+| Semly (Droplo) | **Delisted:** "not currently available on the Shopify App Store" | n/a | n/a | n/a |
+| GEOKit | **Delisted** | n/a | n/a | n/a |
+| SeenByAI | **Delisted** | n/a | n/a | n/a |
+| GEO Booster | **Delisted** | n/a | n/a | n/a |
+| Visibly AI | Live | 5.0 (3) | 24 Jun 2026 | Free; $79/mo; $199/mo |
+| StoreRank AI | Live | 5.0 (34) | 21 Aug 2025 | $29/mo; $79/mo |
+| LinkGPT | Live | 4.8 (26) | 1 Jan 2026 | $47/mo |
+| Vizby | Live | 5.0 (31) | 23 Oct 2025 | $249/mo; $599/mo |
+| ShopRank AI | Live | 4.7 (43) | 4 Dec 2025 | Free; $9.99/mo per 100 products |
+| AIVisible | Live | 5.0 (5) | 23 Sep 2025 | $14/mo; $64/mo plus usage |
+
+**Read:** 4 of 10 sampled GEO apps have already been **pulled from the store**, and no live app has more than 43 reviews. Pricing has fallen as low as $9.99–14/mo. This is classic gold-rush churn: low barrier, low merchant traction. It reinforces the "Overcrowded" verdict and points to weak SMB willingness to pay.
+
+Other listings:
+- **EU Green Claims & EmpCo Check** (Appsentials; idea 33): Free (25 products); Basic $19.99/mo (500 products, AI rewording, audit PDF); Pro $49.99/mo (unlimited). It scans 9 languages. Its "Substantiation manager" is listed as *coming soon*. **Rating 5.0 from 1 review.** The core SMB feature set already exists at $20–50/mo, which caps entry pricing for #33.
+- **Billy** (idea 63): pricing page says **"Plans start at $500 a year … priced per vendor contract, per year"**, free for subcontractors. It offers self-service and managed tiers ("same onboarding, training and check-ins"). So the market leader has a low-entry, per-contract model **and** a managed option, which narrows the "done-for-you" gap for #63.
+- **Avalara MyLodgeTax** pricing page did not show STR-specific prices in the fetched text, so MyLodgeTax prices remain as cited from search.
 
 ## Regulatory status checks (verified)
 
@@ -40,7 +64,7 @@ Shopify apps were found via search listings [S]. App-store pages could not be fe
 | AIVisible | apps.shopify.com/aivisible-ai-geo-aeo | Shopify SMB | not verified | GEO/AEO |
 | Visibly AI | apps.shopify.com/visibly-ai | Shopify SMB | not verified | Scheduled prompt runs, 0–100 visibility score, competitor comparison |
 | GEOKit | apps.shopify.com/geo-kit-app | Shopify SMB | tiered | Audit, JSON-LD, IndexNow |
-| LinkGPT, StoreRank, RushGPT, ShopRank AI, GEO Booster, SeenByAI, Vizby, Yumnaz | apps.shopify.com/… | Shopify SMB | not verified | At least 12 near-identical apps surfaced in one search; Vizby claims agentic-storefront support |
+| LinkGPT, StoreRank, RushGPT, ShopRank AI, GEO Booster, SeenByAI, Vizby, Yumnaz | apps.shopify.com/… | Shopify SMB | $9.99–599/mo [F] | At least 12 near-identical apps; Semly, GEOKit, SeenByAI and GEO Booster are **already delisted** [F]; max 43 reviews among live apps [F] |
 | Pattern GEO Scorecard for Shopify | pattern.com | Mid-market brands | not public | Large e-commerce agency/marketplace player |
 | Profound | tryprofound.com | Enterprise brands | not public | **$96M Series C (Feb 2026) and $180M Series D (Sep 2026) at $1.8B**; ~$335M raised in total [S: [Fortune](https://fortune.com/2026/02/24/exclusive-as-ai-threatens-search-profound-raises-96-million-to-help-brands-stay-visible/), [CMSWire](https://www.cmswire.com/digital-experience/profound-nabs-180m-to-scale-ai-marketing-platform/)] |
 | Peec AI | peec.ai | SMB to mid-market and agencies | not verified | ~$20M Series A; **>$10M ARR (May 2026)**; **added "AI Shopping Analytics" (Jun 2026)** to track ChatGPT product recommendations [S: [Sacra](https://sacra.com/research/peec-vs-profound/), [ValueAddVC](https://valueaddvc.com/blog/ai-search-optimization-startups-2026-geo-aeo-funding-investors)] |
@@ -75,14 +99,14 @@ Shopify apps were found via search listings [S]. App-store pages could not be fe
 - Content/SEO about GEO is itself hyper-competitive. Founder-led LinkedIn/X and agency partnerships are probably best.
 - No CPC data gathered.
 
-**Entry pricing:** $29–99/mo for an app; $500–2,000/mo for a managed service to mid-size DTC brands.
+**Entry pricing:** live competitor apps charge $9.99–249/mo [F], so an app is a race to the bottom; $500–2,000/mo for a managed service to mid-size DTC brands.
 
 **Suggested scores**
 
 | Dimension | Score |
 |---|---|
 | Problem severity | 6 |
-| Willingness to pay | 5 |
+| Willingness to pay | 4 |
 | Market size/growth | 8 |
 | Competitive opportunity | 2 |
 | MVP speed/feasibility | 9 |
@@ -91,7 +115,7 @@ Shopify apps were found via search listings [S]. App-store pages could not be fe
 | Timing | 8 |
 | Defensibility | 2 |
 | Capital efficiency | 8 |
-| **Total** | **62/100** |
+| **Total** | **61/100** |
 | Confidence | 7 |
 
 **Kill criteria**
@@ -188,7 +212,7 @@ Output would be a remediation pack plus monitoring.
 | EcoAppraise (Carbon Blue Solutions) | g2.com/products/ecoappraise | Brands | not public | EU/UK/US standards [S] |
 | UnitMode | unitmode.com | Brands/agencies (Ireland) | not public | SaaS for compliant green advertising [S: [Irish Times](https://www.irishtimes.com/business/2024/12/12/irish-company-leveraging-ai-to-help-brands-communicate-climate-actions-responsibly-and-avoid-claims-of-greenwashing/)] |
 | GreenClaims Scanner | producthunt.com | SMB | free plus paid monitoring/API | ClimateBERT, banned-terms list [S] |
-| "EU Green Claims & EmpCo Check" | apps.shopify.com/eu-green-claims-greenwashing | Shopify merchants | not verified | A Shopify app already exists [S] |
+| "EU Green Claims & EmpCo Check" (Appsentials) | apps.shopify.com/eu-green-claims-greenwashing | Shopify merchants | Free / $19.99 / $49.99 per month [F] | 9 languages, audit PDF; 5.0 rating from 1 review [F] |
 | Lodestone Green Claims (WP plugin), greenwashing-checker.com | — | SMB | free/low | Indie builds [S] |
 
 **Indirect / incumbents**
@@ -673,7 +697,7 @@ Output would be a remediation pack plus monitoring.
 
 | Name | URL | Target | Price |
 |---|---|---|---|
-| Billy | billyforinsurance.com | Commercial GCs (Procore/Vista/Sage integrations) | not public; publishes many self-ranked roundups [S] |
+| Billy | billyforinsurance.com | Commercial GCs (Procore/Vista/Sage integrations) | **From $500/yr, per vendor contract per year; free for subs; self-service and managed tiers** [F] |
 | myCOI | mycoitracking.com | Mid/large | **~$400–800/mo** (single unverified blog) [S] |
 | CertCove | capterra listing | 2–50 employee firms | **Free version; flat rate** [S] |
 | SubDoc | getapp listing | Contractors | **From $14/mo**, free version [S] |
@@ -726,13 +750,13 @@ Output would be a remediation pack plus monitoring.
 
 ## Ranked summary
 
-Ordered by overall attractiveness for this founder: total score, adjusted down for overcrowding and up for founder fit. #31 has the highest raw total but sits 3rd because it is overcrowded.
+Ordered by overall attractiveness for this founder: total score, adjusted down for overcrowding and up for founder fit. #31 ties on raw total but sits 3rd because it is overcrowded.
 
 | Rank | # | Idea | Crowding | Total /100 | Conf. | One-line verdict |
 |---|---|---|---|---|---|---|
 | 1 | 60 | STR permit/registration/tax compliance | Competitive-but-open | 61 | 5 | Fresh EU regulation plus fragmented rules; build a jurisdiction data moat, SEO-led, one geography first |
 | 2 | 63 | COI + lien-waiver chasing for small GCs | Competitive-but-open (low-end tracking crowded) | 61 | 6 | Recurring and boring; win via endorsement checks plus a done-for-you service through brokers |
-| 3 | 31 | GEO / agent-ready catalog for Shopify | Overcrowded | 62 | 7 | Hottest market, but VC-saturated and Shopify-native; only as a vertical outcome-based service |
+| 3 | 31 | GEO / agent-ready catalog for Shopify | Overcrowded | 61 | 7 | Hottest market, but VC-saturated and Shopify-native; 4 of 10 sampled apps already delisted; only as a vertical outcome-based service |
 | 4 | 61 | Utility-bill audit (contingency) for multi-site SMBs | Competitive-but-open | 59 | 4 | Proven payment model, fragmented SMB tail; validate error rates on real bills first |
 | 5 | 56 | Lender early-warning monitor | Competitive-but-open | 59 | 5 | Best market and timing but enterprise sales and security make it a poor solo fit |
 | 6 | 33 | EU/UK green-claims checker | Competitive-but-open | 56 | 6 | ECGT is live but GCD is withdrawn; small audit niche |
@@ -746,7 +770,7 @@ Ordered by overall attractiveness for this founder: total score, adjusted down f
 
 1. **The EU Green Claims Directive is being withdrawn** (Commission 2027 Work Programme, 4 Nov 2026). The substantiation-tooling thesis loses its main forcing function; only ECGT (live 27 Sep 2026) remains.
 2. **The FedEx money-back guarantee has been suspended since Dec 2025 and neither carrier guarantees ground.** The classic late-delivery refund business is structurally hollowed out. Independent estimates put audit savings at only 1.8–3.5% of spend.
-3. **The GEO market went from new to consolidated within a year.** Profound reached $1.8B, Sitecore bought Scrunch (~$225M), Peec passed $10M ARR and added shopping analytics, there are 12+ lookalike Shopify apps, and Shopify's own Agentic Storefronts now syndicate catalogs to ChatGPT, Gemini and Copilot natively.
+3. **The GEO market went from new to consolidated within a year, with churn at the bottom: 4 of 10 sampled Shopify GEO apps are already delisted.** Profound reached $1.8B, Sitecore bought Scrunch (~$225M), Peec passed $10M ARR and added shopping analytics, there are 12+ lookalike Shopify apps, and Shopify's own Agentic Storefronts now syndicate catalogs to ChatGPT, Gemini and Copilot natively.
 4. **FTC click-to-cancel is still vacated.** The new ANPRM (Mar 2026) means years before a rule, but ROSCA enforcement got *more* aggressive (Hims & Hers, Jul 2026). Risk is real, but there is no deadline to sell against.
 5. **At least 10 vendors shipped AI DDQ tools in 2026** (Ontra, Zeidler, Norm Ai, BlueFlame, Assette, Arphie and others). DDQ automation is no longer white space.
 6. **EU STR Regulation applies only where a registration scheme exists.** One source reports that Spain's Supreme Court annulled the national registry (May 2026, unverified), so rule instability is both the opportunity and the risk.
@@ -754,7 +778,7 @@ Ordered by overall attractiveness for this founder: total score, adjusted down f
 
 ## Open validation gaps (do before scoring is final)
 
-- Read Shopify App Store reviews (GEO apps, the EmpCo app, subscription apps) and Reddit threads (r/shopify, r/airbnb_hosts, r/PropertyManagement, r/Construction). This session could not reach them.
+- Read Shopify App Store review text (listings were fetched; review text was not) and Reddit threads (r/shopify, r/airbnb_hosts, r/PropertyManagement, r/Construction). This session could not reach them.
 - Get Google Ads Keyword Planner CPCs for: "COI tracking software", "short term rental permit [city]", "utility bill audit", "lease abstraction".
 - Get contingency percentages from 3 utility-audit firms, and Billy/TrustLayer pricing, via quote requests.
 - Confirm the Spain NRUA annulment and the status of national STR registration schemes in FR/IT/PT/NL/GR.
