@@ -85,8 +85,8 @@ All 65 ideas, with scores, competitors, pricing, MVP time and cost, and sources,
 
 **Start a vertical "AI profit sprint" business for mid-market wholesale distributors.**
 
-1. Lead with a **fixed-price, money-back Margin-Leakage Audit** ($7.5–12k). It analyzes the distributor's own invoice data to show, in dollars, where margin is lost: late pass-through of supplier price increases, rep overrides, unclaimed rebates, free freight.
-2. Sell a **30-day automation sprint** ($25–40k) to fix what the audit found, starting with supplier-email exception handling in accounts payable.
+1. Lead with a **fixed-price, money-back Margin-Leakage Audit** ($5k founding offer for the first 3 clients, then $7.5–18k by distributor size). It analyzes the distributor's own invoice data to show, in dollars, where margin is lost: late pass-through of supplier price increases, rep overrides, unclaimed rebates, free freight.
+2. Sell a **30-day automation sprint** ($15k founding, $24k standard, $35k for PE-owned companies, per plan 01) to fix what the audit found, starting with supplier-email exception handling in accounts payable.
 3. Convert clients to a **monthly monitor and automation retainer** ($1.5–4k/month). Over time, turn the reusable pieces into software sold through ERP resellers.
 
 **Why:**

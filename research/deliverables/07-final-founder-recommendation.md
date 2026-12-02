@@ -56,8 +56,8 @@ This combines three of our top six ideas into one go-to-market plan:
 | **Total** | **≈ $6,000–10,000** | Founder time is the main cost: 40–60 hours/week |
 
 **Base-case economics** (scenario from profiles 01 and 06, not a forecast):
-- Audits at about $12k with a ~50% conversion to a $2.5k/month monitor.
-- Sprints at about $25–40k.
+- Audits at about $12k standard (after three $5k founding audits), with ~50% converting to a $1.5–4k/month monitor.
+- Sprints at $15–35k (plan 01: $15k founding, $24k standard, $35k for PE-owned companies).
 - 2–3 paying engagements a month gives about **$40–80k monthly revenue by months 9–12** [Our estimate — between the base cases of profile 06 ($33k at month 12) and profile 01 ($96k at month 12)].
 - **$1M annual revenue within 12–24 months is plausible in the base case.** **$1M of *recurring* revenue takes 24–36 months.**
 
@@ -83,7 +83,7 @@ This combines three of our top six ideas into one go-to-market plan:
 
 | Day | Do this | Output |
 |---|---|---|
-| 1 | Pick the sub-vertical (electrical, industrial MRO, plumbing/HVAC or building products) and the most common ERP in it (profile 06 suggests Epicor Prophet 21). Read profile 06 and plan 05. Write the one-page offer: "Margin-Leakage Audit, $7.5–12k, 3 weeks, money back if we find < $75k." | Offer doc |
+| 1 | Pick the sub-vertical (electrical, industrial MRO, plumbing/HVAC or building products) and the most common ERP in it (profile 06 suggests Epicor Prophet 21). Read profile 06 and plan 05. Write the one-page offer: "Margin-Leakage Audit: $5k founding price for the first 3 clients (then $7.5–18k), 2–3 weeks, money back if we find < $50k of annualised leakage" (matches plan 05). | Offer doc |
 | 2 | Build a list of 300 distributors in the sub-vertical with $20–200M revenue and their CFO, owner or VP Sales (association directories, LinkedIn, data tool). Draft three outreach emails and a LinkedIn message. | Target list + scripts |
 | 3 | Use Claude Code to build a **synthetic sample audit**: a fake distributor's 24-month invoice file and the five leakage analyses, rendered as a polished PDF. This is the sales asset, not the product. | Sample report |
 | 4 | Launch a simple landing page with the offer, the sample report and a booking link. Set up the CRM. Send the first 75 outreach messages. Contact 10 ERP consultants and resellers for the chosen ERP. | Live page, first outreach |
@@ -109,7 +109,7 @@ This combines three of our top six ideas into one go-to-market plan:
 The distributor "AI profit sprint" above: lead with the Margin-Leakage Audit, expand into automation sprints, convert to a recurring monitor. Cost to validate: about $6–10k. It produces cash in month 1–2 if it works.
 
 **2. Which business has the strongest realistic chance of reaching $1M in annual revenue within 12–24 months?**
-**The AI deployment sprint model (idea #21)**, ideally vertical-focused as recommended. Its profile rates $1M *revenue* potential at 8/10 (6/10 for recurring revenue). About 25–30 sprints at $25–40k equals $1M, and that is achievable for a founder plus one or two contract engineers. Note: this is services revenue, not recurring software revenue.
+**The AI deployment sprint model (idea #21)**, ideally vertical-focused as recommended. Its profile rates $1M *revenue* potential at 8/10 (6/10 for recurring revenue). About 30–40 sprints at $24–35k (plan 01 pricing) plus audits and retainers equals $1M, and that is achievable for a founder plus one or two contract engineers. Note: this is services revenue, not recurring software revenue.
 
 **3. Which business could generate the most profit with the smallest team?**
 **The 13-week cash-flow and lender pack for turnaround advisors (idea #17)**: white-label software with an estimated 80–88% gross margin, sold into a tight professional community, needing very little support once templates are right. Its ceiling is low (about $0.5–1M ARR without a lender product), but profit per person is high. The runner-up is the small-MSP cyber tabletop kit (#51).
