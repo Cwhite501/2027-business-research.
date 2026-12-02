@@ -1,0 +1,1172 @@
+{
+ "01": {
+  "scores": [
+   6,
+   6,
+   8,
+   2,
+   6,
+   3,
+   8,
+   7,
+   2,
+   6
+  ],
+  "total": 54,
+  "conf": 7,
+  "sum": 54,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "02": {
+  "scores": [
+   7,
+   7,
+   8,
+   2,
+   4,
+   3,
+   8,
+   7,
+   3,
+   5
+  ],
+  "total": 54,
+  "conf": 7,
+  "sum": 54,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "03": {
+  "scores": [
+   5,
+   5,
+   6,
+   5,
+   9,
+   6,
+   7,
+   7,
+   3,
+   8
+  ],
+  "total": 61,
+  "conf": 5,
+  "sum": 61,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "04": {
+  "scores": [
+   7,
+   6,
+   6,
+   5,
+   8,
+   5,
+   5,
+   8,
+   3,
+   8
+  ],
+  "total": 61,
+  "conf": 5,
+  "sum": 61,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "05": {
+  "scores": [
+   7,
+   6,
+   6,
+   6,
+   5,
+   3,
+   6,
+   7,
+   5,
+   5
+  ],
+  "total": 56,
+  "conf": 4,
+  "sum": 56,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "06": {
+  "scores": [
+   6,
+   6,
+   7,
+   1,
+   4,
+   4,
+   8,
+   7,
+   3,
+   4
+  ],
+  "total": 50,
+  "conf": 8,
+  "sum": 50,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "07": {
+  "scores": [
+   6,
+   5,
+   6,
+   6,
+   7,
+   4,
+   6,
+   8,
+   4,
+   7
+  ],
+  "total": 59,
+  "conf": 5,
+  "sum": 59,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "08": {
+  "scores": [
+   7,
+   6,
+   6,
+   2,
+   8,
+   5,
+   8,
+   6,
+   2,
+   8
+  ],
+  "total": 58,
+  "conf": 7,
+  "sum": 58,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "09": {
+  "scores": [
+   5,
+   5,
+   5,
+   5,
+   6,
+   3,
+   7,
+   4,
+   4,
+   6
+  ],
+  "total": 50,
+  "conf": 6,
+  "sum": 50,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "10": {
+  "scores": [
+   8,
+   7,
+   7,
+   5,
+   5,
+   4,
+   7,
+   7,
+   5,
+   5
+  ],
+  "total": 60,
+  "conf": 6,
+  "sum": 60,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "11": {
+  "scores": [
+   7,
+   5,
+   7,
+   2,
+   8,
+   5,
+   7,
+   6,
+   2,
+   7
+  ],
+  "total": 56,
+  "conf": 7,
+  "sum": 56,
+  "file": "group-1-ai-governance-finance-ops.md"
+ },
+ "12": {
+  "scores": [
+   7,
+   7,
+   7,
+   6,
+   5,
+   4,
+   7,
+   7,
+   5,
+   7
+  ],
+  "total": 62,
+  "conf": 6,
+  "sum": 62,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "13": {
+  "scores": [
+   6,
+   5,
+   6,
+   6,
+   8,
+   5,
+   7,
+   5,
+   3,
+   8
+  ],
+  "total": 59,
+  "conf": 5,
+  "sum": 59,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "14": {
+  "scores": [
+   8,
+   8,
+   6,
+   2,
+   6,
+   4,
+   5,
+   4,
+   2,
+   7
+  ],
+  "total": 52,
+  "conf": 6,
+  "sum": 52,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "15": {
+  "scores": [
+   6,
+   6,
+   6,
+   2,
+   6,
+   4,
+   8,
+   4,
+   3,
+   7
+  ],
+  "total": 52,
+  "conf": 7,
+  "sum": 52,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "16": {
+  "scores": [
+   9,
+   7,
+   7,
+   5,
+   5,
+   4,
+   8,
+   7,
+   5,
+   6
+  ],
+  "total": 63,
+  "conf": 5,
+  "sum": 63,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "17": {
+  "scores": [
+   7,
+   6,
+   4,
+   7,
+   8,
+   6,
+   8,
+   6,
+   4,
+   8
+  ],
+  "total": 64,
+  "conf": 5,
+  "sum": 64,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "18": {
+  "scores": [
+   6,
+   5,
+   6,
+   5,
+   7,
+   6,
+   8,
+   6,
+   3,
+   8
+  ],
+  "total": 60,
+  "conf": 5,
+  "sum": 60,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "19": {
+  "scores": [
+   6,
+   7,
+   4,
+   6,
+   4,
+   2,
+   7,
+   5,
+   5,
+   5
+  ],
+  "total": 51,
+  "conf": 4,
+  "sum": 51,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "20": {
+  "scores": [
+   5,
+   6,
+   4,
+   3,
+   7,
+   4,
+   8,
+   5,
+   3,
+   7
+  ],
+  "total": 52,
+  "conf": 6,
+  "sum": 52,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "21": {
+  "scores": [
+   7,
+   8,
+   7,
+   4,
+   9,
+   5,
+   5,
+   9,
+   3,
+   9
+  ],
+  "total": 66,
+  "conf": 6,
+  "sum": 66,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "65": {
+  "scores": [
+   7,
+   5,
+   6,
+   2,
+   8,
+   4,
+   7,
+   6,
+   2,
+   8
+  ],
+  "total": 55,
+  "conf": 7,
+  "sum": 55,
+  "file": "group-2-pricing-trade-payments-pe.md"
+ },
+ "22": {
+  "scores": [
+   8,
+   7,
+   8,
+   4,
+   5,
+   5,
+   6,
+   7,
+   3,
+   6
+  ],
+  "total": 59,
+  "conf": 6,
+  "sum": 59,
+  "file": "group-3-healthcare-insurance-legal.md"
+ },
+ "23": {
+  "scores": [
+   6,
+   5,
+   6,
+   3,
+   6,
+   5,
+   7,
+   5,
+   2,
+   7
+  ],
+  "total": 52,
+  "conf": 6,
+  "sum": 52,
+  "file": "group-3-healthcare-insurance-legal.md"
+ },
+ "24": {
+  "scores": [
+   9,
+   7,
+   8,
+   3,
+   4,
+   4,
+   6,
+   7,
+   3,
+   5
+  ],
+  "total": 56,
+  "conf": 6,
+  "sum": 56,
+  "file": "group-3-healthcare-insurance-legal.md"
+ },
+ "25": {
+  "scores": [
+   6,
+   6,
+   6,
+   5,
+   4,
+   3,
+   5,
+   5,
+   4,
+   5
+  ],
+  "total": 49,
+  "conf": 4,
+  "sum": 49,
+  "file": "group-3-healthcare-insurance-legal.md"
+ },
+ "26": {
+  "scores": [
+   5,
+   6,
+   5,
+   5,
+   5,
+   4,
+   7,
+   5,
+   4,
+   6
+  ],
+  "total": 52,
+  "conf": 4,
+  "sum": 52,
+  "file": "group-3-healthcare-insurance-legal.md"
+ },
+ "27": {
+  "scores": [
+   6,
+   3,
+   3,
+   4,
+   6,
+   6,
+   6,
+   8,
+   2,
+   7
+  ],
+  "total": 51,
+  "conf": 5,
+  "sum": 51,
+  "file": "group-3-healthcare-insurance-legal.md"
+ },
+ "28": {
+  "scores": [
+   7,
+   7,
+   7,
+   2,
+   6,
+   4,
+   7,
+   6,
+   2,
+   6
+  ],
+  "total": 54,
+  "conf": 6,
+  "sum": 54,
+  "file": "group-3-healthcare-insurance-legal.md"
+ },
+ "29": {
+  "scores": [
+   6,
+   6,
+   6,
+   3,
+   6,
+   4,
+   6,
+   6,
+   3,
+   6
+  ],
+  "total": 52,
+  "conf": 5,
+  "sum": 52,
+  "file": "group-3-healthcare-insurance-legal.md"
+ },
+ "30": {
+  "scores": [
+   6,
+   7,
+   6,
+   5,
+   4,
+   4,
+   5,
+   5,
+   4,
+   5
+  ],
+  "total": 51,
+  "conf": 4,
+  "sum": 51,
+  "file": "group-3-healthcare-insurance-legal.md"
+ },
+ "64": {
+  "scores": [
+   7,
+   6,
+   5,
+   3,
+   7,
+   6,
+   8,
+   5,
+   3,
+   8
+  ],
+  "total": 58,
+  "conf": 6,
+  "sum": 58,
+  "file": "group-3-healthcare-insurance-legal.md"
+ },
+ "31": {
+  "scores": [
+   6,
+   4,
+   8,
+   2,
+   9,
+   6,
+   8,
+   8,
+   2,
+   8
+  ],
+  "total": 61,
+  "conf": 7,
+  "sum": 61,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "32": {
+  "scores": [
+   6,
+   4,
+   4,
+   6,
+   7,
+   4,
+   7,
+   5,
+   4,
+   8
+  ],
+  "total": 55,
+  "conf": 5,
+  "sum": 55,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "33": {
+  "scores": [
+   6,
+   4,
+   5,
+   5,
+   8,
+   4,
+   7,
+   6,
+   3,
+   8
+  ],
+  "total": 56,
+  "conf": 6,
+  "sum": 56,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "34": {
+  "scores": [
+   6,
+   5,
+   4,
+   6,
+   5,
+   4,
+   6,
+   6,
+   5,
+   7
+  ],
+  "total": 54,
+  "conf": 4,
+  "sum": 54,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "53": {
+  "scores": [
+   7,
+   7,
+   5,
+   3,
+   7,
+   4,
+   6,
+   5,
+   3,
+   7
+  ],
+  "total": 54,
+  "conf": 6,
+  "sum": 54,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "56": {
+  "scores": [
+   8,
+   8,
+   7,
+   4,
+   4,
+   2,
+   8,
+   8,
+   6,
+   4
+  ],
+  "total": 59,
+  "conf": 5,
+  "sum": 59,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "57": {
+  "scores": [
+   6,
+   5,
+   5,
+   2,
+   8,
+   4,
+   4,
+   4,
+   2,
+   8
+  ],
+  "total": 48,
+  "conf": 7,
+  "sum": 48,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "60": {
+  "scores": [
+   7,
+   5,
+   6,
+   5,
+   6,
+   6,
+   7,
+   7,
+   5,
+   7
+  ],
+  "total": 61,
+  "conf": 5,
+  "sum": 61,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "61": {
+  "scores": [
+   6,
+   7,
+   6,
+   6,
+   7,
+   5,
+   5,
+   5,
+   4,
+   8
+  ],
+  "total": 59,
+  "conf": 4,
+  "sum": 59,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "62": {
+  "scores": [
+   4,
+   5,
+   4,
+   2,
+   8,
+   5,
+   5,
+   2,
+   2,
+   8
+  ],
+  "total": 45,
+  "conf": 7,
+  "sum": 45,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "63": {
+  "scores": [
+   7,
+   6,
+   6,
+   4,
+   8,
+   5,
+   8,
+   5,
+   4,
+   8
+  ],
+  "total": 61,
+  "conf": 6,
+  "sum": 61,
+  "file": "group-4-commerce-realestate-verticals.md"
+ },
+ "35": {
+  "scores": [
+   6,
+   2,
+   8,
+   1,
+   5,
+   2,
+   5,
+   7,
+   2,
+   4
+  ],
+  "total": 42,
+  "conf": 8,
+  "sum": 42,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "36": {
+  "scores": [
+   7,
+   3,
+   7,
+   2,
+   4,
+   3,
+   6,
+   8,
+   2,
+   5
+  ],
+  "total": 47,
+  "conf": 8,
+  "sum": 47,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "37": {
+  "scores": [
+   7,
+   6,
+   7,
+   5,
+   7,
+   5,
+   6,
+   8,
+   3,
+   7
+  ],
+  "total": 61,
+  "conf": 7,
+  "sum": 61,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "38": {
+  "scores": [
+   7,
+   4,
+   4,
+   4,
+   7,
+   4,
+   7,
+   8,
+   3,
+   7
+  ],
+  "total": 55,
+  "conf": 6,
+  "sum": 55,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "39": {
+  "scores": [
+   6,
+   4,
+   5,
+   4,
+   6,
+   4,
+   6,
+   7,
+   3,
+   6
+  ],
+  "total": 51,
+  "conf": 7,
+  "sum": 51,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "40": {
+  "scores": [
+   4,
+   3,
+   6,
+   4,
+   8,
+   3,
+   7,
+   5,
+   2,
+   7
+  ],
+  "total": 49,
+  "conf": 6,
+  "sum": 49,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "41": {
+  "scores": [
+   5,
+   4,
+   4,
+   3,
+   6,
+   4,
+   7,
+   7,
+   3,
+   6
+  ],
+  "total": 49,
+  "conf": 7,
+  "sum": 49,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "42": {
+  "scores": [
+   7,
+   6,
+   6,
+   2,
+   5,
+   2,
+   8,
+   5,
+   3,
+   5
+  ],
+  "total": 49,
+  "conf": 7,
+  "sum": 49,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "43": {
+  "scores": [
+   5,
+   5,
+   6,
+   4,
+   6,
+   4,
+   8,
+   5,
+   3,
+   6
+  ],
+  "total": 52,
+  "conf": 6,
+  "sum": 52,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "44": {
+  "scores": [
+   4,
+   4,
+   5,
+   5,
+   7,
+   3,
+   7,
+   3,
+   3,
+   6
+  ],
+  "total": 47,
+  "conf": 6,
+  "sum": 47,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "45": {
+  "scores": [
+   5,
+   5,
+   4,
+   5,
+   6,
+   3,
+   8,
+   4,
+   3,
+   6
+  ],
+  "total": 49,
+  "conf": 5,
+  "sum": 49,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "46": {
+  "scores": [
+   6,
+   6,
+   5,
+   4,
+   4,
+   3,
+   8,
+   4,
+   5,
+   5
+  ],
+  "total": 50,
+  "conf": 5,
+  "sum": 50,
+  "file": "group-5-compliance-deadlines.md"
+ },
+ "47": {
+  "scores": [
+   7,
+   5,
+   7,
+   3,
+   7,
+   4,
+   7,
+   7,
+   3,
+   6
+  ],
+  "total": 56,
+  "conf": 7,
+  "sum": 56,
+  "file": "group-6-industrial-cyber-workforce.md"
+ },
+ "48": {
+  "scores": [
+   7,
+   7,
+   7,
+   2,
+   5,
+   4,
+   8,
+   8,
+   3,
+   5
+  ],
+  "total": 56,
+  "conf": 7,
+  "sum": 56,
+  "file": "group-6-industrial-cyber-workforce.md"
+ },
+ "49": {
+  "scores": [
+   6,
+   6,
+   6,
+   5,
+   7,
+   4,
+   6,
+   6,
+   4,
+   7
+  ],
+  "total": 57,
+  "conf": 6,
+  "sum": 57,
+  "file": "group-6-industrial-cyber-workforce.md"
+ },
+ "50": {
+  "scores": [
+   8,
+   8,
+   8,
+   6,
+   7,
+   6,
+   8,
+   9,
+   5,
+   8
+  ],
+  "total": 73,
+  "conf": 6,
+  "sum": 73,
+  "file": "group-6-industrial-cyber-workforce.md"
+ },
+ "51": {
+  "scores": [
+   6,
+   5,
+   7,
+   5,
+   8,
+   6,
+   8,
+   7,
+   3,
+   8
+  ],
+  "total": 63,
+  "conf": 6,
+  "sum": 63,
+  "file": "group-6-industrial-cyber-workforce.md"
+ },
+ "52": {
+  "scores": [
+   5,
+   6,
+   7,
+   4,
+   5,
+   3,
+   7,
+   6,
+   4,
+   5
+  ],
+  "total": 52,
+  "conf": 6,
+  "sum": 52,
+  "file": "group-6-industrial-cyber-workforce.md"
+ },
+ "54": {
+  "scores": [
+   7,
+   7,
+   6,
+   2,
+   4,
+   3,
+   8,
+   6,
+   3,
+   4
+  ],
+  "total": 50,
+  "conf": 7,
+  "sum": 50,
+  "file": "group-6-industrial-cyber-workforce.md"
+ },
+ "55": {
+  "scores": [
+   6,
+   4,
+   7,
+   6,
+   9,
+   5,
+   7,
+   8,
+   3,
+   8
+  ],
+  "total": 63,
+  "conf": 5,
+  "sum": 63,
+  "file": "group-6-industrial-cyber-workforce.md"
+ },
+ "58": {
+  "scores": [
+   6,
+   6,
+   4,
+   6,
+   7,
+   3,
+   6,
+   6,
+   3,
+   7
+  ],
+  "total": 54,
+  "conf": 5,
+  "sum": 54,
+  "file": "group-6-industrial-cyber-workforce.md"
+ },
+ "59": {
+  "scores": [
+   6,
+   6,
+   4,
+   4,
+   7,
+   4,
+   7,
+   6,
+   4,
+   7
+  ],
+  "total": 55,
+  "conf": 5,
+  "sum": 55,
+  "file": "group-6-industrial-cyber-workforce.md"
+ }
+}
