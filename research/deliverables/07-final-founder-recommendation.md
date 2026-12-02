@@ -58,7 +58,7 @@ This combines three of our top six ideas into one go-to-market plan:
 **Base-case economics** (scenario from profiles 01 and 06, not a forecast):
 - Audits at about $12k with a ~50% conversion to a $2.5k/month monitor.
 - Sprints at about $25–40k.
-- 2–3 paying engagements a month gives about **$40–80k monthly revenue by months 9–12**.
+- 2–3 paying engagements a month gives about **$40–80k monthly revenue by months 9–12** [Our estimate — between the base cases of profile 06 ($33k at month 12) and profile 01 ($96k at month 12)].
 - **$1M annual revenue within 12–24 months is plausible in the base case.** **$1M of *recurring* revenue takes 24–36 months.**
 
 ## How we validate it (30 days, before writing serious code)
