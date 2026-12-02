@@ -5,6 +5,7 @@ Date: 2026-12-02 · Analyst pass: independent, skeptical · Ideas: 47, 48, 49, 5
 ## Method and limitations (read first)
 - 21 WebSearch calls used (within the 25 budget). WebFetch was **not usable** for most targets in this session: reddit.com / old.reddit.com refused ("unable to fetch"), and cuinsight.com, americanbanker.com and helloaviary.ai failed DNS resolution (outside the session's allowed network). G2/Capterra/Reddit review text could therefore **not** be read directly; "customer complaints" below rely on search-result snippets, trade press and vendor comparison pages, and are thinner than ideal. To fill the gap, allow reddit.com, g2.com, capterra.com and the trade press domains in the session's network settings, then re-run.
 - Funding and price figures come from the search-result sources cited next to them. Where a figure comes from a third-party aggregator or a competitor's comparison page, it is flagged. "Not public" means no list price was found.
+- **Addendum (late pass):** after the coordinator noted that plain `curl` has open internet, a few gaps were filled with curl (see "Late-pass verification" at the end). Reddit still blocks curl, and several vendor pages (Exigence, AviaryAI) returned no readable pricing.
 - Names marked *(not verified this pass)* are well-known market participants from background knowledge. Their details were not re-checked here, so treat them as leads, not evidence.
 - Scores run 0–10 per dimension; the total is out of 100. Confidence (0–10) reflects evidence quality.
 
@@ -395,3 +396,11 @@ Date: 2026-12-02 · Analyst pass: independent, skeptical · Ideas: 47, 48, 49, 5
 4. **The maintenance-copilot space is mostly pre-seed and seed money** (Edmund €2.5M, Rotomate €2.1M, LineWise $1.1M, Augmented Industries €4.5M), while CMMS vendors push AI down to a $29/mo credit tier. The startups are competing for a feature that incumbents are bundling.
 5. **Free kits set the price for MSP tabletops.** N-able gives MSPs a tabletop kit for free, while Aegix lists at $749/mo. The viable price band per MSP client is narrow.
 6. **No vendor sells a seeded-error "catch the AI" test as its core product,** even though SHRM Labs, Gartner and practitioner writing all describe the need. It is a format gap, but possibly because the budget line doesn't exist yet.
+
+## Late-pass verification (curl, 2026-12-02)
+- **UpKeep pricing page** ([upkeep.com/pricing](https://upkeep.com/pricing/)): Essential **$24/user/mo** including Nova AI (250 credits/mo), Premium **$55/user/mo** (500 credits), Professional and Enterprise by quote. This confirms Idea 47's point that maintenance-software AI is bundled into entry tiers. It supersedes the third-party $20 figure.
+- **Incentify** ([getincentify.com](https://www.getincentify.com/pricing)): claims "$20B+ in credits and incentives managed", 120+ countries, **KPMG as equity investor and global partner**, and "Bloomberg Tax incentives data powered by Incentify". The incumbent is stronger than assumed, which reinforces the weak verdict on Idea 59. Pricing is not public (demo only).
+- **mbue Submittals** ([AEC Magazine](https://aecmag.com/construction/mbue-launches-ai-powered-submittals/)): uses a proprietary AI model and computer vision on drawings and specs, including electrical schedules. It generates submittals for light fixtures, switchgear, panels and devices. It is initially for commercial electrical contractors and will expand to all subcontractors. This confirms the Idea 48 overcrowding verdict.
+- **Akuvo** ([American Banker](https://www.americanbanker.com/news/collections-fintech-akuvo-gets-funding-for-agentic-ai)): article dated **Sept 18, 2025**. The funding amount is paywalled (not public).
+- Exigence and AviaryAI pages returned no readable pricing (JS-rendered or empty). Pricing remains not public.
+- No scores changed.

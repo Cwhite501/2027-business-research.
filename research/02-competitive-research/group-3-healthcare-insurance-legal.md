@@ -9,6 +9,12 @@
   - No vendor pricing page, Reddit thread or primary FDA/CMS page was read directly.
   - Customer-complaint evidence is **thin**, coming mostly from review-aggregator snippets.
   - The Reddit pass the brief asked for **could not be done**. It should be redone once the network allows it.
+- **Addendum (after the first pass):** plain `curl` reached some pages. Re-verified items are tagged **[V-curl]**:
+  - The FDA DSCSA exemptions page.
+  - The LSPedia Pharmacy Pro page.
+  - The Docketwise live pricing page.
+
+  Several other pages returned 403, 404 or empty: medcitynews, nabp.pharmacy, fiercehealthcare, zuub.com/pricing, amperos.com, the Visalaw Intercom help centre, and hbma.org.
 - **[B]** marks companies I know from background knowledge, up to mid-2026. They were **not re-verified in this session**. Treat their existence as likely, and their positioning as approximate. No prices or funding are given for [B] items.
 - "Not public" means no published price surfaced.
 
@@ -309,7 +315,15 @@ Prices are not public.
 - The BIPC law-firm alert says FDA extended the small-dispenser exemption **through 2027-11-27**, for electronic package-level tracing only [S] https://www.bipc.com/fda-extends-dscsa-exemption-for-small-pharmacies-through-november-27-2027-what-pharmacies-need-to-know
 - FDA's exemptions page snippet defines a small dispenser as ≤25 full-time pharmacists/technicians **as of 2026-11-27**, measured across the corporate group.
 - Pharmaceutical Commerce (August 2026) reports FDA launched a small-dispenser assessment and granted exemptions [S] https://www.pharmaceuticalcommerce.com/view/fda-launches-small-dispenser-assessment-grants-dscsa-exemptions
-- **Conclusion:** a 2027-11-27 end date is likely but single-sourced. fda.gov could not be fetched. Other DSCSA obligations (suspect/illegitimate product handling, T3 receipt) apply now.
+- **CONFIRMED [V-curl], from FDA's exemptions page** (https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/exemptions-under-drug-supply-chain-security-act):
+  - FDA "is issuing exemptions from certain requirements of section 582 ... to small dispensers (e.g. pharmacies), and where applicable their trading partners, **until November 27, 2027**."
+  - The stated purpose is to allow time to complete the **small dispensers assessment**, publish the final report for comment, and hold a public meeting. The survey was due 2026-09-22.
+  - Small-dispenser status: 25 or fewer full-time licensed pharmacists or technicians at the owning company, as of 2026-11-27.
+- **Implication:** the exemption exists to finish an assessment whose outcome could justify further relief. **The risk of yet another extension is material.**
+- LSPedia's own page [V-curl] says the delay covers "only one thing: electronic, package-level tracing." Everything else is enforceable today:
+  - Authorized trading partners.
+  - 6-year records producible within 48 hours.
+  - Suspect-product investigation and reporting.
 
 **Direct competitors**
 
@@ -500,7 +514,7 @@ CB Insights tracks a "subrogation & recovery platforms" category [S].
 
 | Name | Notes |
 |---|---|
-| Docketwise (8am) | Forms and case management. $69–$140 per user per month, depending on source and tier [S] https://www.docketwise.com/pricing/ · https://www.softwareadvice.com/legal/docketwise-profile. Includes "legal AI". |
+| Docketwise (8am) | Forms and case management. Live pricing page [V-curl]: **Basic $80, Pro $100, Advanced $120 per user per month**, unlimited cases (https://www.docketwise.com/pricing/; the page toggles yearly/monthly and the shown figures' basis is unconfirmed). Pro includes "DocketWise IQ – Legal AI" writing and document assistance, so the incumbent already bundles AI drafting. Aggregators list $69–$140 [S]. |
 | Visalaw.ai | Drafting and research. Core about $187–220, Pro about $380–480 per license per month [S] https://intercom.help/visalawai/en/articles/11869943-pricing-guide-2025 |
 | CaseBlink ("Studio" drafting) | $2M pre-seed, March 2025. Quote-based [S] https://natlawreview.com/press-releases/caseblink-raises-2m-pre-seed-funding-transform-immigration-case-preparation |
 | Casium | $5M (AI2 spinout), work-visa filings [S] https://www.geekwire.com/2025/ai2-incubator-spinout-casium-raises-5m-to-simplify-work-visa-filings/ |
@@ -577,11 +591,10 @@ CB Insights tracks a "subrogation & recovery platforms" category [S].
    The consulting framing of "underserved" is stale.
 3. **Contingency pricing in healthcare carries legal risk.** HBMA notes that percentage-based billing can breach Medicare/Medicaid reassignment rules and state fee-splitting laws. The "8–15% of recovered dollars" model needs legal structuring.
 4. **Cheap SaaS already sits at the bottom of denial management.** DenialMD at $49.99/mo and BillingBench at $49/mo. Differentiation has to be done-for-you outcomes, not software.
-5. **The DSCSA deadline is still muddy in public sources.** 2026-11-27 and 2027-11-27 both circulate. NABP offers a free dispenser platform, and the law doesn't require third-party software, so WTP is capped.
+5. **FDA confirms the DSCSA small-dispenser exemption runs to 2027-11-27 [V-curl].** It is explicitly tied to an ongoing assessment, so a further extension is plausible. NABP offers a free dispenser platform, and the law doesn't require third-party software, so WTP is capped.
 6. **AI-native *firms* are well funded and compete with the customers immigration and claims tools would sell to.** Manifest OS raised $60M at a $750M valuation, and Alma and Strala are tech-enabled service providers rather than tool vendors.
 
 ## Follow-ups needed (blocked this session)
 
 - Reddit sweep of r/medicalbilling, r/dentistry, r/physicaltherapy, r/pharmacy, r/Insurance and r/immigrationlaw for primary complaints.
-- Direct fetch of fda.gov DSCSA exemptions, to confirm the 2027-11-27 date.
 - Keyword Planner CPCs for "denial management software", "dental insurance verification" and "immigration case management software".
