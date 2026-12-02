@@ -26,6 +26,8 @@ import statistics
 drops = [round(sum(x*w/10 for x,w in zip(agent[k]['scores'],W)) - sum(x*w/10 for x,w in zip(ov[k]['scores'],W)),1) for k in ov]
 HAIRCUT = round(statistics.median(drops), 1)
 print('red-teamed:', len(ov), 'median drop', HAIRCUT, 'range', min(drops), max(drops))
+import glob as _g
+_prof = {os.path.basename(f).split('-')[1]: os.path.basename(f) for f in _g.glob(H + '/../../deliverables/03-top-20-opportunity-reports/[0-9]*.md')}
 rows = []
 for k, a in agent.items():
     s = list(a['scores']); rat = list(M[k][9]); note = ''
@@ -41,9 +43,23 @@ for k, a in agent.items():
         note = f'Raw competitive-research score {aw}; calibrated by the median drop ({HAIRCUT}) seen when 30 other ideas were red-teamed.'
     m = M[k]
     clean = lambda t: t.replace('**', '').strip()
+    verdict = fields[k]['verdict']
+    if k in ov and 'profile' in ov[k]:
+        import re as _re
+        pt = open(H + '/../../deliverables/03-top-20-opportunity-reports/' + _prof[k]).read()
+        mm = _re.search(r'Verdict in one sentence:\*\*\s*(.+)', pt)
+        if mm: verdict = mm.group(1)
+    elif k in ov:
+        import re as _re
+        rt = open(H + '/../../02-competitive-research/redteam-ranks-21-30.md').read()
+        sec = _re.split(r'\n(?=## Idea \d{2})', rt)
+        for sct in sec:
+            if sct.startswith(f'## Idea {k}'):
+                vs = _re.findall(r'(?:One-line verdict|Verdict)[^\n]*?[:*]+\s*(.+)', sct)
+                if vs: verdict = vs[-1].strip(' *')
     rows.append(dict(id=k, name=m[0], category=m[1], customer=m[2], price=m[3] if m[3] else clean(fields[k]['pricing']),
                      weeks=m[4], cost=m[5], sam=m[6], competitors=m[7], crowding=clean(fields[k]['crowding']).split('.')[0],
-                     sources=m[8], verdict=clean(fields[k]['verdict']), scores=s, weighted=ws, agent_weighted=aw,
+                     sources=m[8], verdict=clean(verdict), scores=s, weighted=ws, agent_weighted=aw,
                      ratings=rat, fit=m[10], note=note, file=a['file'], status=status))
 rows.sort(key=lambda r: (-r['weighted'], -r['ratings'][4]))
 for i, r in enumerate(rows, 1): r['rank'] = i

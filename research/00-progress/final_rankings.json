@@ -4,14 +4,14 @@
   "name": "30-day AI deployment sprint for PE portfolios",
   "category": "Private equity / services",
   "customer": "Lower-mid-market PE funds and their portfolio companies",
-  "price": "$25\u201375k per sprint + retainer",
+  "price": "$15k founding / $24k standard / $35k PE sprint (plan 01) + retainer",
   "weeks": 2,
   "cost": 3000,
   "sam": "$1B+ services pool",
   "competitors": "Ode, OpenAI services venture, Big-4, AI agencies",
   "crowding": "Competitive-but-open",
   "sources": "A/N8 Bain PE 2026; E/LEK-5 L.E.K. PE Pulse; A/N6 Bain realization rate",
-  "verdict": "The fastest route to $1M revenue (about 20\u201330 sprints) with strong timing. It is services, not SaaS: plan to productize the repeatable agents.",
+  "verdict": "The fastest credible route to $1M of *revenue* in this whole study, but it is a consulting business with a crowded, well-funded top end (the Anthropic/Blackstone/H&F services company is explicitly aimed at mid-sized firms) and near-identical boutique offers already on the market, so it should be run as a cash-generating services wedge that funds one or two reusable software agents, not as a SaaS company.",
   "scores": [
    7,
    7,
@@ -51,7 +51,7 @@
   "competitors": "Stampli, Tipalti, Vic.ai, Medius, Rillion, BILL",
   "crowding": "Competitive-but-open",
   "sources": "A/N3 Bain cross-system labor; A/N6 Bain; A/B3 BCG midmarket",
-  "verdict": "The most \"real-pain, real-budget\" idea. Viable if narrowed to one ERP and one vertical and sold through VARs. Integration risk is the main concern.",
+  "verdict": "Real, frequent, budgeted pain with a credible ERP-reseller channel. The window is narrowing, though: ERPs are adding AI matching themselves and well-funded AP suites are shipping supplier agents. Pursue it only as a narrow \"exception resolution\" overlay for one ERP and one vertical, sold through that ERP's resellers, and kill it quickly if resellers won't co-sell.",
   "scores": [
    8,
    7,
@@ -91,7 +91,7 @@
   "competitors": "Excel models, Agicap, Kyriba, Fathom, Float (adjacent)",
   "crowding": "Underserved in the niche, but the niche is small",
   "sources": "E/AM-1,AM-2 A&M Distress Alert; D/R4 Roland Berger restructuring",
-  "verdict": "Clear white space and a fast MVP, but a niche ceiling. Good as a wedge into ABL/private-credit monitoring.",
+  "verdict": "A genuine gap with a fast MVP and a tight, reachable community, but the buyer pool is small (the main US/global association has ~10,000 members, many of them lawyers), advisors partly bill for the very spreadsheet work we automate, and accounting firms and cash-forecasting tools are moving in \u2014 so it is a credible $0.5\u20131M ARR niche business that needs a lender-side second product to go further.",
   "scores": [
    7,
    5,
@@ -131,7 +131,7 @@
   "competitors": "Chronograph, 73 Strings, Cardo AI, Finastra (adjacent)",
   "crowding": "Competitive-but-open",
   "sources": "E/AM-1,AM-2 A&M distress; A/N8 Bain PE",
-  "verdict": "The best market of the group but the worst founder fit. A venture-scale idea for a credit-domain team, not a $10k solo MVP.",
+  "verdict": "The best-timed market in this group: private-credit stress is real and monitoring is still largely manual. But it is crowding fast (Carta, Chronograph, CovenantIQ, Alkymi, Hebbia, Moody's). Buyers are slow, security-heavy and regulated, so for this founder it only works as a tech-enabled \"outsourced monitoring analyst\" service sold to small funds, ideally with a credit-industry co-founder.",
   "scores": [
    8,
    8,
@@ -164,14 +164,14 @@
   "name": "Cyber continuity plans + AI tabletop exercises via MSPs",
   "category": "Cybersecurity",
   "customer": "MSPs serving SMBs; cyber-insurance brokers",
-  "price": "$99\u2013299/mo MSP base + $15\u201340/client",
+  "price": "$25 per client/mo, no minimum (plan 04)",
   "weeks": 3,
   "cost": 4000,
   "sam": "$300M",
   "competitors": "N-able free kit, Aegix, Cynomi, tabletop vendors",
   "crowding": "Competitive-but-open (many tools, few MSP-multi-tenant, insurer-evidence-oriented, cheap per-client offerings)",
   "sources": "B/P8 PwC Digital Trust Insights; C/A Accenture cyber resilience; C/K2 KPMG CEO Outlook 2026",
-  "verdict": "A fast, cheap MVP with a known channel. It is defensible only through MSP distribution and insurer-evidence integration; expect a price squeeze from free vendor kits.",
+  "verdict": "Insurer and compliance pressure is real, and the MSP channel suits the founder, but at least six white-label tabletop platforms already exist, so this works only as a cheaper, faster, small-MSP product, not as a category creator.",
   "scores": [
    6,
    5,
@@ -204,14 +204,14 @@
   "name": "Price-realization & margin-leakage tracker",
   "category": "Pricing",
   "customer": "$20\u2013500M B2B distributors",
-  "price": "$1.5\u20135k/mo or 10\u201320% gainshare",
+  "price": "$5k founding audit, then $7.5\u201318k; monitor $1.5\u20134k/mo or 15% gainshare (plan 05)",
   "weeks": 4,
   "cost": 5000,
   "sam": "$500M",
   "competitors": "PROS, Zilliant, Vendavo, Pricefx, INSIGHT2PROFIT, distributor-AI startups",
   "crowding": "Competitive-but-open at the low end of the market",
   "sources": "E/SK-1 Simon-Kucher Global Pricing Study 2025; A/M8 McKinsey B2B pricing",
-  "verdict": "Real, paid problem with a proven gainshare model, but sales-heavy. Viable as a productized audit that converts into SaaS, not as self-serve.",
+  "verdict": "The money is real and measurable (firms realise well under half of planned price increases, and distributors' margins are being squeezed), and gainshare consultancies prove buyers will pay for recovered margin \u2014 but this is a high-touch, data-wrangling, relationship sale into an industry the founder doesn't know, at a moment when $60M+ of venture money is flowing into AI tools for distributors, so it works only as an audit-led, single-ERP, single-vertical \"productised service that becomes software\".",
   "scores": [
    7,
    7,
@@ -251,7 +251,7 @@
   "competitors": "Waystar, Experian Health, Infinitus, AKASA, billing companies, $49/mo denial SaaS",
   "crowding": "Competitive-but-open",
   "sources": "A/M5 McKinsey revenue cycle; A/N9 Bain/KLAS; E/LEK-4 L.E.K.",
-  "verdict": "The best of the healthcare set. Go narrow: one specialty, aged and written-off denials only, priced as a service fee. Expect it to look like a tech-enabled service for the first $1M.",
+  "verdict": "Real, measurable pain with a proven way to charge (pay only on what we recover), but funded AI rivals and athenahealth are moving in, appeal deadlines shrink the \"aged\" pool, and percentage pricing needs a legal structure, so this works only as a narrow, tech-enabled *service* for one specialty and is unlikely to be more than a $1\u20135M ARR business.",
   "scores": [
    8,
    6,
@@ -291,7 +291,7 @@
   "competitors": "TestGorilla, HackerRank, Vervoe, iMocha (adjacent)",
   "crowding": "Underserved for the specific seeded-error format, though demand is unproven and assessment incumbents could add it quickly",
   "sources": "C/I8 IBM CHRO 2026; C/K4 KPMG Trust in AI",
-  "verdict": "The cheapest, fastest test in the group, with a real white space in format. WTP is the open question, so validate with agencies before building more than a demo.",
+  "verdict": "The seeded-error test format is a real gap and cheap to test, but large assessment vendors (Workera at under $5 per participant, CodeSignal, TestGorilla) launched \"AI fluency\" products in 2026 and can add an error-spotting module easily, so this is a fast validation bet, not a durable company.",
   "scores": [
    5,
    4,
@@ -331,7 +331,7 @@
   "competitors": "Avalara MyLodgeTax, Granicus Host Compliance (cities), PMS integrations",
   "crowding": "Competitive-but-open",
   "sources": "F/EU STR Regulation; city STR laws (Group-4 research)",
-  "verdict": "One of the better fits. Start with a single geography (one EU country or a cluster of US cities) and integrate with one PMS; SEO-led.",
+  "verdict": "The red team weakened this idea. The tax-filing half is now automated by a property-management system (Hospitable, all 50 US states since June 2026), by Avalara MyLodgeTax ($39/property/month) and by Hostax on Guesty's marketplace. The EU registration \"deadline\" has fragmented: Spain's national register was annulled in May 2026. What remains is a narrower, SEO-friendly permit and registration-renewal tracker for multi-city US property managers, which partners with tax tools rather than competing with them. It is modest, founder-friendly, and probably capped at a few million ARR.",
   "scores": [
    6,
    5,
@@ -371,7 +371,7 @@
   "competitors": "CommonLook, Equidox, Allyant, AbleDocs, PDFix, AI entrants on AWS Marketplace",
   "crowding": "Competitive-but-open",
   "sources": "F/ADA Title II item; Group-5 WA state contract data",
-  "verdict": "Best idea in this group. Real procurement money and an English-language market. Win with recurring public-meeting documents and human-verified PDF/UA, not a cheaper AI.",
+  "verdict": "A real, dated legal obligation with documented procurement money. But the per-page price is collapsing toward $0.50\u2013$4, free open-source tools and agenda-platform bundles are arriving, and the 2028 small-government wave (most of the ~91,000 entities) faces live political and legal risk. Pursue it only as a recurring \"accessible public-meeting packets\" subscription for mid-size governments, not as per-page remediation.",
   "scores": [
    6,
    5,
@@ -411,7 +411,7 @@
   "competitors": "Docketwise, Visalaw, CaseBlink, LawLogix, INSZoom",
   "crowding": "Competitive-but-open",
   "sources": "B/E7 EY migration; general legal-AI trend",
-  "verdict": "The best founder fit in this group: self-serve SaaS, no PHI, a fast MVP. Must niche hard by case type to beat Visalaw, CaseBlink and Docketwise AI.",
+  "verdict": "Still the best founder fit in its group, but both named wedges now have $79-per-case or bundled competitors. It needs a narrower, unserved case type such as VAWA/U-visa or consular processing, or it should be skipped.",
   "scores": [
    7,
    5,
@@ -451,7 +451,7 @@
   "competitors": "Profound, Peec, Scrunch (Sitecore), 12+ Shopify apps, Shopify native",
   "crowding": "Overcrowded",
   "sources": "A/M7 McKinsey agentic commerce; C/C2 Capgemini consumer 2026; A/N10 Bain",
-  "verdict": "Hot market, wrong layer for a solo founder. It is only viable as a vertical, outcome-based service wedge, not as yet another GEO Shopify app.",
+  "verdict": "Avoid as a standalone venture. The catalog half is now native to Shopify, the tracking half is venture-saturated, and the app tier is already churning. The only wedge with any defensibility is a done-for-you \"AI shelf\" service for one regulated-claims vertical, sold white-label through Shopify agencies. That is a good consulting sideline for this founder, not a scalable company.",
   "scores": [
    5,
    4,
@@ -491,7 +491,7 @@
   "competitors": "myCOI, Billy, TrustLayer, Jones, CertCove, SubDoc",
   "crowding": "Competitive-but-open at the \"done-for-you small GC\" tier; overcrowded for plain COI tracking",
   "sources": "B/D6 Deloitte E&C outlook (labor & risk)",
-  "verdict": "Solid, boring, recurring. Winnable only as a done-for-you plus endorsement-intelligence offer through broker partners, not as another tracker.",
+  "verdict": "A boring, recurring, founder-friendly SaaS-plus-service with fast MVP and low capital. But the planned differentiators (AI endorsement checks, a managed service, lien waivers, broker partnerships) are already shipped by Billy, and an AI COI agent launched on Procore's marketplace in October 2026. So this is a crowded category where we would compete on price and service for the smallest GCs, a credible route to ~$0.5\u20131.5M ARR but not beyond.",
   "scores": [
    6,
    5,
@@ -531,7 +531,7 @@
   "competitors": "Trustpair, Eftsure, CertifID, Paymode-X, Plaid Identity Match, BILL/Ramp built-ins",
   "crowding": "Competitive-but-open in SMB/bookkeeper-channel AP",
   "sources": "B/D5 Deloitte APP fraud forecast; FBI IC3 BEC data",
-  "verdict": "Severe, insurable pain with a compliance tailwind. Most promising of the payments ideas if sold through bookkeeping firms rather than direct to title or credit unions.",
+  "verdict": "The pain is real and expensive, but the red team found that the two AP platforms SMBs are moving to (Ramp and Bill) already bundle vendor bank-ownership verification and are marketing it against the 2026 Nacha rule, the reliable ownership data sits behind quote-only bank networks, and the compliance \"deadline\" has already passed \u2014 so this survives only as a narrow workflow-and-evidence tool for bookkeeping firms whose clients pay from QuickBooks/Xero/bank portals, not as a standalone fraud-data business.",
   "scores": [
    8,
    5,
@@ -571,7 +571,7 @@
   "competitors": "SafeBase (free tier), Vanta, Drata, Conveyor, Loopio",
   "crowding": "Overcrowded in general",
   "sources": "D/F7 Forrester State of Business Buying 2026",
-  "verdict": "Easy to build, hard to win. Consider it only as a lead magnet or free tool, not the core business.",
+  "verdict": "The pain is real (AI features double enterprise buying groups and add AI-risk questions to every review), but the product has been absorbed. Drata shipped agentic questionnaire response and AI trust-centre creation in March 2026. Vanta bundles AI questionnaire automation from its Plus tier. SafeBase offers a free trust centre. Low-cost compliance players such as Comp AI raised $34M in September 2026. Do not build this as a business. At most, build a free \"AI addendum pack\" generator as a lead magnet for another product.",
   "scores": [
    6,
    4,
@@ -611,7 +611,7 @@
   "competitors": "Vertafore native agent, Applied (Cytora, Planck), Federato, Sixfold",
   "crowding": "Overcrowded",
   "sources": "A/M10 McKinsey underwriting; A/B8 BCG \u20ac5B gap",
-  "verdict": "Real budget, but the window closed in 2026 when Applied and Vertafore shipped native intake. Avoid unless you have a line-of-business moat.",
+  "verdict": "Avoid. The market has real budget but is saturated by a16z-funded specialists and core-system vendors.",
   "scores": [
    7,
    7,
@@ -651,7 +651,7 @@
   "competitors": "UpKeep Nova, Edmund, LineWise, Circuit, Augmented Industries",
   "crowding": "Overcrowded (VC-funded specialists plus every CMMS adding AI)",
   "sources": "B/D11 Deloitte manufacturing talent",
-  "verdict": "A real problem, but the market is crowded with funded AI-native startups and CMMS incumbents. Pursue it only as a narrow OEM-vertical wedge.",
+  "verdict": "Overcrowded. Pursue only if founder access to an OEM manual library or an equipment-vertical channel creates a real wedge.",
   "scores": [
    7,
    4,
@@ -691,7 +691,7 @@
   "competitors": "Larridin, Big-4/boutique consultancies, Credo AI (adjacent)",
   "crowding": "Competitive-but-open for a services-led audit plus lightweight tracker",
   "sources": "A/N6 Bain realization rate; C/I1 IBM CEO study; D/G3 Gartner 40% cancellations",
-  "verdict": "Viable as a productised consulting-to-SaaS wedge with fast cash. Not a venture-style SaaS on its own, and scaling to $1M depends on partners.",
+  "verdict": "The pain is board-level and well documented by every major consultancy, but the software half is already a funded category (Larridin $47M, Roiva with a free tier and $7,500/yr paid plans built for PE evidence packs), so the only viable entry is a productised audit service that resells or builds a thin tracker, and it is capped by founder hours.",
   "scores": [
    6,
    5,
@@ -731,7 +731,7 @@
   "competitors": "Sparetech, Verusen, ThroughPut, data consultancies",
   "crowding": "Competitive-but-open in the non-SAP mid-market",
   "sources": "D/R3 Roland Berger manufacturing AI",
-  "verdict": "A solid cash-flowing productized service and a plausible wedge into the non-SAP mid-market. The path to $1M ARR depends on converting clean-ups into monitoring and partner channels.",
+  "verdict": "Still a viable cash-flowing productized service for non-SAP mid-market plants. Expect SPARETECH to move down-market, and don't count on monitoring revenue.",
   "scores": [
    6,
    5,
@@ -771,7 +771,7 @@
   "competitors": "mbue, Procore AI, Parspec, Bobyard, Primepoint",
   "crowding": "Overcrowded (it became crowded during 2026)",
   "sources": "B/D6 Deloitte E&C outlook",
-  "verdict": "The timing is right, but the window closed fast; a well-funded competitor already targets exactly this buyer. Avoid unless you take a very narrow trade niche.",
+  "verdict": "Avoid. Funded players and project-management incumbents now serve the exact buyer and trade.",
   "scores": [
    7,
    6,
@@ -811,7 +811,7 @@
   "competitors": "Ignition, Karbon, Practice Ignition, Ignition/Pricing calculators, PSA vendors",
   "crowding": "Competitive-but-open",
   "sources": "E/SK-5 Simon-Kucher Business Services AI Study 2026",
-  "verdict": "A credible small SaaS with good community channels, but feature-like and with thin defensibility. Pick one vertical (accounting firms) only.",
+  "verdict": "Firms clearly want to raise and restructure fees, and the product is quick to build and easy to market through accounting communities, but Ignition \u2014 the category's pricing/proposal leader \u2014 already ships automatic bulk repricing and AI price benchmarks and has just added practice-management tools, many fixed-fee firms no longer track time, and the feature is trivially copyable, so this is a small lifestyle SaaS at best unless it finds a sharper wedge.",
   "scores": [
    5,
    4,
@@ -851,7 +851,7 @@
   "competitors": "Silna, ClarityCare, TriFetch, Cohere, Infinitus, Availity",
   "crowding": "Competitive-but-open, crowding fast",
   "sources": "F/CMS-0057-F & WISeR; E/LEK-4 L.E.K.",
-  "verdict": "Huge pain, but it is the hottest-funded corner of RCM AI. Enter only as a narrow specialty/WISeR appeal-packet service, ideally bundled with #22.",
+  "verdict": "The pain is extreme and well documented, but this is one of 2026's most heavily funded corners of healthcare AI. athenahealth already runs AI prior-auth voice agents and a nationwide electronic prior-auth link with Humana, and the January 2027 payer APIs will commoditise the \"submit\" step. A solo founder should enter only as a narrow, done-for-you documentation-and-appeal service in one specialty, ideally as an add-on to idea #22 rather than a standalone company.",
   "scores": [
    9,
    6,
@@ -891,7 +891,7 @@
   "competitors": "Scale AI, Humanloop, Arize, contact-centre QA tools",
   "crowding": "Unclear-demand / competitive-but-open",
   "sources": "C/K6 KPMG Q1 2026 Pulse; C/C1 Capgemini agentic AI",
-  "verdict": "Interesting gap but hard for a solo founder: enterprise sales, regulated data and a services burden. Park it unless a design partner appears via network.",
+  "verdict": "The gap is narrower than it looked. Vendor-native HITL and insurer-backed certification are closing it from both sides. Park it unless a design partner appears.",
   "scores": [
    7,
    5,
@@ -931,7 +931,7 @@
   "competitors": "Upflow, Chaser, Tesorio, Kolleno, Intuit/Xero native",
   "crowding": "Overcrowded",
   "sources": "A/N3 Bain; A/M1 McKinsey",
-  "verdict": "Drop the horizontal version. It's a race to the bottom against Intuit/Xero and $19\u201389 tools.",
+  "verdict": "Drop the horizontal version. Revisit only a vertical one where QBO's generic agent is weak, such as construction retainage and lien deadlines.",
   "scores": [
    7,
    4,
@@ -971,7 +971,7 @@
   "competitors": "Breach Secure Now, KnowBe4, CyberHoot, MSP policy-template vendors",
   "crowding": "Competitive-but-open",
   "sources": "C/A4 Accenture; C/K4 KPMG Trust in AI 2025",
-  "verdict": "A fast, cheap, channel-led wedge. Low defensibility, but the best fit with the founder's skills. Validate with MSPs first.",
+  "verdict": "It is the fastest and cheapest of all the ideas to build and it fits the founder's channel-marketing skills, but the product is close to commoditised (AISafeIQ wholesales almost exactly this at $1.99/user/month, DefendWise offers flat $399/month unlimited white-label training, and free policy templates abound) while two regulatory hooks weakened in 2026, so it only works as a low-price, high-volume MSP add-on or as a feature inside a broader MSP product.",
   "scores": [
    4,
    4,
@@ -1011,7 +1011,7 @@
   "competitors": "Cyara, Hammer (Siemens), Bluejay, Coval, mystery-shop firms",
   "crowding": "Competitive-but-open",
   "sources": "D/G4 Gartner cost-per-resolution; D/G5 Gartner customer service",
-  "verdict": "A timely, regulation-driven niche with a strong PR wedge. Buyers are large enterprises, so sales are slower. Worth a 2-week validation.",
+  "verdict": "The space is still open, but the law has no teeth. Test it as a media/benchmark product, such as a public index plus paid reports, not as compliance SaaS.",
   "scores": [
    5,
    4,
@@ -1051,7 +1051,7 @@
   "competitors": "Flexport tools, Zonos, Descartes, landed-cost calculators",
   "crowding": "Competitive-but-open",
   "sources": "D/K1-K2 Kearney Reshoring Index; D/G14 Gartner supply chain",
-  "verdict": "Fast to build but a feature, not a company. Pivot toward the surcharge/refund pass-through ledger angle, which has fresh legal urgency.",
+  "verdict": "A short-lived forensic need best sold as a fixed-fee service through customs brokers and CPAs. It does not justify a SaaS company.",
   "scores": [
    6,
    4,
@@ -1091,7 +1091,7 @@
   "competitors": "Reco, Nudge Security, JetStream, Okta, Zluri",
   "crowding": "Overcrowded for mid-market CISOs",
   "sources": "B/E5 EY AI governance; C/I7 IBM; D/G2 Gartner 2027 trends",
-  "verdict": "Drop as a standalone. Fold any SMB discovery-lite features into idea 03.",
+  "verdict": "Drop. Microsoft and Okta now provide the default inventory.",
   "scores": [
    7,
    6,
@@ -1131,7 +1131,7 @@
   "competitors": "Cass, Urjanet/Arcadia (data), local auditors, Schneider",
   "crowding": "Competitive-but-open",
   "sources": "B/D10 Deloitte power outlook; E/ADL-4 ADL electricity",
-  "verdict": "An unsexy, proven-payment model with an underserved SMB tail. Validate the error rate on real bills before building anything.",
+  "verdict": "Customers clearly pay for this (a decades-old contingency industry charges up to 50% of savings), but established cost-reduction networks deliberately set minimum spend thresholds that exclude small accounts. That suggests the economics of the \"SMB tail\" are thin, while per-utility tariff complexity and slow refunds make the MVP harder than it looks. Validate the error rate on real bills before writing any code.",
   "scores": [
    5,
    6,
@@ -1411,7 +1411,7 @@
   "competitors": "GridStatus, Paces, Enverus, interconnection.fyi, law-firm trackers",
   "crowding": "Underserved for a tariff, rules and process tracker",
   "sources": "B/D10 Deloitte power outlook; B/D6; E/ADL-4 ADL future of electricity",
-  "verdict": "The best fit in this group: urgent, high-WTP, information-asymmetric, buildable solo, with a clear gap between free research PDFs and expensive data incumbents.",
+  "verdict": "The pain is real, but the core product (a utility-by-utility database of large-load tariffs) is already given away free by at least five organisations. What is left is a thin paid layer of alerts and diligence memos for a few hundred buyers, so this should drop out of the #1 slot.",
   "scores": [
    7,
    3,
