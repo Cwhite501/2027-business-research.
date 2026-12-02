@@ -435,5 +435,28 @@
   ],
   "reason": "Red-teamed in top-20 profile 20-08-ai-security-questionnaire-autopilot.md",
   "profile": "20-08-ai-security-questionnaire-autopilot.md"
+ },
+ "61": {
+  "scores": [
+   5,
+   6,
+   5,
+   5,
+   5,
+   4,
+   5,
+   5,
+   4,
+   7
+  ],
+  "ratings": [
+   4,
+   4,
+   2,
+   1,
+   4
+  ],
+  "reason": "Red-teamed in top-20 profile 17-61-utility-bill-audit-multisite-smb.md",
+  "profile": "17-61-utility-bill-audit-multisite-smb.md"
  }
 }

@@ -1,6 +1,6 @@
 # #08 — "SubSure": done-for-you certificate-of-insurance and lien-waiver chasing for small general contractors, sold through insurance brokers
 
-**Idea ID:** 63 | **Weighted score:** 55 / 100 after red-teaming (we'll finalise; the competitive pass gave 62) | **Verdict in one sentence:** A boring, recurring, founder-friendly SaaS-plus-service with fast MVP and low capital. But the planned differentiators (AI endorsement checks, a managed service, lien waivers, broker partnerships) are **already shipped by Billy**, and an AI COI agent launched on Procore's marketplace in October 2026. So this is a crowded category where we would compete on price and service for the smallest GCs, a credible route to ~$0.5–1.5M ARR but not beyond.
+**Idea ID:** 63 | **Weighted score:** 54.5 / 100 after red-teaming (we'll finalise; the competitive pass gave 62) | **Verdict in one sentence:** A boring, recurring, founder-friendly SaaS-plus-service with fast MVP and low capital. But the planned differentiators (AI endorsement checks, a managed service, lien waivers, broker partnerships) are **already shipped by Billy**, and an AI COI agent launched on Procore's marketplace in October 2026. So this is a crowded category where we would compete on price and service for the smallest GCs, a credible route to ~$0.5–1.5M ARR but not beyond.
 
 ---
 
@@ -168,7 +168,7 @@ SubSure does the chasing: we collect COIs and endorsements from every sub, check
 | Timing (5) | 5 | 4 | No forcing event |
 | Defensibility (5) | 4 | 3 | Feature parity is easy |
 | Capital efficiency (5) | 8 | 8 | Very low capital |
-| **Weighted total (Σ score × weight / 10)** | **62.0** | **55.0** | |
+| **Weighted total (Σ score × weight / 10)** | **62.0** | **54.5** | |
 
 | Rating | /10 |
 |---|---|
