@@ -1,0 +1,34 @@
+[
+ {
+  "n": "desktop-1440",
+  "url": "https://chatgpt.com/features/agent/",
+  "status": 403,
+  "title": "Just a moment...",
+  "height": 900,
+  "h1": null,
+  "h1size": null,
+  "h1font": null,
+  "h1weight": null,
+  "h2s": [
+   ""
+  ],
+  "hscroll": false
+ },
+ {
+  "n": "mobile-390",
+  "url": "https://chatgpt.com/features/agent/",
+  "status": 200,
+  "title": "ChatGPT Work for every team | OpenAI",
+  "height": 8679,
+  "h1": "Turn your team’s ambition into finished work.",
+  "h1size": "32.4507px",
+  "h1font": "\"OpenAI Sans\", \"OpenAI Sans Variable Scripts\", san",
+  "h1weight": "500",
+  "h2s": [
+   "Turn ideas into action",
+   "Powered by GPT‑6",
+   "Try ChatGPT Work"
+  ],
+  "hscroll": false
+ }
+]

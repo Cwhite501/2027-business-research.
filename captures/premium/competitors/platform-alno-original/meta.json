@@ -1,0 +1,50 @@
+[
+ {
+  "n": "desktop-1440",
+  "url": "https://platform.alno.ai",
+  "status": 200,
+  "title": "ALNO — Business Infrastructure for Founders Building with AI",
+  "height": 7521,
+  "h1": "Your AI builds it.ALNO runs it.",
+  "h1size": "96px",
+  "h1font": "\"Inter Tight\", Inter, ui-sans-serif, system-ui, sa",
+  "h1weight": "600",
+  "h2s": [
+   "You ask. It's live.",
+   "Stop connecting everything. Start building.",
+   "Everything it runs on. Built in.",
+   "Automatic by default. You're always in control.",
+   "Free to plan. One price to launch.",
+   "Questions",
+   "Build your company. Not your tech stack.",
+   "Platform",
+   "Get started",
+   "Legal"
+  ],
+  "hscroll": false
+ },
+ {
+  "n": "mobile-390",
+  "url": "https://platform.alno.ai",
+  "status": 200,
+  "title": "ALNO — Business Infrastructure for Founders Building with AI",
+  "height": 9440,
+  "h1": "Your AI builds it.ALNO runs it.",
+  "h1size": "52px",
+  "h1font": "\"Inter Tight\", Inter, ui-sans-serif, system-ui, sa",
+  "h1weight": "600",
+  "h2s": [
+   "You ask. It's live.",
+   "Stop connecting everything. Start building.",
+   "Everything it runs on. Built in.",
+   "Automatic by default. You're always in control.",
+   "Free to plan. One price to launch.",
+   "Questions",
+   "Build your company. Not your tech stack.",
+   "Platform",
+   "Get started",
+   "Legal"
+  ],
+  "hscroll": false
+ }
+]
