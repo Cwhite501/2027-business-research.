@@ -1,0 +1,74 @@
+{
+ "desktop-1440": {
+  "axe": [],
+  "errors": [],
+  "height": 10020
+ },
+ "mobile-390": {
+  "axe": [],
+  "errors": [],
+  "height": 10963
+ },
+ "hscroll-360": {
+  "scrollWidth": 360,
+  "clientWidth": 360
+ },
+ "hscroll-390": {
+  "scrollWidth": 390,
+  "clientWidth": 390
+ },
+ "hscroll-430": {
+  "scrollWidth": 430,
+  "clientWidth": 430
+ },
+ "reducedMotion": {
+  "running": 0,
+  "sections": [
+   [
+    null,
+    "visible",
+    true
+   ],
+   [
+    "examples",
+    "visible",
+    true
+   ],
+   [
+    "how",
+    "visible",
+    true
+   ],
+   [
+    "assistants",
+    "visible",
+    true
+   ],
+   [
+    "app",
+    "visible",
+    true
+   ],
+   [
+    "trust",
+    "visible",
+    true
+   ],
+   [
+    "pricing",
+    "visible",
+    true
+   ],
+   [
+    "faq",
+    "visible",
+    true
+   ],
+   [
+    "pfin",
+    "visible",
+    true
+   ]
+  ]
+ }
+}
