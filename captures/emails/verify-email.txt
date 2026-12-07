@@ -1,0 +1,13 @@
+ALNO
+
+Verify email https://app.alno.ai/api/auth/verify-email?token=sample-token&callbackURL=%2Fsign-in%3Fverified%3D1
+
+Then return to ALNO to sign in.
+
+This link expires in one hour. If you did not register, ignore this email.
+
+----------------------------------------
+
+You're receiving this email about your ALNO account.
+
+ALNO LLC · alno.ai https://alno.ai · Help https://alno.ai/support · Privacy https://alno.ai/legal/privacy

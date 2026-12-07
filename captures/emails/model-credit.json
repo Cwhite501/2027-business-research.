@@ -1,0 +1,7 @@
+{
+  "subject": "Your ALNO assistant is ready to work",
+  "headers": {
+    "List-Unsubscribe": "<https://app.alno.ai/api/v1/email/unsubscribe?u=user-sample&t=sample-token>",
+    "List-Unsubscribe-Post": "List-Unsubscribe=One-Click"
+  }
+}

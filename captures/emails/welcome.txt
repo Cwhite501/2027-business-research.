@@ -1,0 +1,15 @@
+ALNO
+
+Hi Alex,
+
+Thanks for joining. Your assistant is ready: tell it what you need in plain words, and it can plan, remember what matters to you, and take care of everyday tasks.
+
+If you have a question, just reply to this email.
+
+The ALNO team
+
+----------------------------------------
+
+You're receiving this email about your ALNO account.
+
+ALNO LLC · alno.ai https://alno.ai · Help https://alno.ai/support · Privacy https://alno.ai/legal/privacy · Unsubscribe https://app.alno.ai/api/v1/email/unsubscribe?u=user-sample&t=sample-token

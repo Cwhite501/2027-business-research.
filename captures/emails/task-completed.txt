@@ -1,0 +1,15 @@
+ALNO
+
+Hi Alex,
+
+Your assistant finished Compare three flights to Lisbon for March.
+
+View result https://app.alno.ai/app/t/sample-thread
+
+You're getting this because you turned on email for finished tasks. Manage notifications https://app.alno.ai/app?settings=general
+
+----------------------------------------
+
+You're receiving this email about your ALNO account.
+
+ALNO LLC · alno.ai https://alno.ai · Help https://alno.ai/support · Privacy https://alno.ai/legal/privacy · Unsubscribe https://app.alno.ai/api/v1/email/unsubscribe?u=user-sample&t=sample-token

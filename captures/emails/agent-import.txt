@@ -1,0 +1,15 @@
+ALNO
+
+Hi Alex,
+
+Already use Grok Bot, Hermes, or OpenClaw? You can bring its instructions and memory to ALNO in a few steps.
+
+Using something else? You can describe what you want and start fresh.
+
+Import an assistant https://app.alno.ai/sign-in?next=%2Fapp%3Fimport
+
+----------------------------------------
+
+You're receiving this email about your ALNO account.
+
+ALNO LLC · alno.ai https://alno.ai · Help https://alno.ai/support · Privacy https://alno.ai/legal/privacy · Unsubscribe https://app.alno.ai/api/v1/email/unsubscribe?u=user-sample&t=sample-token

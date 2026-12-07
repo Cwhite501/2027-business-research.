@@ -1,0 +1,17 @@
+ALNO
+
+Hi Alex,
+
+We couldn't charge $19.99 for Plus. Update your payment method to keep your plan.
+
+To fix this, open billing settings and update your card or other payment method. We'll retry the payment automatically.
+
+If it still can't be charged, your plan will end.
+
+Update payment method https://app.alno.ai/app?settings=billing
+
+----------------------------------------
+
+You're receiving this email about your ALNO account.
+
+ALNO LLC · alno.ai https://alno.ai · Help https://alno.ai/support · Privacy https://alno.ai/legal/privacy
