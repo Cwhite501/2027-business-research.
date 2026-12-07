@@ -1,0 +1,40 @@
+[
+ {
+  "n": "desktop-1440",
+  "url": "https://muse.ai",
+  "status": 200,
+  "title": "Muse — Your Personal AI Agent from Meta",
+  "height": 900,
+  "h1": "Muse, AI that gets it done for you",
+  "h1size": "62.445px",
+  "h1font": "optimisticAI, \"optimisticAI Fallback\", Optimistic,",
+  "h1weight": "500",
+  "h2s": [
+   "Log in or create an account",
+   "Built around your whole life",
+   "Get the most out of your Muse",
+   "Learn more about Muse",
+   "Ready to try Muse?"
+  ],
+  "hscroll": false
+ },
+ {
+  "n": "mobile-390",
+  "url": "https://muse.ai",
+  "status": 200,
+  "title": "Muse — Your Personal AI Agent from Meta",
+  "height": 664,
+  "h1": "Muse, AI that gets it done for you",
+  "h1size": "34px",
+  "h1font": "optimisticAI, \"optimisticAI Fallback\", Optimistic,",
+  "h1weight": "500",
+  "h2s": [
+   "Log in or create an account",
+   "Built around your whole life",
+   "Get the most out of your Muse",
+   "Learn more about Muse",
+   "Ready to try Muse?"
+  ],
+  "hscroll": false
+ }
+]

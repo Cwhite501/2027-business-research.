@@ -1,0 +1,44 @@
+[
+ {
+  "n": "desktop-1440",
+  "url": "https://grok.com/product/bot",
+  "status": 200,
+  "title": "Grok Bot: AI teammates that get work done | Grok",
+  "height": 9011,
+  "h1": "AI teammates that get work done.",
+  "h1size": "68px",
+  "h1font": "xVf, \"xVf Fallback\"",
+  "h1weight": "525",
+  "h2s": [
+   "Work with Bots like teammates.",
+   "Everything you’d want in a teammate.",
+   "Hand off work in every part of the business.",
+   "Start with a Bot that knows the job.",
+   "Clear security review with confidence.",
+   "Get started on your own, or with our team.",
+   "Privacy Preference Center"
+  ],
+  "hscroll": false
+ },
+ {
+  "n": "mobile-390",
+  "url": "https://grok.com/product/bot",
+  "status": 200,
+  "title": "Grok Bot: AI teammates that get work done | Grok",
+  "height": 14727,
+  "h1": "AI teammates that get work done.",
+  "h1size": "44px",
+  "h1font": "xVf, \"xVf Fallback\"",
+  "h1weight": "525",
+  "h2s": [
+   "Work with Bots like teammates.",
+   "Everything you’d want in a teammate.",
+   "Hand off work in every part of the business.",
+   "Start with a Bot that knows the job.",
+   "Clear security review with confidence.",
+   "Get started on your own, or with our team.",
+   "Privacy Preference Center"
+  ],
+  "hscroll": false
+ }
+]
