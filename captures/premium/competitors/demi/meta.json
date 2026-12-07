@@ -1,0 +1,50 @@
+[
+ {
+  "n": "desktop-1440",
+  "url": "https://demi.ai",
+  "status": 200,
+  "title": "Demi - The AI assistant who does the work before you have to ask",
+  "height": 900,
+  "h1": "Your work, done before you ask",
+  "h1size": "86.4px",
+  "h1font": "\"Season Mix\", Georgia, serif",
+  "h1weight": "400",
+  "h2s": [
+   "What makes Demi different?",
+   "A chatbot waits.Demi is already on it.",
+   "Up to speed in 2 minutes.",
+   "Already where your work happens.",
+   "What being on top of it feels like.",
+   "Watch Demi in action.",
+   "Enterprise-grade security.",
+   "Your newest assistant.",
+   "A few things you might be wondering.",
+   "A little more space for your best work."
+  ],
+  "hscroll": false
+ },
+ {
+  "n": "mobile-390",
+  "url": "https://demi.ai",
+  "status": 200,
+  "title": "Demi - The AI assistant who does the work before you have to ask",
+  "height": 664,
+  "h1": "Your work, done before you ask",
+  "h1size": "36.66px",
+  "h1font": "\"Season Mix\", Georgia, serif",
+  "h1weight": "400",
+  "h2s": [
+   "What makes Demi different?",
+   "A chatbot waits.Demi is already on it.",
+   "Up to speed in 2 minutes.",
+   "Already where your work happens.",
+   "What being on top of it feels like.",
+   "Watch Demi in action.",
+   "Enterprise-grade security.",
+   "Your newest assistant.",
+   "A few things you might be wondering.",
+   "A little more space for your best work."
+  ],
+  "hscroll": false
+ }
+]

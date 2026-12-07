@@ -1,0 +1,51 @@
+[
+ {
+  "fullErr": "page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot\nCall log:\n\u001b[2m  - taking page scr"
+ },
+ {
+  "n": "desktop-1440",
+  "url": "https://www.apple.com/apple-intelligence/",
+  "status": 200,
+  "title": "",
+  "height": 12905,
+  "err": "page.evaluate: Target crashed "
+ },
+ {
+  "n": "mobile-390",
+  "url": "https://www.apple.com/apple-intelligence/",
+  "status": 200,
+  "title": "Apple Intelligence and Siri - Apple",
+  "height": 12921,
+  "h1": "Apple Intelligence and Siri",
+  "h1size": "21px",
+  "h1font": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\"",
+  "h1weight": "600",
+  "h2s": [
+   "Shop",
+   "Quick Links",
+   "Shop Special Stores",
+   "Explore Mac",
+   "Shop Mac",
+   "More from Mac",
+   "Explore iPad",
+   "Shop iPad",
+   "More from iPad",
+   "Explore iPhone",
+   "Shop iPhone",
+   "More from iPhone",
+   "Explore Watch",
+   "Shop Watch",
+   "More from Watch",
+   "Explore Vision",
+   "Shop Vision",
+   "More from Vision",
+   "Explore AirPods",
+   "Shop AirPods",
+   "More from AirPods",
+   "Explore Home",
+   "Shop Home",
+   "More from Home"
+  ],
+  "hscroll": false
+ }
+]

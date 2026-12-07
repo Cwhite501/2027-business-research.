@@ -1,0 +1,50 @@
+[
+ {
+  "n": "desktop-1440",
+  "url": "https://wajo.ai",
+  "status": 200,
+  "title": "Fo by Wajo: the AI assistant that calls, books and pays",
+  "height": 12019,
+  "h1": "Fo, get sh*t done. Built on trust.",
+  "h1size": "48px",
+  "h1font": "\"Figtree Variable\", Figtree, \"Inter Variable\", ui-",
+  "h1weight": "600",
+  "h2s": [
+   "Meet Fo",
+   "An agent you can count on.",
+   "Fo handles it",
+   "Fo meets you where you are or aren’t",
+   "Build action agents for your business",
+   "Agents that work like good teammates",
+   "Your agents integrate with the tools you already use",
+   "Pricing",
+   "Questions",
+   "Ready to get $h!t done?"
+  ],
+  "hscroll": false
+ },
+ {
+  "n": "mobile-390",
+  "url": "https://wajo.ai",
+  "status": 200,
+  "title": "Fo by Wajo: the AI assistant that calls, books and pays",
+  "height": 12229,
+  "h1": "Fo, get sh*t done. Built on trust.",
+  "h1size": "36px",
+  "h1font": "\"Figtree Variable\", Figtree, \"Inter Variable\", ui-",
+  "h1weight": "600",
+  "h2s": [
+   "Meet Fo",
+   "An agent you can count on.",
+   "Fo handles it",
+   "Fo meets you where you are or aren’t",
+   "Build action agents for your business",
+   "Agents that work like good teammates",
+   "Your agents integrate with the tools you already use",
+   "Pricing",
+   "Questions",
+   "Ready to get $h!t done?"
+  ],
+  "hscroll": false
+ }
+]
