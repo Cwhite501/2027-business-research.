@@ -1,0 +1,53 @@
+;;
+;; Domain:     alno.ai.
+;; Exported:   2026-12-07 04:57:37
+;;
+;; This file is intended for use for informational and archival
+;; purposes ONLY and MUST be edited before use on a production
+;; DNS server.  In particular, you must:
+;;   -- update the SOA record with the correct authoritative name server
+;;   -- update the SOA record with the contact e-mail address information
+;;   -- update the NS record(s) with the authoritative name servers for this domain.
+;;
+;; For further information, please consult the BIND documentation
+;; located on the following website:
+;;
+;; http://www.isc.org/
+;;
+;; And RFC 1035:
+;;
+;; http://www.ietf.org/rfc/rfc1035.txt
+;;
+;; Please note that we do NOT offer technical support for any use
+;; of this zone data, the BIND name server, or any other third-party
+;; DNS software.
+;;
+;; Use at your own risk.
+;; SOA Record
+alno.ai	3600	IN	SOA	colette.ns.cloudflare.com. dns.cloudflare.com. 2054828605 10000 2400 604800 3600
+
+;; NS Records
+alno.ai.	86400	IN	NS	colette.ns.cloudflare.com.
+alno.ai.	86400	IN	NS	seth.ns.cloudflare.com.
+
+;; CNAME Records
+alno.ai.	1	IN	CNAME	dcdm34h2.up.railway.app. ; cf_tags=cf-proxied:false
+auth.alno.ai.	1	IN	CNAME	gwpzpqwangpdttjxwhpk.supabase.co. ; cf_tags=cf-proxied:false
+_domainconnect.alno.ai.	1	IN	CNAME	_domainconnect.gd.domaincontrol.com. ; cf_tags=cf-proxied:true
+www.alno.ai.	1	IN	CNAME	54juk1q0.up.railway.app. ; cf_tags=cf-proxied:false
+
+;; MX Records
+alno.ai.	1	IN	MX	10 mx2.privateemail.com.
+alno.ai.	1	IN	MX	10 mx1.privateemail.com.
+mail.alno.ai.	1	IN	MX	10 inbound-smtp.us-east-1.amazonaws.com.
+send.mail.alno.ai.	1	IN	MX	10 feedback-smtp.us-east-1.amazonses.com.
+
+;; TXT Records
+_acme-challenge.auth.alno.ai.	1	IN	TXT	"TyRdhfRIw0hmwGdjiM2B0KU4nNOmn2OG1HEfu-tK-YY"
+alno.ai.	1	IN	TXT	"google-site-verification=PLb-FyCA1-3zC4hUhC-VN2aqLVDIdkKkFYG-4bFTED4"
+alno.ai.	1	IN	TXT	"v=spf1 include:spf.privateemail.com ~all"
+_dmarc.alno.ai.	1	IN	TXT	"v=DMARC1; p=quarantine; adkim=r; aspf=r; rua=mailto:dmarc_rua@onsecureserver.net;"
+_railway-verify.alno.ai.	1	IN	TXT	"railway-verify=ae619eb51e9a63cfb3aba926763757b329d32fa2b2722eecefc4a25bbdeb1279"
+_railway-verify.www.alno.ai.	1	IN	TXT	"railway-verify=2379a832d8472bfa60b6f6a54db14920b75d8d10dbe7e37058b08fe41bcc951f"
+resend._domainkey.mail.alno.ai.	1	IN	TXT	"p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCgIHIyZ/ST6d/n3k3ang1D8LsICTSU7EYZWssUsCb0YXLLmQlYSSQ1TEWXtkO6Okjwugf+LIz4QtCE2DV6nacIGHLIWn9sfhSnR/9t8h98vWN7OuwE0dQ7MUh8OgVqp0Rj+kQggtkBpc6m2BMe9aA5h9sy6KpHyH2HaD8fn37jHwIDAQAB"
+send.mail.alno.ai.	1	IN	TXT	"v=spf1 include:amazonses.com ~all"
