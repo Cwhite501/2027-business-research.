@@ -1,0 +1,3 @@
+**Venue:** Lakeside Pine Haven, a 4-bedroom lakeside cabin with a private dock and hot tub. It sleeps 8.
+**Budget left:** $260 of the $900 after the $640 cabin rate for two nights. This is an illustrative price that nobody has checked, so the real number could be different.
+**Your next step:** Confirm the cabin's actual rate and availability for two nights, then tell me the total so we can update the $260.
