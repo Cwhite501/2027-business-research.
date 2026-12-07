@@ -1,0 +1,17 @@
+Nova
+Today 9:11 PM
+Make a practical checklist for moving to a new apartment, grouped by four weeks before, one week before and moving day.
+
+on it. i will work this in the background and come back with a result.
+
+done. i handled: Make a practical checklist for moving to a new apartment, grouped by four weeks before, one week before and moving day.
+
+Voice call
+0:39
+Show transcript
+
+on it.
+
+on it. i will work this in the background and come back with a result.
+
+done. i handled: The voice call just ended because the user hung up. First call end_call with a short title for the call (leave farewell empty). Then, if anything the user asked for during the call

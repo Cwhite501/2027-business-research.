@@ -1,0 +1,66 @@
+[19.6s] onboarding: Continue
+[21.3s] onboarding: Continue
+[22.8s] onboarding: Continue
+[24.6s] onboarding: Continue
+[26.0s] onboarding: Continue
+[27.5s] onboarding: Skip
+[29.1s] onboarding: Skip
+[32.6s] onboarding choice: Connect
+[34.1s] onboarding: Not now
+[35.5s] onboarding choice: Sounds good
+[37.1s] onboarding choice: Make a moving checklist
+Start
+[38.6s] signed up voice-controls-1796677099343@rakazo.test http://127.0.0.1:5207/app/cmxdr67ebtrmxfsdvm03o447y
+[38.7s] voice status {"configured":true,"ready":true,"transcribe":true,"provider":"openrouter","voiceId":"en-US-Harper:MAI-Voice-2.1-Flash"}
+[38.7s] gallery {"voices":[{"id":"juniper","name":"Juniper","description":"Warm and easygoing. Speaks every language ALNO does.","gender":"female","accent":"American"},{"id":"atlas","name":"Atlas","description":"Steady and clear. Speaks every language ALNO does.","gender":"male","accent":"American"},{"id":"wren","name":"Wren","description":"Bright and upbeat, quick to the point.","gender":"female","accent":"Ameri
+[44.0s] http 200 /rpc/voice/startSession
+[44.1s] call view open
+[44.6s] phase  
+[44.6s] screen: Nova Calling…
+[44.7s] mic {"opens":1,"live":0}
+[46.0s] screen: Nova Microphone on 00:00 Listening
+[47.2s] screen: Nova Microphone on 00:01 Listening
+[48.0s] screen: Nova Microphone on 00:02 Listening
+[49.0s] screen: Nova Microphone on 00:03 Listening
+[50.0s] mic {"opens":2,"live":1}
+[50.3s] screen: Nova Microphone on 00:04 Listening
+[51.4s] screen: Nova Microphone on 00:05 Listening
+[52.1s] screen: Nova Microphone on 00:06 Listening
+[52.9s] recording indicator: true
+[57.0s] muted: phase  | recording indicator: false | live mic tracks: 0
+[59.2s] unmuted: phase  | recording indicator: true
+[60.3s] settings panel: Voice Juniper Warm and easygoing. Speaks every language ALNO does. (American) Separate voice for Nova Nova uses your account's voice. Language English Listens in the app's language. Applies from your next call. Speaker Replies are spoken aloud. Live transcript All voice settings
+[62.4s] voice options: Juniper, Atlas, Wren, Marlowe, Rowan, Kit, Beatrix, Alistair, Tilly, Anika, Kabir
+[65.6s] language options: Auto, English
+[66.8s] settings after choosing Atlas: Voice Atlas Steady and clear. Speaks every language ALNO does. (American) Separate voice for Nova Nova uses your account's voice. Language English Listens in the app's language. Applies from your next
+[66.8s] gallery choice after: {"voices":[{"id":"juniper","name":"Juniper","description":"Warm and easygoing. Speaks every language ALNO does.","gender":"female","accent":"American"},{"id":"atlas","name":"Atlas","description":"Stea
+[69.7s] latency: end of speech -> first reply audio playing: none
+[69.8s] audio events: [["play",43498,0],["error",43810,0]]
+[99.9s] FAILED locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: /hang up|end call/i }).first()[22m
+[2m    - locator resolved to <button type="button" aria-label="Hang up" data-testid="voice-hang-up" class="inline-flex shrink-0 cursor-pointer items-center justify-center rounded-full outline-none transition-[background-color,transform] duration-150 select-none focus-visible:ring-3 focus-visible:ring-ring/50 active:scale-95 disabled:pointer-events-none disabled:opacity-50 motion-reduce:transition-none [&_svg]:pointer-events-none [&_svg]:shrink-0 size-14 shadow-sm [&_svg]:size-5 voice-hangup text-white hover:brightness-110">…</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - <div data-open="" aria-hidden="true" role="presentation" data-base-ui-inert="" data-slot="alert-dialog-overlay" class="fixed inset-0 isolate z-50 bg-overlay duration-100 supports-backdrop-filter:backdrop-blur-xs data-open:animate-in data-open:fade-in-0 data-closed:animate-out data-closed:fade-out-0"></div> from <div id="_r_2e_" data-base-ui-portal="" data-slot="alert-dialog-portal">…</div> subtree intercepts pointer events[22m
+[2m    - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - <div data-open="" aria-hidden="true" role="presentation" data-base-ui-inert="" data-slot="alert-dialog-overlay" class="fixed inset-0 isolate z-50 bg-overlay duration-100 supports-backdrop-filter:backdrop-blur-xs data-open:animate-in data-open:fade-in-0 data-closed:animate-out data-closed:fade-out-0"></div> from <div id="_r_2e_" data-base-ui-portal="" data-slot="alert-dialog-portal">…</div> subtree intercepts pointer events[22m
+[2m    - retrying click action[22m
+[2m      - waiting 100ms[22m
+[2m    40 × waiting for element to be visible, enabled and stable[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - <div data-open="" aria-hidden="true" role="presentation" data-base-ui-inert="" data-slot="alert-dialog-overlay" class="fixed inset-0 isolate z-50 bg-overlay duration-100 supports-backdrop-filter:backdrop-blur-xs data-open:animate-in data-open:fade-in-0 data-closed:animate-out data-closed:fade-out-0"></div> from <div id="_r_2e_" data-base-ui-portal="" data-slot="alert-dialog-portal">…</div> subtree intercepts pointer events[22m
+[2m     - retrying click action[22m
+[2m       - waiting 500ms[22m
+
+    at main (/tmp/claude-0/s/379438715530/scratchpad/live/live3.cjs:310:73)

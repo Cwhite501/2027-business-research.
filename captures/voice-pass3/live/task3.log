@@ -1,0 +1,688 @@
+[4.1s] onboarding: Continue
+[5.4s] onboarding: Continue
+[6.8s] onboarding: Continue
+[8.2s] onboarding: Continue
+[9.6s] onboarding: Continue
+[10.9s] onboarding: Skip
+[12.2s] onboarding: Skip
+[15.2s] onboarding choice: Connect
+[16.5s] onboarding: Not now
+[17.9s] onboarding choice: Sounds good
+[19.2s] onboarding choice: Make a moving checklist
+Start
+[20.9s] signed up voice-task3-1796678681236@rakazo.test http://127.0.0.1:5207/app/cmxds3slefleq7cesh8gafh2d
+[21.1s] voice status {"configured":true,"ready":true,"transcribe":true,"provider":"openrouter","voiceId":"en-US-Harper:MAI-Voice-2.1-Flash"}
+[21.2s] gallery {"voices":[{"id":"juniper","name":"Juniper","description":"Warm and easygoing. Speaks every language ALNO does.","gender":"female","accent":"American"},{"id":"atlas","name":"Atlas","description":"Steady and clear. Speaks every language ALNO does.","gender":"male","accent":"American"},{"id":"wren","name":"Wren","description":"Bright and upbeat, quick to the point.","gender":"female","accent":"Ameri
+[25.7s] http 200 /rpc/voice/startSession
+[25.7s] call view open
+[26.3s] phase ringing 
+[26.3s] screen: Nova Calling…
+[26.3s] mic {"opens":1,"live":0}
+[27.8s] phase listening 
+[27.8s] screen: Nova Microphone on 00:00 Listening
+[28.1s] recording indicator: true
+[29.0s] screen: Nova Microphone on 00:01 Listening
+[29.6s] screen: Nova Microphone on 00:02 Listening
+[30.9s] screen: Nova Microphone on 00:03 Listening
+[31.4s] mic {"opens":2,"live":1}
+[31.8s] screen: Nova Microphone on 00:04 Listening
+[32.8s] screen: Nova Microphone on 00:05 Listening
+[33.8s] screen: Nova Microphone on 00:06 Listening
+[34.6s] screen: Nova Microphone on 00:07 Listening
+[35.1s] voice data consent shown: Nova Microphone on 00:07 Listening
+[36.6s] mic {"opens":2,"live":0}
+[36.6s] request /api/voice/transcribe
+[37.1s] screen: Nova Microphone on 00:09 Listening
+[37.5s] screen: Nova Microphone on 00:10 Listening
+[37.7s] http 200 /api/voice/transcribe
+[37.9s] transcript {"text":"Compare three espresso machines in the background."}
+[37.9s] phase thinking 
+[37.9s] screen: Nova Microphone on 00:10 Thinking Compare three espresso machines in the background.
+[38.9s] screen: Nova Microphone on 00:11 Thinking
+[39.2s] request /api/voice/speak
+[39.9s] screen: Nova Microphone on 00:12 Thinking
+[40.1s] http 200 /api/voice/speak
+[40.7s] phase speaking 
+[40.7s] screen: Nova Microphone on 00:13 Speaking Tap to interrupt a background helper is on it; ask me anything meanwhile.
+[42.8s] ALNO spoke: true
+[42.8s] screen: Nova Microphone on 00:15 Speaking Tap to interrupt a background helper is on it; ask me anything meanwhile.
+[42.8s] mic {"opens":3,"live":1}
+[43.9s] screen: Nova Microphone on 00:16 Speaking Tap to interrupt a background helper is on it; ask me anything meanwhile.
+[44.4s] phase listening 
+[44.4s] screen: Nova Microphone on 00:16 Listening
+[46.4s] latency: end of speech -> first reply audio playing: none
+[46.5s] audio events: [["play",25247,0],["error",25462,0],["pause()",27308,0],["pause()",38587,0],["pause()",40450,0],["play",40451,0],["playing",40817,0],["pause()",43973,3.2],["pause()",43976,0]]
+[48.7s] hung up
+[49.1s] http 200 /rpc/voice/endSession
+[50.3s] mic tracks live after hang-up: 0
+[117.0s] console error You are calling ReactDOMClient.createRoot() on a container that has already been passed to createRoot() before. Instead, call root.render() on the existing root instead if you want to update it.
+[129.0s] console error You are calling ReactDOMClient.createRoot() on a container that has already been passed to createRoot() before. Instead, call root.render() on the existing root instead if you want to update it.
+[134.1s] console error You are calling ReactDOMClient.createRoot() on a container that has already been passed to createRoot() before. Instead, call root.render() on the existing root instead if you want to update it.
+[185.7s] console error You are calling ReactDOMClient.createRoot() on a container that has already been passed to createRoot() before. Instead, call root.render() on the existing root instead if you want to update it.
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[186.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[186.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[299.0s] console error You are calling ReactDOMClient.createRoot() on a container that has already been passed to createRoot() before. Instead, call root.render() on the existing root instead if you want to update it.
+[299.2s] console warning %s
+
+%s
+ An error occurred in the <div> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about
+[299.2s] console warning %s
+
+%s
+ An error occurred in the <section> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more a
+[332.9s] console error You are calling ReactDOMClient.createRoot() on a container that has already been passed to createRoot() before. Instead, call root.render() on the existing root instead if you want to update it.
+[333.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.0s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.0s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.1s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.1s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.2s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.2s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.3s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.3s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.3s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.3s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.3s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.3s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.3s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.3s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.3s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.3s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.3s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.3s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.3s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.3s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.3s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.3s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.3s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[333.3s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[333.3s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.3s] console error You are calling ReactDOMClient.createRoot() on a container that has already been passed to createRoot() before. Instead, call root.render() on the existing root instead if you want to update it.
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.4s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.4s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.5s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.5s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.6s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.6s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.6s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.6s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.6s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.6s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.6s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.6s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.6s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.6s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.6s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.6s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[352.6s] console error NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://127.0.0.1:5207/node_modules/.vite/deps/react-dom_c
+[352.6s] console error NotFoundError: Failed to execute 'insertBefore' on 'Node': The node before which the new node is to be inserted is not a child of this node.
+    at insertOrAppendPlacementNodeIntoContainer (http://127
+[361.5s] thread grew after hang-up by 16 chars
+[361.6s] done /app/cmxds3slefleq7cesh8gafh2d

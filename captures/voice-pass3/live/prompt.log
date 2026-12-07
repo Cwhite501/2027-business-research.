@@ -1,0 +1,31 @@
+[10.7s] onboarding: Continue
+[12.1s] onboarding: Continue
+[13.5s] onboarding: Continue
+[14.9s] onboarding: Continue
+[16.2s] onboarding: Continue
+[17.6s] onboarding: Skip
+[19.0s] onboarding: Skip
+[22.8s] onboarding choice: Connect
+[24.4s] onboarding: Not now
+[25.9s] onboarding choice: Sounds good
+[27.4s] onboarding choice: Make a moving checklist
+Start
+[29.1s] signed up voice-prompt-1796679411200@rakazo.test http://127.0.0.1:5207/app/cmxdsjl4pegr4taa8zsgubpdr
+[29.2s] voice status {"configured":true,"ready":true,"transcribe":true,"provider":"openrouter","voiceId":"en-US-Harper:MAI-Voice-2.1-Flash"}
+[29.3s] gallery {"voices":[{"id":"juniper","name":"Juniper","description":"Warm and easygoing. Speaks every language ALNO does.","gender":"female","accent":"American"},{"id":"atlas","name":"Atlas","description":"Steady and clear. Speaks every language ALNO does.","gender":"male","accent":"American"},{"id":"wren","name":"Wren","description":"Bright and upbeat, quick to the point.","gender":"female","accent":"Ameri
+[35.0s] http 200 /rpc/voice/startSession
+[35.5s] call view open
+[36.5s] phase ringing 
+[36.5s] screen: Nova Calling…
+[36.5s] mic {"live":0}
+[37.1s] screen: Nova Calling… Allow microphone access in your browser to start talking. The prompt is next to the address bar.
+[41.5s] mic {"live":0}
+[44.3s] recording indicator: false
+[44.7s] while ringing: Nova Calling… Allow microphone access in your browser to start talking. The prompt is next to the address bar.
+[50.0s] after the cap: Nova 00:00 Muted To turn it back on, select the icon at the start of the address bar and allow the microphone. Try again Type in the chat instead Your browser is still asking to use the microphone. Allow it, then tap the microphone to start talking.
+[51.9s] latency: microphone never opened
+[52.0s] audio events: [["play",34534,0],["error",34967,0],["pause()",49691,0]]
+[52.3s] hung up
+[52.3s] http 200 /rpc/voice/endSession
+[53.8s] mic tracks live after hang-up: 0
+[53.8s] done /app/cmxdsjl4pegr4taa8zsgubpdr

@@ -1,0 +1,26 @@
+Nova
+Nova is resting
+Today 9:25 PM
+Make a practical checklist for moving to a new apartment, grouped by four weeks before, one week before and moving day.
+
+on it. i will work this in the background and come back with a result.
+
+done. i handled: Make a practical checklist for moving to a new apartment, grouped by four weeks before, one week before and moving day.
+
+Voice call
+0:00
+Show transcript
+helper
+Completed
+Compare three espresso machines.
+
+a background helper is on it; ask me anything meanwhile.
+
+your helper finished: helper result: done. i handled: Compare three espresso machines.
+
+Voice call
+0:21
+
+on it. i will work this in the background and come back with a result.
+
+done. i handled: The voice call just ended because the user hung up. First call end_call with a short title for the call (leave farewell empty). Then, if anything the user asked for during the call

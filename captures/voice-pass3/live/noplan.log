@@ -1,0 +1,33 @@
+[3.5s] onboarding: Continue
+[4.9s] onboarding: Continue
+[6.2s] onboarding: Continue
+[7.5s] onboarding: Continue
+[8.8s] onboarding: Continue
+[10.2s] onboarding: Skip
+[11.5s] onboarding: Skip
+[14.2s] onboarding choice: Connect
+[15.6s] onboarding: Not now
+[16.9s] onboarding choice: Sounds good
+[18.3s] onboarding choice: Make a moving checklist
+Start
+[20.0s] signed up voice-noplan-1796679822902@rakazo.test http://127.0.0.1:5207/app/cmxdss8vvafby3mxe5axwqi2i
+[20.1s] voice status {"configured":false,"ready":false,"transcribe":false,"provider":null,"voiceId":"","included":"plan_required"}
+[20.1s] gallery {"voices":[{"id":"juniper","name":"Juniper","description":"Warm and easygoing. Speaks every language ALNO does.","gender":"female","accent":"American"},{"id":"atlas","name":"Atlas","description":"Steady and clear. Speaks every language ALNO does.","gender":"male","accent":"American"},{"id":"wren","name":"Wren","description":"Bright and upbeat, quick to the point.","gender":"female","accent":"Ameri
+[23.0s] http error 403 /rpc/voice/startSession
+[23.0s] console error Failed to load resource: the server responded with a status of 403 (Forbidden)
+[23.3s] error body {"json":{"defined":false,"code":"VOICE_PLAN_REQUIRED","status":403,"message":"Voice is included with every plan. Choose a plan to start talking, or keep going in text."}}
+[23.4s] call view open
+[24.3s] phase ended 
+[24.3s] screen: Nova Voice ended Voice has stopped Voice is included with every plan. Choose a plan to start talking, or keep going in text. See plans Type in the chat instead
+[24.3s] mic {"opens":1,"live":0}
+[29.5s] mic {"opens":1,"live":0}
+[32.2s] recording indicator: false
+[32.6s] refused: Nova Voice ended Voice has stopped Voice is included with every plan. Choose a plan to start talking, or keep going in text. See plans Type in the chat instead
+[32.6s] see plans button: true
+[33.0s] latency: end of speech -> first reply audio playing: none
+[33.0s] audio events: [["play",22801,0],["error",22987,0],["pause()",23199,0]]
+[63.0s] FAILED locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: /hang up|end call/i }).first()[22m
+
+    at main (/tmp/claude-0/s/379438715530/scratchpad/live/live3.cjs:346:73)

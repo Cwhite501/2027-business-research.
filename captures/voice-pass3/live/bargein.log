@@ -1,0 +1,102 @@
+[4.7s] onboarding: Continue
+[6.1s] onboarding: Continue
+[7.5s] onboarding: Continue
+[8.9s] onboarding: Continue
+[10.2s] onboarding: Continue
+[11.5s] onboarding: Skip
+[12.8s] onboarding: Skip
+[16.0s] onboarding choice: Connect
+[17.3s] onboarding: Not now
+[18.7s] onboarding choice: Sounds good
+[20.0s] onboarding choice: Make a moving checklist
+Start
+[21.6s] signed up voice-bargein-1796677863173@rakazo.test http://127.0.0.1:5207/app/cmxdrm9nty6by27l1g9pith8f
+[21.6s] voice status {"configured":true,"ready":true,"transcribe":true,"provider":"openrouter","voiceId":"en-US-Harper:MAI-Voice-2.1-Flash"}
+[21.7s] gallery {"voices":[{"id":"juniper","name":"Juniper","description":"Warm and easygoing. Speaks every language ALNO does.","gender":"female","accent":"American"},{"id":"atlas","name":"Atlas","description":"Steady and clear. Speaks every language ALNO does.","gender":"male","accent":"American"},{"id":"wren","name":"Wren","description":"Bright and upbeat, quick to the point.","gender":"female","accent":"Ameri
+[25.4s] http 200 /rpc/voice/startSession
+[25.8s] call view open
+[26.4s] phase ringing 
+[26.4s] screen: Nova Calling…
+[26.4s] mic {"opens":1,"live":0}
+[27.4s] phase listening 
+[27.4s] screen: Nova Microphone on 00:00 Listening
+[27.6s] recording indicator: true
+[28.6s] screen: Nova Microphone on 00:01 Listening
+[29.4s] screen: Nova Microphone on 00:02 Listening
+[30.8s] screen: Nova Microphone on 00:03 Listening
+[31.5s] mic {"opens":2,"live":1}
+[31.8s] screen: Nova Microphone on 00:04 Listening
+[32.5s] screen: Nova Microphone on 00:05 Listening
+[33.6s] screen: Nova Microphone on 00:06 Listening
+[34.7s] screen: Nova Microphone on 00:07 Listening
+[35.6s] screen: Nova Microphone on 00:08 Listening
+[36.5s] screen: Nova Microphone on 00:09 Listening
+[36.7s] mic {"opens":2,"live":0}
+[37.4s] voice data consent shown: Nova Microphone on 00:09 Listening
+[39.1s] request /api/voice/transcribe
+[39.1s] screen: Nova Microphone on 00:11 Listening
+[39.4s] screen: Nova Microphone on 00:12 Listening
+[40.1s] http 200 /api/voice/transcribe
+[40.3s] transcript {"text":"Tell me a long story about a lighthouse keeper.  with lots of detail."}
+[40.3s] screen: Nova Microphone on 00:12 Thinking Tell me a long story about a lighthouse keeper. with lots of detail.
+[41.2s] phase working 
+[41.2s] screen: Nova Microphone on 00:13 Thinking
+[41.4s] request /api/voice/speak
+[41.4s] request /api/voice/speak
+[41.8s] phase thinking 
+[41.8s] screen: Nova Microphone on 00:14 Thinking
+[42.2s] mic {"opens":2,"live":0}
+[42.5s] screen: Nova Microphone on 00:15 Thinking
+[42.5s] http 200 /api/voice/speak
+[42.8s] http 200 /api/voice/speak
+[42.8s] phase speaking 
+[42.8s] screen: Nova Microphone on 00:15 Speaking Tap to interrupt on it. i will work this in the background and come back with a result. done.
+[42.9s] reply speaking; the caller talks over it
+[44.6s] screen: Nova Microphone on 00:17 Speaking Tap to interrupt on it. i will work this in the background and come back with a result. done.
+[45.5s] screen: Nova Microphone on 00:18 Speaking Tap to interrupt on it. i will work this in the background and come back with a result. done.
+[46.3s] screen: Nova Microphone on 00:18 Listening
+[46.6s] phase listening 
+[46.6s] screen: Nova Microphone on 00:19 Listening
+[46.6s] barged in (phase back to listening while reply was playing): true
+[47.9s] screen: Nova Microphone on 00:20 Listening
+[48.0s] mic {"opens":3,"live":1}
+[48.5s] screen: Nova Microphone on 00:21 Listening
+[49.6s] screen: Nova Microphone on 00:22 Listening
+[50.8s] screen: Nova Microphone on 00:23 Listening
+[51.5s] screen: Nova Microphone on 00:24 Listening
+[51.6s] request /api/voice/transcribe
+[52.3s] http 200 /api/voice/transcribe
+[52.5s] transcript {"text":"a long story about a lighthouse keeper with lots of detail."}
+[52.9s] screen: Nova Microphone on 00:25 Listening
+[53.4s] screen: Nova Microphone on 00:26 Listening
+[53.6s] mic {"opens":4,"live":1}
+[54.5s] screen: Nova Microphone on 00:27 Listening
+[55.6s] screen: Nova Microphone on 00:28 Listening
+[56.8s] screen: Nova Microphone on 00:29 Listening
+[57.7s] screen: Nova Microphone on 00:30 Listening
+[58.5s] screen: Nova Microphone on 00:31 Listening
+[58.6s] mic {"opens":4,"live":1}
+[59.6s] screen: Nova Microphone on 00:32 Listening
+[60.4s] screen: Nova Microphone on 00:33 Listening
+[61.1s] request /api/voice/transcribe
+[61.7s] screen: Nova Microphone on 00:34 Listening
+[61.7s] http 200 /api/voice/transcribe
+[62.1s] transcript {"text":"Tell me a long story about a lighthouse keeper with lots of detail."}
+[62.9s] phase thinking 
+[62.9s] screen: Nova Microphone on 00:35 Thinking
+[62.9s] request /api/voice/speak
+[62.9s] request /api/voice/speak
+[63.7s] screen: Nova Microphone on 00:36 Thinking
+[63.7s] http 200 /api/voice/speak
+[63.7s] http 200 /api/voice/speak
+[63.8s] mic {"opens":4,"live":0}
+[64.5s] phase speaking 
+[64.5s] screen: Nova Microphone on 00:36 Speaking Tap to interrupt on it. i will work this in the background and come back with a result. done.
+[65.6s] latency: end of speech -> first reply audio playing: 10.05 s
+[65.6s] barge-in: caller starts talking over the reply at mic+14.27 s; playback stopped never
+[65.6s] barge-in: end of the interruption -> answer audio: 21.31 s
+[65.8s] audio events: [["play",25132,0],["error",25401,0],["pause()",27199,0],["pause()",41039,0],["pause()",42515,0],["play",42515,0],["playing",42640,0],["pause()",45944,3.3],["pause()",45944,0],["pause()",52256,0],["pause()",62489,0],["pause()",63772,0],["play",63772,0],["playing",64100,0.1]]
+[66.6s] hung up
+[66.7s] http 200 /rpc/voice/endSession
+[68.2s] mic tracks live after hang-up: 0
+[68.2s] done /app/cmxdrm9nty6by27l1g9pith8f

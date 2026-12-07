@@ -1,0 +1,37 @@
+[4.1s] onboarding: Continue
+[5.5s] onboarding: Continue
+[6.8s] onboarding: Continue
+[8.2s] onboarding: Continue
+[9.5s] onboarding: Continue
+[10.9s] onboarding: Skip
+[12.2s] onboarding: Skip
+[14.9s] onboarding choice: Connect
+[16.3s] onboarding: Not now
+[17.7s] onboarding choice: Sounds good
+[19.0s] onboarding choice: Make a moving checklist
+Start
+[20.7s] signed up voice-denied-1796678638673@rakazo.test http://127.0.0.1:5207/app/cmxds2vniewhnjgtlr9yjccku
+[20.8s] voice status {"configured":true,"ready":true,"transcribe":true,"provider":"openrouter","voiceId":"en-US-Harper:MAI-Voice-2.1-Flash"}
+[20.8s] gallery {"voices":[{"id":"juniper","name":"Juniper","description":"Warm and easygoing. Speaks every language ALNO does.","gender":"female","accent":"American"},{"id":"atlas","name":"Atlas","description":"Steady and clear. Speaks every language ALNO does.","gender":"male","accent":"American"},{"id":"wren","name":"Wren","description":"Bright and upbeat, quick to the point.","gender":"female","accent":"Ameri
+[24.5s] http 200 /rpc/voice/startSession
+[24.6s] call view open
+[25.0s] phase ringing 
+[25.0s] screen: Nova Calling…
+[25.0s] mic {"live":0}
+[26.4s] phase muted 
+[26.4s] screen: Nova 00:00 Muted Microphone access is off. Allow it in your browser or system settings, then try again.
+[27.4s] screen: Nova 00:01 Muted Microphone access is off. Allow it in your browser or system settings, then try again.
+[28.3s] screen: Nova 00:02 Muted Microphone access is off. Allow it in your browser or system settings, then try again.
+[29.5s] screen: Nova 00:03 Muted Microphone access is off. Allow it in your browser or system settings, then try again.
+[30.1s] mic {"live":0}
+[30.3s] screen: Nova 00:04 Muted Microphone access is off. Allow it in your browser or system settings, then try again.
+[31.6s] screen: Nova 00:05 Muted Microphone access is off. Allow it in your browser or system settings, then try again.
+[32.5s] screen: Nova 00:06 Muted Microphone access is off. Allow it in your browser or system settings, then try again.
+[33.0s] recording indicator: false
+[37.4s] denied screen: Nova 00:11 Muted Microphone access is off. Allow it in your browser or system settings, then try again.
+[37.8s] latency: microphone never opened
+[37.8s] audio events: [["play",24108,0],["error",24294,0],["pause()",26154,0]]
+[37.9s] hung up
+[38.0s] http 200 /rpc/voice/endSession
+[39.5s] mic tracks live after hang-up: 0
+[39.5s] done /app/cmxds2vniewhnjgtlr9yjccku
