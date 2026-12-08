@@ -32,7 +32,7 @@ Updated 2026-12-08. Tick items when you have time. Nothing here blocks the work 
   - fill in App Privacy using the answers in `docs/lumetask/app-store-privacy-answers.md`;
   - set the Privacy Policy URL;
   - add App Review contact info and a demo account.
-- [ ] **Google Play account type:** see `owner/app-store-policy-2026-12-08.md` (coming) on whether to register as an organization (ALNO LLC).
+- [ ] **Google Play as ALNO LLC (recommended):** register a NEW organization Play developer account. Organization accounts skip the "12 testers for 14 days" rule for new personal accounts. You'll need: the D-U-N-S number (check whether ALNO LLC already has one from Apple enrollment; otherwise it's free from Dun & Bradstreet, up to ~30 business days), the $25 one-time Google fee (your approval), the company website, phone and email, and your ID. Details: `owner/app-store-policy-2026-12-08.md`.
 - [ ] **Google Play Console:** create the ALNO app. Enter the listing, data safety and content rating from the prepared files. Add 12 testers for 14 days (required for new personal accounts). **Tip:** registering the Play developer account as an organization (ALNO LLC, with a D-U-N-S number) skips the 12-tester rule. Also accept any pending Apple and Google agreements yourself; no agent accepts them.
 - [ ] **Store submission:** approve submitting the iPhone app to App Store review and publishing Android on Google Play, when the agents say they're ready. A new personal Google Play account needs 12 testers for 14 days before it can publish.
 
