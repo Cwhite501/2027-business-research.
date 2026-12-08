@@ -19,6 +19,20 @@ Updated 2026-12-08. Tick items when you have time. Nothing here blocks the work 
 - [ ] **Android:** install from the internal testing link and run the same checklist.
 - [ ] **Windows PC and Mac:** download from alno.ai/download and run the 10-minute checklist in `docs/lumetask/desktop-launch-status.md`. Also run a Mac update test (install the old version, then let it update).
 - [ ] **Voice on a real phone with Bluetooth headphones:** use the checklist in `docs/lumetask/voice-device-test.md`.
+- [ ] **iPhone push notifications** (one-time setup):
+  - create a free Expo project (expo.dev) for ALNO;
+  - upload an Apple Push Notification (APNs) key from your Apple Developer account to Expo;
+  - give me the Expo project ID. It's not a secret, and I'll add it as the `RAKAZO_EXPO_PROJECT_ID` variable.
+
+  I'll then rebuild the iPhone and Android apps.
+- [ ] **Android push:** create a Firebase project (free), add the Android app `ai.alno.app` and upload its `google-services.json` as a GitHub secret.
+- [ ] **TestFlight:** accept the TestFlight invite in your email (your tester status is still "Invited").
+- [ ] **App Store Connect, before submitting:**
+  - rename version "1.0" to "1.0.0", then select build 5;
+  - fill in App Privacy using the answers in `docs/lumetask/app-store-privacy-answers.md`;
+  - set the Privacy Policy URL;
+  - add App Review contact info and a demo account.
+- [ ] **Google Play Console:** create the ALNO app. Enter the listing, data safety and content rating from the prepared files. Add 12 testers for 14 days (required for new personal accounts).
 - [ ] **Store submission:** approve submitting the iPhone app to App Store review and publishing Android on Google Play, when the agents say they're ready. A new personal Google Play account needs 12 testers for 14 days before it can publish.
 
 ## Outside platforms
