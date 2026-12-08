@@ -21,6 +21,12 @@ Updated 2026-12-08. Tick items when you have time. Nothing here blocks the work 
   About 10 minutes. Then tell me, and I'll deploy.
 - [ ] **OpenRouter limit.** Raise it on the day ads start; about $18 of the $50 is left. You've chosen to keep it for now.
 
+- [ ] **Web search for research tasks (affects research quality). Needs your decision.** ALNO has no search service, so agents search on public results pages, and search engines often block our cloud computers. When that happens, research tasks find fewer sources. The legitimate fix is an official search API. ALNO already supports Brave Search, which has a small free monthly allowance; check the current price at brave.com/search/api. To turn it on:
+  1. Sign up at brave.com/search/api and create a key.
+  2. Add it in GitHub (Cwhite501/lumetask → Settings → Secrets and variables → Actions) as `BRAVE_SEARCH_API_KEY`, then tell me.
+
+  About 10 minutes. Not a hard blocker: research still works, just less reliably.
+
 ## Brand and website (your decisions)
 - [x] **Logo chosen: Glow 1.6 XL** (round 3, approved 2026-12-08). Rolling out to the app, site and apps. A trademark professional check is still recommended before heavy advertising.
 - [ ] **Approve the new landing page.** The improved preview, with before and after review scores, is coming.
