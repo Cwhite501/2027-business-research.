@@ -11,7 +11,7 @@ Updated 2026-12-08. Tick items when you have time. Nothing here blocks the work 
 - [ ] **OpenRouter limit.** Raise it on the day ads start; about $18 of the $50 is left. You've chosen to keep it for now.
 
 ## Brand and website (your decisions)
-- [ ] **Choose a logo** from round 2 (bigger eyes, Glance+Lumen). The link is coming.
+- [ ] **Choose a logo** from round 3 (even, bigger oval eyes; no mouth): https://claude.ai/artifact/CB7DTHs5DS8tu624YLepPw. Recommended: Glow 1.6 XL.
 - [ ] **Approve the new landing page.** The improved preview, with before and after review scores, is coming.
 
 ## Phones and computers (device checks, about 10 minutes each)
@@ -32,6 +32,7 @@ Updated 2026-12-08. Tick items when you have time. Nothing here blocks the work 
   - fill in App Privacy using the answers in `docs/lumetask/app-store-privacy-answers.md`;
   - set the Privacy Policy URL;
   - add App Review contact info and a demo account.
+- [ ] **Google Play account type:** see `owner/app-store-policy-2026-12-08.md` (coming) on whether to register as an organization (ALNO LLC).
 - [ ] **Google Play Console:** create the ALNO app. Enter the listing, data safety and content rating from the prepared files. Add 12 testers for 14 days (required for new personal accounts). **Tip:** registering the Play developer account as an organization (ALNO LLC, with a D-U-N-S number) skips the 12-tester rule. Also accept any pending Apple and Google agreements yourself; no agent accepts them.
 - [ ] **Store submission:** approve submitting the iPhone app to App Store review and publishing Android on Google Play, when the agents say they're ready. A new personal Google Play account needs 12 testers for 14 days before it can publish.
 
