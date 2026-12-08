@@ -9,6 +9,11 @@ Updated 2026-12-08. Tick items when you have time. Nothing here blocks the work 
   - **Tonight:** I write the owner files in a normal-path copy and push them from there, so nothing waits on you.
 
 ## Before paid ads (the real blockers)
+- [ ] **Email sending limit (blocks launch). Needs your approval to pay.** ALNO sends its emails through Resend on the free plan, which allows 100 emails a day. That limit was reached today (8 Dec), partly by our own test runs, so until it resets, password-reset and sign-up emails can fail. I've stopped the tests from sending sample emails, so this can't happen again from testing. With paying customers, 100 a day is still too low. To raise it:
+  1. Go to resend.com and sign in, then open Settings → Billing.
+  2. Choose **Pro** (about $20 a month for 50,000 emails; check the price shown).
+
+  About 3 minutes. Until then, launch only with ad spend kept small.
 - [ ] **Meta tracking.** In GitHub, go to Cwhite501/lumetask → Settings → Secrets and variables → Actions, and add:
   - `META_PIXEL_ID`: in Events Manager, open your pixel → Settings → Dataset ID (digits only);
   - `META_CAPI_TOKEN`: on the same Settings page → Conversions API → Generate access token.
