@@ -20,7 +20,7 @@ Do them in any order. Each one switches on by itself once its secrets are saved.
    - Logo: the ALNO logo.
    - App domain: `alno.ai`.
    - Privacy policy: `https://alno.ai/app/privacy/`.
-   - Terms: `https://alno.ai/terms/`.
+   - Terms: `https://alno.ai/terms`.
    - Authorized domain: `alno.ai`.
    - Scopes: only **email**, **profile** and **openid**.
    - Then **Publish app**. Basic scopes don't need Google's review.
@@ -72,7 +72,7 @@ You already have the **ALNO** Meta developer app.
 3. **Facebook Login → Settings → Valid OAuth Redirect URIs**: `https://app.alno.ai/api/auth/callback/facebook`
 4. **App settings → Basic**:
    - Privacy policy URL: `https://alno.ai/app/privacy/`
-   - Terms URL: `https://alno.ai/terms/`
+   - Terms URL: `https://alno.ai/terms`
    - Data deletion: `https://alno.ai/app/privacy/`
    - Category and icon.
 5. Copy **App ID** into `FACEBOOK_CLIENT_ID` and **App secret** into `FACEBOOK_CLIENT_SECRET`.
