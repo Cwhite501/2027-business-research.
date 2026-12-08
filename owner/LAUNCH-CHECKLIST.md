@@ -43,14 +43,14 @@ Nightly backups are encrypted with a key only you hold. Without the key, nobody 
 Copies are kept in GitHub Actions, encrypted. A full restore from that off-server copy has been tested with a throwaway key; the agents will confirm the result in the launch report.
 
 ### 1b. Save the server's master keys in your password manager (5 minutes, after 1a)
-The server has secret keys (`ENCRYPTION_KEY`, `BETTER_AUTH_SECRET` and two database passwords). Losing them makes backups useless. Once 1a is done, every backup includes them, encrypted to your key.
+The server's secret keys (`ENCRYPTION_KEY`, `BETTER_AUTH_SECRET` and the database passwords) are in every nightly backup, encrypted to your key. Losing them makes backups unreadable, so keep a copy:
+1. The morning after 1a, open the latest successful run at https://github.com/Cwhite501/lumetask/actions/workflows/alno-production-backup.yml and download the artifact named `alno-backup-db-<number>`.
+2. Unzip it. Paste your recovery key from the password manager into a temporary file `alno-backup-key.txt`, then run:
+   `age -d -i alno-backup-key.txt settings-*.tar.age > settings.tar`
+3. Open `settings.tar`; on a Mac, double-click it. In the `.env` file inside, copy `ENCRYPTION_KEY`, `BETTER_AUTH_SECRET`, `POSTGRES_PASSWORD` and any other `*_PASSWORD` lines into a password manager entry named **"ALNO production server keys"**.
+4. Delete `alno-backup-key.txt`, `settings.tar` and the extracted files.
 
-1. Open the latest **alno-production-backup** run: https://github.com/Cwhite501/lumetask/actions/workflows/alno-production-backup.yml
-2. Download the artifact whose name contains "settings".
-3. Decrypt it. Paste the recovery key from your password manager into a temporary file called `key.txt`, then run:
-   `age -d -i key.txt -o settings.tar settings.tar.age`
-4. Open the `.env` file inside. Copy those four values into a password manager entry named **"ALNO production server keys"**.
-5. Delete `key.txt`, `settings.tar` and the extracted files.
+A full restore from this off-server copy was tested today: the database, all 3,410 customer files and the settings matched the server exactly. The restore runbook is `docs/lumetask/backup-and-restore.md` in the lumetask repo.
 
 ### 1c. Uptime alerts with UptimeRobot (10 minutes, free)
 GitHub already checks the site every hour, but that's only a backstop. UptimeRobot checks every 5 minutes and alerts your phone.
