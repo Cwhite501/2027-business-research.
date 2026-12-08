@@ -11,7 +11,7 @@ Updated 2026-12-08. Tick items when you have time. Nothing here blocks the work 
 - [ ] **OpenRouter limit.** Raise it on the day ads start; about $18 of the $50 is left. You've chosen to keep it for now.
 
 ## Brand and website (your decisions)
-- [ ] **Choose a logo** from round 3 (even, bigger oval eyes; no mouth): https://claude.ai/artifact/CB7DTHs5DS8tu624YLepPw. Recommended: Glow 1.6 XL.
+- [x] **Logo chosen: Glow 1.6 XL** (round 3, approved 2026-12-08). Rolling out to the app, site and apps. A trademark professional check is still recommended before heavy advertising.
 - [ ] **Approve the new landing page.** The improved preview, with before and after review scores, is coming.
 
 ## Phones and computers (device checks, about 10 minutes each)
