@@ -21,13 +21,13 @@ Key:
 | Voice calls on desktop | Production voice run 47974918736. Each call type passed: <br>• simple question: first audio after 3.3 s, transcript exact <br>• interrupting ALNO: it stopped in 0.3 s <br>• starting a task by voice <br>• approvals: on screen only, a spoken "yes" doesn't approve <br>• after hang-up: "thinking…" clears and the mic turns off |
 | Desktop apps: Windows (unsigned, with the warning note) and Mac (signed and notarised) | alno.ai/download, version 0.20.1 |
 | Each customer's computer runs in its own gVisor sandbox, with DNS, the computer queue, idle release, storage limits, capacity alerts and the "ALNO is busy" message | Production diagnose: default runtime is gVisor (runsc) |
+| Computer isolation: the agent can't capture, control or read the browser display. Checked on gVisor, standard Docker and the live server | Isolation run 47979377381, all 3 jobs passed |
 | Image creation on Plus and Pro | Switched on in production, with no data retained by the provider. **Not yet run end to end**: it needs a paid test account |
 
 ## 2. In progress right now (parallel agents)
 
 | Work | Status |
 |---|---|
-| Computer isolation security check on the production server | Running (workflow 47979377381) |
 | ALNO operating outside websites | Code audit plus 4 live tests: download and deliver a file, upload a file, use an API key without the AI seeing it, hand sign-in to you. Running now |
 | Which creative and business platforms ALNO can operate (Higgsfield, Runway, Kling, Canva, Suno and others) | Audit of routes and each platform's automation terms, under way. **Testing with real customer accounts needs accounts from you** (see section 4) |
 | Voice | Longer conversations, accents, background noise, phone-sized screens. Queued after the website tests |
@@ -67,8 +67,7 @@ Key:
 
 1. **Meta Pixel and Conversions API secrets are missing.** You can run ads, but you can't measure or optimise conversions. *Blocking for efficient ads.*
 2. **OpenRouter balance is low (about $18).** An ad-driven traffic spike would exhaust it within hours to days. Customers would then see "busy" messages after paying. *Blocking.*
-3. **The remaining production checks:**
-   - the isolation security check;
+3. **The remaining production checks** (the isolation check has now passed):
    - voice on phones;
    - the real-world task run (documents, background tasks, notifications).
 
