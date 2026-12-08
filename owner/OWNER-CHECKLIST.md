@@ -45,6 +45,12 @@ Updated 2026-12-08. Tick items when you have time. Nothing here blocks the work 
 - [ ] For real-platform tests, create free accounts on the services that matter most to you (Higgsfield, Runway, Canva, Google). Then sign in through ALNO's sign-in screen, or save the logins in ALNO's Vault. Never in chat.
 
 ## Purchasing (when you're ready; nothing goes live without you)
+- [ ] **Key decision: how ALNO buys at big stores.** Amazon, DoorDash, Uber Eats, Instacart, Walmart, Target, Booking.com, Expedia and standard Shopify stores all forbid an unapproved AI agent buying on a customer's account in their terms. ALNO is set to refuse them. Recommendation:
+  - use official agent channels instead: Walmart Agent Gateway, Instacart Developer Platform (shopping-list links), Amazon product links, and Stripe Link agentic checkout;
+  - keep "your own store account" purchasing for smaller merchants whose terms allow it.
+
+  Each official channel needs you to apply or sign an agreement. Details: `docs/lumetask/retailer-access.md` and `merchant-account-purchases.md` (lumetask repo).
+- [ ] **Purchase safety defaults** (current settings; change any you like): first purchase at a new site up to $200; 3 purchases an hour; 10 a day; 5 different stores a day; stop after 3 declines a day; gift cards, crypto and money transfers always blocked; alcohol needs extra confirmation.
 - [ ] **Stripe Dashboard steps** for Link Agent Wallet production access. The exact clicks will be in `docs/lumetask/link-agent-wallet.md`.
 - [ ] **Legal:** review of Link's terms and our purchase terms (outside lawyer; you approve the cost first).
 - [ ] **PCI:** the card-security assessment the agents identify (a QSA opinion, roughly $2k–$10k; you approve the cost first).
