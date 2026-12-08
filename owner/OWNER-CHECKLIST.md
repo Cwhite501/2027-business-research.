@@ -19,18 +19,17 @@ Updated 2026-12-08. Tick items when you have time. Nothing here blocks the work 
 - [ ] **Android:** install from the internal testing link and run the same checklist.
 - [ ] **Windows PC and Mac:** download from alno.ai/download and run the 10-minute checklist in `docs/lumetask/desktop-launch-status.md`. Also run a Mac update test (install the old version, then let it update).
 - [ ] **Voice on a real phone with Bluetooth headphones:** use the checklist in `docs/lumetask/voice-device-test.md`.
-- [ ] **iPhone push notifications** (one-time setup):
-  - create a free Expo project (expo.dev) for ALNO;
-  - upload an Apple Push Notification (APNs) key from your Apple Developer account to Expo;
-  - give me the Expo project ID. It's not a secret, and I'll add it as the `RAKAZO_EXPO_PROJECT_ID` variable.
-
-  I'll then rebuild the iPhone and Android apps.
-- [ ] **Android push:** create a Firebase project (free), add the Android app `ai.alno.app` and upload its `google-services.json` as a GitHub secret.
+- [ ] **Push notifications (iPhone and Android): all code is done; about 30 minutes of free account setup.** Exact clicks: `docs/lumetask/mobile-push-setup.md` (lumetask repo).
+  - Expo (free): create the project, then add the GitHub variable `RAKAZO_EXPO_PROJECT_ID` (not a secret).
+  - Apple Developer: create an APNs key and upload it to Expo (Credentials → iOS → ai.alno.app).
+  - Firebase (free): add the Android app `ai.alno.app` and add the whole `google-services.json` as the GitHub secret `GOOGLE_SERVICES_JSON`.
+  - Firebase → Service accounts → generate a key, then upload it to Expo (Credentials → Android → FCM V1).
+  - Then tell me: I rebuild both apps with one command, and push is tested on TestFlight (and on Android once the Play app exists).
 - [ ] **TestFlight:** accept the TestFlight invite in your email (your tester status is still "Invited").
 - [ ] **App Store Connect, before submitting:**
   - rename version "1.0" to "1.0.0", then select build 5;
   - fill in App Privacy using the answers in `docs/lumetask/app-store-privacy-answers.md`;
-  - set the Privacy Policy URL;
+  - set the Privacy Policy URL to https://alno.ai/app/privacy/ (the support URL and description are already set);
   - add App Review contact info and a demo account.
 - [ ] **Google Play as ALNO LLC (recommended):** register a NEW organization Play developer account. Organization accounts skip the "12 testers for 14 days" rule for new personal accounts. You'll need: the D-U-N-S number (check whether ALNO LLC already has one from Apple enrollment; otherwise it's free from Dun & Bradstreet, up to ~30 business days), the $25 one-time Google fee (your approval), the company website, phone and email, and your ID. Details: `owner/app-store-policy-2026-12-08.md`.
 - [ ] **Google Play Console:** create the ALNO app. Enter the listing, data safety and content rating from the prepared files. Add 12 testers for 14 days (required for new personal accounts). **Tip:** registering the Play developer account as an organization (ALNO LLC, with a D-U-N-S number) skips the 12-tester rule. Also accept any pending Apple and Google agreements yourself; no agent accepts them.
