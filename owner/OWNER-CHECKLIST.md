@@ -31,6 +31,22 @@ Updated 2026-12-08. Tick items when you have time. Nothing here blocks the work 
 - [x] **Logo chosen: Glow 1.6 XL** (round 3, approved 2026-12-08). Rolling out to the app, site and apps. A trademark professional check is still recommended before heavy advertising.
 - [ ] **Approve the new landing page.** The improved preview, with before and after review scores, is coming.
 
+## Social sign-in (free; it switches on as soon as the keys are added)
+Built and tested, and off until the keys are added. The full click-by-click guide is `docs/lumetask/social-sign-in.md` in the lumetask repo. Add each value as a GitHub secret (Cwhite501/lumetask → Settings → Secrets and variables → Actions), then tell me, and I'll deploy.
+- [ ] **Google** (about 15 minutes): go to console.cloud.google.com, then APIs & Services → Credentials → OAuth client (Web).
+  - Redirect URI: `https://app.alno.ai/api/auth/callback/google`.
+  - Secrets: `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`.
+- [ ] **Apple** (about 20 minutes): go to developer.apple.com, then Identifiers → Services ID `ai.alno.signin`, with Sign in with Apple turned on.
+  - Return URL: `https://app.alno.ai/api/auth/callback/apple`.
+  - Create a key with Sign in with Apple turned on.
+  - Secrets: `APPLE_CLIENT_ID`, `APPLE_TEAM_ID`, `APPLE_KEY_ID` and `APPLE_PRIVATE_KEY`.
+- [ ] **Microsoft** (about 15 minutes): go to entra.microsoft.com, then App registrations → New, and choose "any organization and personal accounts".
+  - Redirect URI: `https://app.alno.ai/api/auth/callback/microsoft`.
+  - Secrets: `MICROSOFT_CLIENT_ID` and `MICROSOFT_CLIENT_SECRET`.
+- [ ] **Facebook** (about 20 minutes, plus Meta's app review): go to developers.facebook.com, then create an app with Facebook Login.
+  - Redirect URI: `https://app.alno.ai/api/auth/callback/facebook`.
+  - Secrets: `FACEBOOK_CLIENT_ID` and `FACEBOOK_CLIENT_SECRET`.
+
 ## Phones and computers (device checks, about 10 minutes each)
 - [ ] **iPhone:** install TestFlight build 5 (or the newer build I send) and run the short checklist in `docs/lumetask/mobile-launch-status.md`.
 - [ ] **Android:** install from the internal testing link and run the same checklist.
